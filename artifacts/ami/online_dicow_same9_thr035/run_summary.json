@@ -1,0 +1,60 @@
+{
+  "mode": "dicow_online_target_chunks",
+  "num_targets": 9,
+  "complete": true,
+  "micro": {
+    "wer": 0.4324425761897613,
+    "errors": 5761.0,
+    "ref_words": 13322.0,
+    "num_targets": 9
+  },
+  "macro_wer": 0.45219242333849125,
+  "baselines": {
+    "offline_diarizen": {
+      "mode": "offline_diarizen",
+      "label": "Offline DiariZen",
+      "num_targets": 9,
+      "elapsed_sec": 1915.833,
+      "macro_wer": 0.3301429434502526,
+      "micro_wer": 0.3148175949557124,
+      "macro_tcpwer": 0.34643317442499433,
+      "micro_tcpwer": 0.3294550367812641,
+      "macro_target_f1": 0.887936704688602,
+      "macro_stno_T_f1": 0.9145852989620633,
+      "failed_targets": []
+    },
+    "streaming_leaky_stno": {
+      "mode": "streaming_leaky_stno",
+      "label": "Streaming Leak",
+      "num_targets": 9,
+      "elapsed_sec": 1444.047,
+      "macro_wer": 0.36171095550859284,
+      "micro_wer": 0.3478456688184957,
+      "macro_tcpwer": 0.37809885739404675,
+      "micro_tcpwer": 0.36240804683981387,
+      "macro_target_f1": 0.8357236650254991,
+      "macro_stno_T_f1": 0.872749494181739,
+      "failed_targets": []
+    },
+    "streaming_no_leak_stno": {
+      "mode": "streaming_no_leak_stno",
+      "label": "Streaming No-Leak",
+      "num_targets": 9,
+      "elapsed_sec": 578.699,
+      "macro_wer": 1.187427587730137,
+      "micro_wer": 1.1468998648851523,
+      "macro_tcpwer": 1.3133531177314786,
+      "micro_tcpwer": 1.28681879597658,
+      "macro_target_f1": 0.5045123961236742,
+      "macro_stno_T_f1": 0.4418930941157871,
+      "failed_targets": []
+    }
+  },
+  "runtime_seconds": 1427.2996861934662,
+  "presence_threshold": 0.35,
+  "artifacts": {
+    "online_predictions": "output/ami_target_dicow_online/20260413_163650_same9_thr035/online_predictions.csv",
+    "chunk_debug": "output/ami_target_dicow_online/20260413_163650_same9_thr035/chunk_debug.jsonl",
+    "reference_multi": "/home3/adnan/repos/DiariZen/output/ami_target_stno_slurm/20260413_163650/offline_diarizen/reference_multi.jsonl"
+  }
+}

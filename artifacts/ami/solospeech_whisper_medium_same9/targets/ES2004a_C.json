@@ -1,0 +1,4527 @@
+{
+  "target_id": "ES2004a_C",
+  "session": "ES2004a",
+  "speaker": "C",
+  "backend": "whisper-medium",
+  "created_at": "2026-05-05T21:15:10Z",
+  "frame_ms": 32.0,
+  "realtime": false,
+  "max_audio_sec": null,
+  "mixture_audio": "/home3/adnan/repos/DiariZen/AMI_dataset/Mixed_audio/ES2004a/ES2004a.Array1-01.wav",
+  "reference_audio": "/home3/adnan/repos/DiariZen/AMI_dataset/Target_speaker_audio/ES2004a/ES2004a_C_enroll.wav",
+  "reference_textgrid": "/home3/adnan/repos/DiariZen/AMI_dataset/Target_speaker_transcription/ES2004a/ES2004a_transcription.TextGrid",
+  "reference_raw": "it's sitting down . yeah i'll have a go . thanks . alright , okay . well since you guys have chosen the ones i wanted to do , i'll have to have to go for something a bit random . and also , my drawing skill isn't that great so , yeah . okay , now i'm gonna have to change what is was originally gonna be because that looks like a beak now , so . yeah , it can be a crocodile , it can be a crocodile . well it was it was an at first firstly it was an attempt at a t_ rex and then it sort of changed into a pelican but it can be a crocodile now actually . yeah and uh i'll have to think on the spot of uh things that it is . um uh scary , uh strong , yeah that's about it i think . uh uh wo hmm . okay . uh s uh okay , some sort of bird . ah eagle , right okay . they're good at golf . yeah , no yeah , an eagle . it's about mm , mm yeah . yeah , yeah , something like that , so that yeah about seventeen , seventeen pounds , something like that . but havi having said that though , if you wanna get one of those the the ones on the market at the moment they're s they're about twenty pounds anyway . so , it'd still be yeah , we had to buy one . hmm . yeah . yeah . yeah . yeah uh . use all the ones at the same time . yeah , 'cause you yeah . mm . yeah . yeah . yeah , my grandad's actually better than me at using teletext , so . yeah . yeah , what it just needs to be as long as it's sort of self-intuitive and you can can work out what everything's doing , 'cause i mean , menus on sort of new phones now they've sort of got all these pictures and stuff which makes it fairly obvious what you're trying to do . but i don't know how oh yeah . yeah , i don't i don't know how for twenty fi , or twelve euros fifty how much of a excellent screen you could get , you'd you'd have to sort of keep it down to a black and white l_c_d_ thing anyway , i'd assume . y yeah . no uh uh yeah . just just a quick thing about the um about what you're saying about the uh does does it need to be fashionable ? the sort of i i had a quick look at the company website and it's like the the uh we put the fashion into electronics , so i think think the whole design thing might be qui i mean you don't you you can still have plastic and it'd look quite good but yeah . yeah . yeah . okay .",
+  "reference_intervals": [
+    {
+      "xmin": 316.65,
+      "xmax": 316.86,
+      "text": "it's"
+    },
+    {
+      "xmin": 316.86,
+      "xmax": 317.18,
+      "text": "sitting"
+    },
+    {
+      "xmin": 317.18,
+      "xmax": 317.4,
+      "text": "down"
+    },
+    {
+      "xmin": 317.4,
+      "xmax": 317.4,
+      "text": "."
+    },
+    {
+      "xmin": 353.48,
+      "xmax": 354.01,
+      "text": "yeah"
+    },
+    {
+      "xmin": 354.01,
+      "xmax": 354.15,
+      "text": "i'll"
+    },
+    {
+      "xmin": 354.15,
+      "xmax": 354.31,
+      "text": "have"
+    },
+    {
+      "xmin": 354.31,
+      "xmax": 354.36,
+      "text": "a"
+    },
+    {
+      "xmin": 354.36,
+      "xmax": 355.55,
+      "text": "go"
+    },
+    {
+      "xmin": 355.55,
+      "xmax": 355.55,
+      "text": "."
+    },
+    {
+      "xmin": 356.98,
+      "xmax": 357.37,
+      "text": "thanks"
+    },
+    {
+      "xmin": 357.37,
+      "xmax": 357.37,
+      "text": "."
+    },
+    {
+      "xmin": 359.11,
+      "xmax": 359.55,
+      "text": "alright"
+    },
+    {
+      "xmin": 359.55,
+      "xmax": 359.55,
+      "text": ","
+    },
+    {
+      "xmin": 359.55,
+      "xmax": 361.74,
+      "text": "okay"
+    },
+    {
+      "xmin": 361.74,
+      "xmax": 361.74,
+      "text": "."
+    },
+    {
+      "xmin": 361.74,
+      "xmax": 361.98,
+      "text": "well"
+    },
+    {
+      "xmin": 361.98,
+      "xmax": 362.29,
+      "text": "since"
+    },
+    {
+      "xmin": 362.29,
+      "xmax": 362.41,
+      "text": "you"
+    },
+    {
+      "xmin": 362.41,
+      "xmax": 362.63,
+      "text": "guys"
+    },
+    {
+      "xmin": 362.63,
+      "xmax": 362.76,
+      "text": "have"
+    },
+    {
+      "xmin": 362.76,
+      "xmax": 363.18,
+      "text": "chosen"
+    },
+    {
+      "xmin": 363.18,
+      "xmax": 363.41,
+      "text": "the"
+    },
+    {
+      "xmin": 363.41,
+      "xmax": 363.7,
+      "text": "ones"
+    },
+    {
+      "xmin": 363.7,
+      "xmax": 363.78,
+      "text": "i"
+    },
+    {
+      "xmin": 363.78,
+      "xmax": 364.16,
+      "text": "wanted"
+    },
+    {
+      "xmin": 364.16,
+      "xmax": 364.39,
+      "text": "to"
+    },
+    {
+      "xmin": 364.39,
+      "xmax": 364.48,
+      "text": "do"
+    },
+    {
+      "xmin": 364.48,
+      "xmax": 364.48,
+      "text": ","
+    },
+    {
+      "xmin": 364.48,
+      "xmax": 364.66,
+      "text": "i'll"
+    },
+    {
+      "xmin": 364.66,
+      "xmax": 364.89,
+      "text": "have"
+    },
+    {
+      "xmin": 364.89,
+      "xmax": 365.72,
+      "text": "to"
+    },
+    {
+      "xmin": 365.72,
+      "xmax": 365.89,
+      "text": "have"
+    },
+    {
+      "xmin": 365.89,
+      "xmax": 365.98,
+      "text": "to"
+    },
+    {
+      "xmin": 365.98,
+      "xmax": 366.17,
+      "text": "go"
+    },
+    {
+      "xmin": 366.17,
+      "xmax": 366.29,
+      "text": "for"
+    },
+    {
+      "xmin": 366.29,
+      "xmax": 366.64,
+      "text": "something"
+    },
+    {
+      "xmin": 366.64,
+      "xmax": 366.69,
+      "text": "a"
+    },
+    {
+      "xmin": 366.69,
+      "xmax": 366.9,
+      "text": "bit"
+    },
+    {
+      "xmin": 366.9,
+      "xmax": 367.65,
+      "text": "random"
+    },
+    {
+      "xmin": 367.65,
+      "xmax": 367.65,
+      "text": "."
+    },
+    {
+      "xmin": 371.43,
+      "xmax": 371.76,
+      "text": "and"
+    },
+    {
+      "xmin": 371.76,
+      "xmax": 372.17,
+      "text": "also"
+    },
+    {
+      "xmin": 372.17,
+      "xmax": 372.17,
+      "text": ","
+    },
+    {
+      "xmin": 372.17,
+      "xmax": 372.32,
+      "text": "my"
+    },
+    {
+      "xmin": 372.32,
+      "xmax": 372.73,
+      "text": "drawing"
+    },
+    {
+      "xmin": 372.73,
+      "xmax": 373.1,
+      "text": "skill"
+    },
+    {
+      "xmin": 373.1,
+      "xmax": 373.33,
+      "text": "isn't"
+    },
+    {
+      "xmin": 373.33,
+      "xmax": 373.5,
+      "text": "that"
+    },
+    {
+      "xmin": 373.5,
+      "xmax": 373.87,
+      "text": "great"
+    },
+    {
+      "xmin": 373.87,
+      "xmax": 375.0,
+      "text": "so"
+    },
+    {
+      "xmin": 375.0,
+      "xmax": 375.0,
+      "text": ","
+    },
+    {
+      "xmin": 375.0,
+      "xmax": 375.29,
+      "text": "yeah"
+    },
+    {
+      "xmin": 375.29,
+      "xmax": 375.29,
+      "text": "."
+    },
+    {
+      "xmin": 379.6,
+      "xmax": 379.86,
+      "text": "okay"
+    },
+    {
+      "xmin": 379.86,
+      "xmax": 379.86,
+      "text": ","
+    },
+    {
+      "xmin": 379.86,
+      "xmax": 380.08,
+      "text": "now"
+    },
+    {
+      "xmin": 380.08,
+      "xmax": 380.14,
+      "text": "i'm"
+    },
+    {
+      "xmin": 380.14,
+      "xmax": 380.29,
+      "text": "gonna"
+    },
+    {
+      "xmin": 380.29,
+      "xmax": 380.41,
+      "text": "have"
+    },
+    {
+      "xmin": 380.41,
+      "xmax": 380.52,
+      "text": "to"
+    },
+    {
+      "xmin": 380.52,
+      "xmax": 380.97,
+      "text": "change"
+    },
+    {
+      "xmin": 380.97,
+      "xmax": 381.15,
+      "text": "what"
+    },
+    {
+      "xmin": 381.15,
+      "xmax": 381.33,
+      "text": "is"
+    },
+    {
+      "xmin": 381.33,
+      "xmax": 381.6,
+      "text": "was"
+    },
+    {
+      "xmin": 381.6,
+      "xmax": 382.08,
+      "text": "originally"
+    },
+    {
+      "xmin": 382.08,
+      "xmax": 382.32,
+      "text": "gonna"
+    },
+    {
+      "xmin": 382.32,
+      "xmax": 382.51,
+      "text": "be"
+    },
+    {
+      "xmin": 382.51,
+      "xmax": 382.75,
+      "text": "because"
+    },
+    {
+      "xmin": 382.75,
+      "xmax": 382.96,
+      "text": "that"
+    },
+    {
+      "xmin": 382.96,
+      "xmax": 383.15,
+      "text": "looks"
+    },
+    {
+      "xmin": 383.15,
+      "xmax": 383.32,
+      "text": "like"
+    },
+    {
+      "xmin": 383.32,
+      "xmax": 383.44,
+      "text": "a"
+    },
+    {
+      "xmin": 383.44,
+      "xmax": 383.78,
+      "text": "beak"
+    },
+    {
+      "xmin": 383.78,
+      "xmax": 384.05,
+      "text": "now"
+    },
+    {
+      "xmin": 384.05,
+      "xmax": 384.05,
+      "text": ","
+    },
+    {
+      "xmin": 384.05,
+      "xmax": 384.48,
+      "text": "so"
+    },
+    {
+      "xmin": 384.48,
+      "xmax": 384.48,
+      "text": "."
+    },
+    {
+      "xmin": 394.38,
+      "xmax": 394.65,
+      "text": "yeah"
+    },
+    {
+      "xmin": 394.65,
+      "xmax": 394.65,
+      "text": ","
+    },
+    {
+      "xmin": 394.65,
+      "xmax": 394.74,
+      "text": "it"
+    },
+    {
+      "xmin": 394.74,
+      "xmax": 394.84,
+      "text": "can"
+    },
+    {
+      "xmin": 394.84,
+      "xmax": 394.93,
+      "text": "be"
+    },
+    {
+      "xmin": 394.93,
+      "xmax": 395.0,
+      "text": "a"
+    },
+    {
+      "xmin": 395.0,
+      "xmax": 395.89,
+      "text": "crocodile"
+    },
+    {
+      "xmin": 395.89,
+      "xmax": 395.89,
+      "text": ","
+    },
+    {
+      "xmin": 395.89,
+      "xmax": 396.05,
+      "text": "it"
+    },
+    {
+      "xmin": 396.05,
+      "xmax": 396.27,
+      "text": "can"
+    },
+    {
+      "xmin": 396.27,
+      "xmax": 396.36,
+      "text": "be"
+    },
+    {
+      "xmin": 396.36,
+      "xmax": 396.44,
+      "text": "a"
+    },
+    {
+      "xmin": 396.44,
+      "xmax": 397.95,
+      "text": "crocodile"
+    },
+    {
+      "xmin": 397.95,
+      "xmax": 397.95,
+      "text": "."
+    },
+    {
+      "xmin": 397.95,
+      "xmax": 398.18,
+      "text": "well"
+    },
+    {
+      "xmin": 398.18,
+      "xmax": 398.33,
+      "text": "it"
+    },
+    {
+      "xmin": 398.33,
+      "xmax": 398.59,
+      "text": "was"
+    },
+    {
+      "xmin": 398.59,
+      "xmax": 398.72,
+      "text": "it"
+    },
+    {
+      "xmin": 398.72,
+      "xmax": 398.9,
+      "text": "was"
+    },
+    {
+      "xmin": 398.9,
+      "xmax": 399.04,
+      "text": "an"
+    },
+    {
+      "xmin": 399.04,
+      "xmax": 399.23,
+      "text": "at"
+    },
+    {
+      "xmin": 399.23,
+      "xmax": 399.76,
+      "text": "first"
+    },
+    {
+      "xmin": 399.76,
+      "xmax": 400.21,
+      "text": "firstly"
+    },
+    {
+      "xmin": 400.21,
+      "xmax": 400.28,
+      "text": "it"
+    },
+    {
+      "xmin": 400.28,
+      "xmax": 400.42,
+      "text": "was"
+    },
+    {
+      "xmin": 400.42,
+      "xmax": 400.54,
+      "text": "an"
+    },
+    {
+      "xmin": 400.54,
+      "xmax": 400.95,
+      "text": "attempt"
+    },
+    {
+      "xmin": 400.95,
+      "xmax": 401.25,
+      "text": "at"
+    },
+    {
+      "xmin": 401.25,
+      "xmax": 401.28,
+      "text": "a"
+    },
+    {
+      "xmin": 401.28,
+      "xmax": 401.37,
+      "text": "t_"
+    },
+    {
+      "xmin": 401.37,
+      "xmax": 402.05,
+      "text": "rex"
+    },
+    {
+      "xmin": 402.05,
+      "xmax": 402.22,
+      "text": "and"
+    },
+    {
+      "xmin": 402.22,
+      "xmax": 402.66,
+      "text": "then"
+    },
+    {
+      "xmin": 402.66,
+      "xmax": 403.03,
+      "text": "it"
+    },
+    {
+      "xmin": 403.03,
+      "xmax": 403.28,
+      "text": "sort"
+    },
+    {
+      "xmin": 403.28,
+      "xmax": 403.4,
+      "text": "of"
+    },
+    {
+      "xmin": 403.4,
+      "xmax": 403.73,
+      "text": "changed"
+    },
+    {
+      "xmin": 403.73,
+      "xmax": 403.92,
+      "text": "into"
+    },
+    {
+      "xmin": 403.92,
+      "xmax": 403.99,
+      "text": "a"
+    },
+    {
+      "xmin": 403.99,
+      "xmax": 404.53,
+      "text": "pelican"
+    },
+    {
+      "xmin": 404.53,
+      "xmax": 404.68,
+      "text": "but"
+    },
+    {
+      "xmin": 404.68,
+      "xmax": 404.78,
+      "text": "it"
+    },
+    {
+      "xmin": 404.78,
+      "xmax": 404.92,
+      "text": "can"
+    },
+    {
+      "xmin": 404.92,
+      "xmax": 404.99,
+      "text": "be"
+    },
+    {
+      "xmin": 404.99,
+      "xmax": 405.06,
+      "text": "a"
+    },
+    {
+      "xmin": 405.06,
+      "xmax": 405.63,
+      "text": "crocodile"
+    },
+    {
+      "xmin": 405.63,
+      "xmax": 405.88,
+      "text": "now"
+    },
+    {
+      "xmin": 405.88,
+      "xmax": 406.27,
+      "text": "actually"
+    },
+    {
+      "xmin": 406.27,
+      "xmax": 406.27,
+      "text": "."
+    },
+    {
+      "xmin": 421.2,
+      "xmax": 421.54,
+      "text": "yeah"
+    },
+    {
+      "xmin": 421.54,
+      "xmax": 421.92,
+      "text": "and"
+    },
+    {
+      "xmin": 421.92,
+      "xmax": 422.59,
+      "text": "uh"
+    },
+    {
+      "xmin": 422.59,
+      "xmax": 422.86,
+      "text": "i'll"
+    },
+    {
+      "xmin": 422.86,
+      "xmax": 422.99,
+      "text": "have"
+    },
+    {
+      "xmin": 422.99,
+      "xmax": 423.1,
+      "text": "to"
+    },
+    {
+      "xmin": 423.1,
+      "xmax": 423.35,
+      "text": "think"
+    },
+    {
+      "xmin": 423.35,
+      "xmax": 423.47,
+      "text": "on"
+    },
+    {
+      "xmin": 423.47,
+      "xmax": 423.54,
+      "text": "the"
+    },
+    {
+      "xmin": 423.54,
+      "xmax": 423.82,
+      "text": "spot"
+    },
+    {
+      "xmin": 423.82,
+      "xmax": 424.15,
+      "text": "of"
+    },
+    {
+      "xmin": 424.15,
+      "xmax": 424.38,
+      "text": "uh"
+    },
+    {
+      "xmin": 424.38,
+      "xmax": 424.76,
+      "text": "things"
+    },
+    {
+      "xmin": 424.76,
+      "xmax": 424.87,
+      "text": "that"
+    },
+    {
+      "xmin": 424.87,
+      "xmax": 425.05,
+      "text": "it"
+    },
+    {
+      "xmin": 425.05,
+      "xmax": 425.97,
+      "text": "is"
+    },
+    {
+      "xmin": 425.97,
+      "xmax": 425.97,
+      "text": "."
+    },
+    {
+      "xmin": 425.97,
+      "xmax": 426.55,
+      "text": "um"
+    },
+    {
+      "xmin": 428.12,
+      "xmax": 429.02,
+      "text": "uh"
+    },
+    {
+      "xmin": 429.02,
+      "xmax": 430.22,
+      "text": "scary"
+    },
+    {
+      "xmin": 430.22,
+      "xmax": 430.22,
+      "text": ","
+    },
+    {
+      "xmin": 432.48,
+      "xmax": 432.75,
+      "text": "uh"
+    },
+    {
+      "xmin": 432.75,
+      "xmax": 434.37,
+      "text": "strong"
+    },
+    {
+      "xmin": 434.37,
+      "xmax": 434.37,
+      "text": ","
+    },
+    {
+      "xmin": 438.74,
+      "xmax": 438.96,
+      "text": "yeah"
+    },
+    {
+      "xmin": 438.96,
+      "xmax": 439.18,
+      "text": "that's"
+    },
+    {
+      "xmin": 439.18,
+      "xmax": 439.42,
+      "text": "about"
+    },
+    {
+      "xmin": 439.42,
+      "xmax": 439.6,
+      "text": "it"
+    },
+    {
+      "xmin": 439.6,
+      "xmax": 439.69,
+      "text": "i"
+    },
+    {
+      "xmin": 439.69,
+      "xmax": 441.99,
+      "text": "think"
+    },
+    {
+      "xmin": 441.99,
+      "xmax": 441.99,
+      "text": "."
+    },
+    {
+      "xmin": 445.23,
+      "xmax": 446.17,
+      "text": "uh"
+    },
+    {
+      "xmin": 446.17,
+      "xmax": 446.45,
+      "text": "uh"
+    },
+    {
+      "xmin": 450.45,
+      "xmax": 451.69,
+      "text": "wo"
+    },
+    {
+      "xmin": 465.48,
+      "xmax": 465.99,
+      "text": "hmm"
+    },
+    {
+      "xmin": 465.99,
+      "xmax": 465.99,
+      "text": "."
+    },
+    {
+      "xmin": 467.94,
+      "xmax": 468.7,
+      "text": "okay"
+    },
+    {
+      "xmin": 468.7,
+      "xmax": 468.7,
+      "text": "."
+    },
+    {
+      "xmin": 476.71,
+      "xmax": 477.64,
+      "text": "uh"
+    },
+    {
+      "xmin": 484.48,
+      "xmax": 484.72,
+      "text": "s"
+    },
+    {
+      "xmin": 487.43,
+      "xmax": 487.82,
+      "text": "uh"
+    },
+    {
+      "xmin": 497.4,
+      "xmax": 497.87,
+      "text": "okay"
+    },
+    {
+      "xmin": 497.87,
+      "xmax": 497.87,
+      "text": ","
+    },
+    {
+      "xmin": 497.87,
+      "xmax": 498.27,
+      "text": "some"
+    },
+    {
+      "xmin": 498.27,
+      "xmax": 498.67,
+      "text": "sort"
+    },
+    {
+      "xmin": 498.67,
+      "xmax": 499.87,
+      "text": "of"
+    },
+    {
+      "xmin": 499.87,
+      "xmax": 499.98,
+      "text": "bird"
+    },
+    {
+      "xmin": 499.98,
+      "xmax": 499.98,
+      "text": "."
+    },
+    {
+      "xmin": 501.76,
+      "xmax": 501.96,
+      "text": "ah"
+    },
+    {
+      "xmin": 501.96,
+      "xmax": 502.49,
+      "text": "eagle"
+    },
+    {
+      "xmin": 502.49,
+      "xmax": 502.49,
+      "text": ","
+    },
+    {
+      "xmin": 502.49,
+      "xmax": 502.83,
+      "text": "right"
+    },
+    {
+      "xmin": 502.83,
+      "xmax": 503.22,
+      "text": "okay"
+    },
+    {
+      "xmin": 503.22,
+      "xmax": 503.22,
+      "text": "."
+    },
+    {
+      "xmin": 519.87,
+      "xmax": 519.96,
+      "text": "they're"
+    },
+    {
+      "xmin": 519.96,
+      "xmax": 520.12,
+      "text": "good"
+    },
+    {
+      "xmin": 520.12,
+      "xmax": 520.21,
+      "text": "at"
+    },
+    {
+      "xmin": 520.21,
+      "xmax": 520.95,
+      "text": "golf"
+    },
+    {
+      "xmin": 520.95,
+      "xmax": 520.95,
+      "text": "."
+    },
+    {
+      "xmin": 524.31,
+      "xmax": 525.16,
+      "text": "yeah"
+    },
+    {
+      "xmin": 525.16,
+      "xmax": 525.16,
+      "text": ","
+    },
+    {
+      "xmin": 525.16,
+      "xmax": 525.4,
+      "text": "no"
+    },
+    {
+      "xmin": 525.4,
+      "xmax": 526.26,
+      "text": "yeah"
+    },
+    {
+      "xmin": 526.26,
+      "xmax": 526.26,
+      "text": ","
+    },
+    {
+      "xmin": 526.26,
+      "xmax": 526.44,
+      "text": "an"
+    },
+    {
+      "xmin": 526.44,
+      "xmax": 528.63,
+      "text": "eagle"
+    },
+    {
+      "xmin": 528.63,
+      "xmax": 528.63,
+      "text": "."
+    },
+    {
+      "xmin": 575.11,
+      "xmax": 575.31,
+      "text": "it's"
+    },
+    {
+      "xmin": 575.31,
+      "xmax": 576.63,
+      "text": "about"
+    },
+    {
+      "xmin": 576.63,
+      "xmax": 577.22,
+      "text": "mm"
+    },
+    {
+      "xmin": 577.22,
+      "xmax": 577.22,
+      "text": ","
+    },
+    {
+      "xmin": 577.22,
+      "xmax": 577.32,
+      "text": "mm"
+    },
+    {
+      "xmin": 577.32,
+      "xmax": 577.66,
+      "text": "yeah"
+    },
+    {
+      "xmin": 577.66,
+      "xmax": 577.66,
+      "text": "."
+    },
+    {
+      "xmin": 580.85,
+      "xmax": 581.31,
+      "text": "yeah"
+    },
+    {
+      "xmin": 581.31,
+      "xmax": 581.31,
+      "text": ","
+    },
+    {
+      "xmin": 581.31,
+      "xmax": 581.55,
+      "text": "yeah"
+    },
+    {
+      "xmin": 581.55,
+      "xmax": 581.55,
+      "text": ","
+    },
+    {
+      "xmin": 581.55,
+      "xmax": 582.01,
+      "text": "something"
+    },
+    {
+      "xmin": 582.01,
+      "xmax": 582.15,
+      "text": "like"
+    },
+    {
+      "xmin": 582.15,
+      "xmax": 582.43,
+      "text": "that"
+    },
+    {
+      "xmin": 582.43,
+      "xmax": 582.43,
+      "text": ","
+    },
+    {
+      "xmin": 582.43,
+      "xmax": 582.73,
+      "text": "so"
+    },
+    {
+      "xmin": 582.73,
+      "xmax": 583.98,
+      "text": "that"
+    },
+    {
+      "xmin": 583.98,
+      "xmax": 584.14,
+      "text": "yeah"
+    },
+    {
+      "xmin": 584.14,
+      "xmax": 584.34,
+      "text": "about"
+    },
+    {
+      "xmin": 584.34,
+      "xmax": 585.24,
+      "text": "seventeen"
+    },
+    {
+      "xmin": 585.24,
+      "xmax": 585.24,
+      "text": ","
+    },
+    {
+      "xmin": 585.24,
+      "xmax": 585.74,
+      "text": "seventeen"
+    },
+    {
+      "xmin": 585.74,
+      "xmax": 586.47,
+      "text": "pounds"
+    },
+    {
+      "xmin": 586.47,
+      "xmax": 586.47,
+      "text": ","
+    },
+    {
+      "xmin": 586.47,
+      "xmax": 586.9,
+      "text": "something"
+    },
+    {
+      "xmin": 586.9,
+      "xmax": 587.01,
+      "text": "like"
+    },
+    {
+      "xmin": 587.01,
+      "xmax": 587.57,
+      "text": "that"
+    },
+    {
+      "xmin": 587.57,
+      "xmax": 587.57,
+      "text": "."
+    },
+    {
+      "xmin": 590.86,
+      "xmax": 591.19,
+      "text": "but"
+    },
+    {
+      "xmin": 594.19,
+      "xmax": 595.19,
+      "text": "havi"
+    },
+    {
+      "xmin": 595.19,
+      "xmax": 595.54,
+      "text": "having"
+    },
+    {
+      "xmin": 595.54,
+      "xmax": 595.78,
+      "text": "said"
+    },
+    {
+      "xmin": 595.78,
+      "xmax": 595.94,
+      "text": "that"
+    },
+    {
+      "xmin": 595.94,
+      "xmax": 596.32,
+      "text": "though"
+    },
+    {
+      "xmin": 596.32,
+      "xmax": 596.32,
+      "text": ","
+    },
+    {
+      "xmin": 596.32,
+      "xmax": 596.54,
+      "text": "if"
+    },
+    {
+      "xmin": 596.54,
+      "xmax": 596.67,
+      "text": "you"
+    },
+    {
+      "xmin": 596.67,
+      "xmax": 596.87,
+      "text": "wanna"
+    },
+    {
+      "xmin": 596.87,
+      "xmax": 597.05,
+      "text": "get"
+    },
+    {
+      "xmin": 597.05,
+      "xmax": 597.18,
+      "text": "one"
+    },
+    {
+      "xmin": 597.18,
+      "xmax": 597.24,
+      "text": "of"
+    },
+    {
+      "xmin": 597.24,
+      "xmax": 598.06,
+      "text": "those"
+    },
+    {
+      "xmin": 598.06,
+      "xmax": 598.36,
+      "text": "the"
+    },
+    {
+      "xmin": 598.36,
+      "xmax": 598.49,
+      "text": "the"
+    },
+    {
+      "xmin": 598.49,
+      "xmax": 598.77,
+      "text": "ones"
+    },
+    {
+      "xmin": 598.77,
+      "xmax": 598.85,
+      "text": "on"
+    },
+    {
+      "xmin": 598.85,
+      "xmax": 598.91,
+      "text": "the"
+    },
+    {
+      "xmin": 598.91,
+      "xmax": 599.25,
+      "text": "market"
+    },
+    {
+      "xmin": 599.25,
+      "xmax": 599.32,
+      "text": "at"
+    },
+    {
+      "xmin": 599.32,
+      "xmax": 599.38,
+      "text": "the"
+    },
+    {
+      "xmin": 599.38,
+      "xmax": 599.78,
+      "text": "moment"
+    },
+    {
+      "xmin": 599.78,
+      "xmax": 599.89,
+      "text": "they're"
+    },
+    {
+      "xmin": 599.89,
+      "xmax": 600.26,
+      "text": "s"
+    },
+    {
+      "xmin": 600.26,
+      "xmax": 600.39,
+      "text": "they're"
+    },
+    {
+      "xmin": 600.39,
+      "xmax": 600.99,
+      "text": "about"
+    },
+    {
+      "xmin": 600.99,
+      "xmax": 601.27,
+      "text": "twenty"
+    },
+    {
+      "xmin": 601.27,
+      "xmax": 601.61,
+      "text": "pounds"
+    },
+    {
+      "xmin": 601.61,
+      "xmax": 603.21,
+      "text": "anyway"
+    },
+    {
+      "xmin": 603.21,
+      "xmax": 603.21,
+      "text": "."
+    },
+    {
+      "xmin": 603.21,
+      "xmax": 603.89,
+      "text": "so"
+    },
+    {
+      "xmin": 603.89,
+      "xmax": 603.89,
+      "text": ","
+    },
+    {
+      "xmin": 603.89,
+      "xmax": 604.07,
+      "text": "it'd"
+    },
+    {
+      "xmin": 604.07,
+      "xmax": 604.35,
+      "text": "still"
+    },
+    {
+      "xmin": 604.35,
+      "xmax": 604.55,
+      "text": "be"
+    },
+    {
+      "xmin": 604.55,
+      "xmax": 605.56,
+      "text": "yeah"
+    },
+    {
+      "xmin": 605.56,
+      "xmax": 605.56,
+      "text": ","
+    },
+    {
+      "xmin": 605.56,
+      "xmax": 605.72,
+      "text": "we"
+    },
+    {
+      "xmin": 605.72,
+      "xmax": 605.82,
+      "text": "had"
+    },
+    {
+      "xmin": 605.82,
+      "xmax": 605.92,
+      "text": "to"
+    },
+    {
+      "xmin": 605.92,
+      "xmax": 606.09,
+      "text": "buy"
+    },
+    {
+      "xmin": 606.09,
+      "xmax": 608.09,
+      "text": "one"
+    },
+    {
+      "xmin": 608.09,
+      "xmax": 608.09,
+      "text": "."
+    },
+    {
+      "xmin": 614.07,
+      "xmax": 614.89,
+      "text": "hmm"
+    },
+    {
+      "xmin": 614.89,
+      "xmax": 614.89,
+      "text": "."
+    },
+    {
+      "xmin": 621.46,
+      "xmax": 622.16,
+      "text": "yeah"
+    },
+    {
+      "xmin": 622.16,
+      "xmax": 622.16,
+      "text": "."
+    },
+    {
+      "xmin": 688.13,
+      "xmax": 688.44,
+      "text": "yeah"
+    },
+    {
+      "xmin": 688.44,
+      "xmax": 688.44,
+      "text": "."
+    },
+    {
+      "xmin": 691.23,
+      "xmax": 692.13,
+      "text": "yeah"
+    },
+    {
+      "xmin": 692.13,
+      "xmax": 692.13,
+      "text": "."
+    },
+    {
+      "xmin": 701.1,
+      "xmax": 701.42,
+      "text": "yeah"
+    },
+    {
+      "xmin": 701.42,
+      "xmax": 701.88,
+      "text": "uh"
+    },
+    {
+      "xmin": 701.88,
+      "xmax": 701.88,
+      "text": "."
+    },
+    {
+      "xmin": 705.18,
+      "xmax": 705.56,
+      "text": "use"
+    },
+    {
+      "xmin": 705.56,
+      "xmax": 705.74,
+      "text": "all"
+    },
+    {
+      "xmin": 705.74,
+      "xmax": 705.84,
+      "text": "the"
+    },
+    {
+      "xmin": 705.84,
+      "xmax": 706.12,
+      "text": "ones"
+    },
+    {
+      "xmin": 706.12,
+      "xmax": 706.18,
+      "text": "at"
+    },
+    {
+      "xmin": 706.18,
+      "xmax": 706.25,
+      "text": "the"
+    },
+    {
+      "xmin": 706.25,
+      "xmax": 706.48,
+      "text": "same"
+    },
+    {
+      "xmin": 706.48,
+      "xmax": 706.72,
+      "text": "time"
+    },
+    {
+      "xmin": 706.72,
+      "xmax": 706.72,
+      "text": "."
+    },
+    {
+      "xmin": 711.24,
+      "xmax": 712.85,
+      "text": "yeah"
+    },
+    {
+      "xmin": 712.85,
+      "xmax": 712.85,
+      "text": ","
+    },
+    {
+      "xmin": 712.85,
+      "xmax": 713.07,
+      "text": "'cause"
+    },
+    {
+      "xmin": 713.07,
+      "xmax": 713.24,
+      "text": "you"
+    },
+    {
+      "xmin": 747.66,
+      "xmax": 747.95,
+      "text": "yeah"
+    },
+    {
+      "xmin": 747.95,
+      "xmax": 747.95,
+      "text": "."
+    },
+    {
+      "xmin": 777.92,
+      "xmax": 778.66,
+      "text": "mm"
+    },
+    {
+      "xmin": 778.66,
+      "xmax": 778.66,
+      "text": "."
+    },
+    {
+      "xmin": 792.17,
+      "xmax": 792.62,
+      "text": "yeah"
+    },
+    {
+      "xmin": 792.62,
+      "xmax": 792.62,
+      "text": "."
+    },
+    {
+      "xmin": 819.96,
+      "xmax": 820.26,
+      "text": "yeah"
+    },
+    {
+      "xmin": 820.26,
+      "xmax": 820.26,
+      "text": "."
+    },
+    {
+      "xmin": 829.37,
+      "xmax": 830.38,
+      "text": "yeah"
+    },
+    {
+      "xmin": 830.38,
+      "xmax": 830.38,
+      "text": ","
+    },
+    {
+      "xmin": 830.38,
+      "xmax": 830.54,
+      "text": "my"
+    },
+    {
+      "xmin": 830.54,
+      "xmax": 830.95,
+      "text": "grandad's"
+    },
+    {
+      "xmin": 830.95,
+      "xmax": 831.2,
+      "text": "actually"
+    },
+    {
+      "xmin": 831.2,
+      "xmax": 831.4,
+      "text": "better"
+    },
+    {
+      "xmin": 831.4,
+      "xmax": 831.53,
+      "text": "than"
+    },
+    {
+      "xmin": 831.53,
+      "xmax": 831.74,
+      "text": "me"
+    },
+    {
+      "xmin": 831.74,
+      "xmax": 831.86,
+      "text": "at"
+    },
+    {
+      "xmin": 831.86,
+      "xmax": 832.18,
+      "text": "using"
+    },
+    {
+      "xmin": 832.18,
+      "xmax": 832.84,
+      "text": "teletext"
+    },
+    {
+      "xmin": 832.84,
+      "xmax": 832.84,
+      "text": ","
+    },
+    {
+      "xmin": 832.84,
+      "xmax": 834.05,
+      "text": "so"
+    },
+    {
+      "xmin": 834.05,
+      "xmax": 834.05,
+      "text": "."
+    },
+    {
+      "xmin": 838.64,
+      "xmax": 839.0,
+      "text": "yeah"
+    },
+    {
+      "xmin": 839.0,
+      "xmax": 839.0,
+      "text": "."
+    },
+    {
+      "xmin": 843.73,
+      "xmax": 844.63,
+      "text": "yeah"
+    },
+    {
+      "xmin": 844.63,
+      "xmax": 844.63,
+      "text": ","
+    },
+    {
+      "xmin": 844.63,
+      "xmax": 844.88,
+      "text": "what"
+    },
+    {
+      "xmin": 844.88,
+      "xmax": 844.98,
+      "text": "it"
+    },
+    {
+      "xmin": 844.98,
+      "xmax": 845.24,
+      "text": "just"
+    },
+    {
+      "xmin": 845.24,
+      "xmax": 845.43,
+      "text": "needs"
+    },
+    {
+      "xmin": 845.43,
+      "xmax": 845.58,
+      "text": "to"
+    },
+    {
+      "xmin": 845.58,
+      "xmax": 845.85,
+      "text": "be"
+    },
+    {
+      "xmin": 845.85,
+      "xmax": 846.02,
+      "text": "as"
+    },
+    {
+      "xmin": 846.02,
+      "xmax": 846.14,
+      "text": "long"
+    },
+    {
+      "xmin": 846.14,
+      "xmax": 846.24,
+      "text": "as"
+    },
+    {
+      "xmin": 846.24,
+      "xmax": 846.4,
+      "text": "it's"
+    },
+    {
+      "xmin": 846.4,
+      "xmax": 846.56,
+      "text": "sort"
+    },
+    {
+      "xmin": 846.56,
+      "xmax": 846.63,
+      "text": "of"
+    },
+    {
+      "xmin": 846.63,
+      "xmax": 847.69,
+      "text": "self-intuitive"
+    },
+    {
+      "xmin": 847.69,
+      "xmax": 847.82,
+      "text": "and"
+    },
+    {
+      "xmin": 847.82,
+      "xmax": 847.92,
+      "text": "you"
+    },
+    {
+      "xmin": 847.92,
+      "xmax": 848.84,
+      "text": "can"
+    },
+    {
+      "xmin": 848.84,
+      "xmax": 848.99,
+      "text": "can"
+    },
+    {
+      "xmin": 848.99,
+      "xmax": 849.34,
+      "text": "work"
+    },
+    {
+      "xmin": 849.34,
+      "xmax": 849.58,
+      "text": "out"
+    },
+    {
+      "xmin": 850.98,
+      "xmax": 851.17,
+      "text": "what"
+    },
+    {
+      "xmin": 851.17,
+      "xmax": 851.61,
+      "text": "everything's"
+    },
+    {
+      "xmin": 851.61,
+      "xmax": 852.17,
+      "text": "doing"
+    },
+    {
+      "xmin": 852.17,
+      "xmax": 852.17,
+      "text": ","
+    },
+    {
+      "xmin": 852.17,
+      "xmax": 852.37,
+      "text": "'cause"
+    },
+    {
+      "xmin": 852.37,
+      "xmax": 852.45,
+      "text": "i"
+    },
+    {
+      "xmin": 852.45,
+      "xmax": 852.79,
+      "text": "mean"
+    },
+    {
+      "xmin": 852.79,
+      "xmax": 852.79,
+      "text": ","
+    },
+    {
+      "xmin": 852.79,
+      "xmax": 854.35,
+      "text": "menus"
+    },
+    {
+      "xmin": 854.35,
+      "xmax": 855.2,
+      "text": "on"
+    },
+    {
+      "xmin": 855.2,
+      "xmax": 855.46,
+      "text": "sort"
+    },
+    {
+      "xmin": 855.46,
+      "xmax": 855.52,
+      "text": "of"
+    },
+    {
+      "xmin": 855.52,
+      "xmax": 856.16,
+      "text": "new"
+    },
+    {
+      "xmin": 856.16,
+      "xmax": 856.86,
+      "text": "phones"
+    },
+    {
+      "xmin": 856.86,
+      "xmax": 857.19,
+      "text": "now"
+    },
+    {
+      "xmin": 857.19,
+      "xmax": 857.69,
+      "text": "they've"
+    },
+    {
+      "xmin": 857.69,
+      "xmax": 857.88,
+      "text": "sort"
+    },
+    {
+      "xmin": 857.88,
+      "xmax": 857.94,
+      "text": "of"
+    },
+    {
+      "xmin": 857.94,
+      "xmax": 858.07,
+      "text": "got"
+    },
+    {
+      "xmin": 858.07,
+      "xmax": 858.22,
+      "text": "all"
+    },
+    {
+      "xmin": 858.22,
+      "xmax": 858.81,
+      "text": "these"
+    },
+    {
+      "xmin": 858.81,
+      "xmax": 859.24,
+      "text": "pictures"
+    },
+    {
+      "xmin": 859.24,
+      "xmax": 859.39,
+      "text": "and"
+    },
+    {
+      "xmin": 859.39,
+      "xmax": 859.74,
+      "text": "stuff"
+    },
+    {
+      "xmin": 859.74,
+      "xmax": 860.05,
+      "text": "which"
+    },
+    {
+      "xmin": 860.05,
+      "xmax": 860.4,
+      "text": "makes"
+    },
+    {
+      "xmin": 860.4,
+      "xmax": 860.5,
+      "text": "it"
+    },
+    {
+      "xmin": 860.5,
+      "xmax": 860.8,
+      "text": "fairly"
+    },
+    {
+      "xmin": 860.8,
+      "xmax": 861.16,
+      "text": "obvious"
+    },
+    {
+      "xmin": 861.16,
+      "xmax": 861.3,
+      "text": "what"
+    },
+    {
+      "xmin": 861.3,
+      "xmax": 861.4,
+      "text": "you're"
+    },
+    {
+      "xmin": 861.4,
+      "xmax": 861.64,
+      "text": "trying"
+    },
+    {
+      "xmin": 861.64,
+      "xmax": 861.73,
+      "text": "to"
+    },
+    {
+      "xmin": 861.73,
+      "xmax": 861.94,
+      "text": "do"
+    },
+    {
+      "xmin": 861.94,
+      "xmax": 861.94,
+      "text": "."
+    },
+    {
+      "xmin": 864.43,
+      "xmax": 864.66,
+      "text": "but"
+    },
+    {
+      "xmin": 864.66,
+      "xmax": 864.84,
+      "text": "i"
+    },
+    {
+      "xmin": 864.84,
+      "xmax": 865.05,
+      "text": "don't"
+    },
+    {
+      "xmin": 865.05,
+      "xmax": 865.17,
+      "text": "know"
+    },
+    {
+      "xmin": 865.17,
+      "xmax": 865.77,
+      "text": "how"
+    },
+    {
+      "xmin": 870.18,
+      "xmax": 870.37,
+      "text": "oh"
+    },
+    {
+      "xmin": 870.37,
+      "xmax": 870.69,
+      "text": "yeah"
+    },
+    {
+      "xmin": 870.69,
+      "xmax": 870.69,
+      "text": "."
+    },
+    {
+      "xmin": 885.18,
+      "xmax": 885.52,
+      "text": "yeah"
+    },
+    {
+      "xmin": 885.52,
+      "xmax": 885.52,
+      "text": ","
+    },
+    {
+      "xmin": 885.52,
+      "xmax": 885.67,
+      "text": "i"
+    },
+    {
+      "xmin": 885.67,
+      "xmax": 885.95,
+      "text": "don't"
+    },
+    {
+      "xmin": 885.95,
+      "xmax": 886.0,
+      "text": "i"
+    },
+    {
+      "xmin": 886.0,
+      "xmax": 886.28,
+      "text": "don't"
+    },
+    {
+      "xmin": 886.28,
+      "xmax": 886.67,
+      "text": "know"
+    },
+    {
+      "xmin": 886.67,
+      "xmax": 887.56,
+      "text": "how"
+    },
+    {
+      "xmin": 887.56,
+      "xmax": 888.55,
+      "text": "for"
+    },
+    {
+      "xmin": 888.55,
+      "xmax": 888.89,
+      "text": "twenty"
+    },
+    {
+      "xmin": 888.89,
+      "xmax": 889.01,
+      "text": "fi"
+    },
+    {
+      "xmin": 889.01,
+      "xmax": 889.01,
+      "text": ","
+    },
+    {
+      "xmin": 889.01,
+      "xmax": 889.53,
+      "text": "or"
+    },
+    {
+      "xmin": 889.53,
+      "xmax": 889.86,
+      "text": "twelve"
+    },
+    {
+      "xmin": 889.86,
+      "xmax": 890.29,
+      "text": "euros"
+    },
+    {
+      "xmin": 890.29,
+      "xmax": 890.78,
+      "text": "fifty"
+    },
+    {
+      "xmin": 890.78,
+      "xmax": 890.99,
+      "text": "how"
+    },
+    {
+      "xmin": 890.99,
+      "xmax": 891.26,
+      "text": "much"
+    },
+    {
+      "xmin": 891.26,
+      "xmax": 891.38,
+      "text": "of"
+    },
+    {
+      "xmin": 891.38,
+      "xmax": 892.24,
+      "text": "a"
+    },
+    {
+      "xmin": 892.24,
+      "xmax": 892.75,
+      "text": "excellent"
+    },
+    {
+      "xmin": 892.75,
+      "xmax": 893.09,
+      "text": "screen"
+    },
+    {
+      "xmin": 893.09,
+      "xmax": 893.21,
+      "text": "you"
+    },
+    {
+      "xmin": 893.21,
+      "xmax": 893.4,
+      "text": "could"
+    },
+    {
+      "xmin": 893.4,
+      "xmax": 893.7,
+      "text": "get"
+    },
+    {
+      "xmin": 893.7,
+      "xmax": 893.7,
+      "text": ","
+    },
+    {
+      "xmin": 893.7,
+      "xmax": 894.13,
+      "text": "you'd"
+    },
+    {
+      "xmin": 894.13,
+      "xmax": 894.39,
+      "text": "you'd"
+    },
+    {
+      "xmin": 894.39,
+      "xmax": 894.56,
+      "text": "have"
+    },
+    {
+      "xmin": 894.56,
+      "xmax": 894.7,
+      "text": "to"
+    },
+    {
+      "xmin": 894.7,
+      "xmax": 894.88,
+      "text": "sort"
+    },
+    {
+      "xmin": 894.88,
+      "xmax": 895.34,
+      "text": "of"
+    },
+    {
+      "xmin": 895.34,
+      "xmax": 895.55,
+      "text": "keep"
+    },
+    {
+      "xmin": 895.55,
+      "xmax": 895.68,
+      "text": "it"
+    },
+    {
+      "xmin": 895.68,
+      "xmax": 895.9,
+      "text": "down"
+    },
+    {
+      "xmin": 895.9,
+      "xmax": 896.09,
+      "text": "to"
+    },
+    {
+      "xmin": 896.09,
+      "xmax": 896.79,
+      "text": "a"
+    },
+    {
+      "xmin": 896.79,
+      "xmax": 897.08,
+      "text": "black"
+    },
+    {
+      "xmin": 897.08,
+      "xmax": 897.2,
+      "text": "and"
+    },
+    {
+      "xmin": 897.2,
+      "xmax": 897.35,
+      "text": "white"
+    },
+    {
+      "xmin": 897.35,
+      "xmax": 898.16,
+      "text": "l_c_d_"
+    },
+    {
+      "xmin": 898.16,
+      "xmax": 898.36,
+      "text": "thing"
+    },
+    {
+      "xmin": 898.36,
+      "xmax": 898.77,
+      "text": "anyway"
+    },
+    {
+      "xmin": 898.77,
+      "xmax": 898.77,
+      "text": ","
+    },
+    {
+      "xmin": 898.77,
+      "xmax": 899.01,
+      "text": "i'd"
+    },
+    {
+      "xmin": 899.01,
+      "xmax": 899.31,
+      "text": "assume"
+    },
+    {
+      "xmin": 899.31,
+      "xmax": 899.31,
+      "text": "."
+    },
+    {
+      "xmin": 949.9,
+      "xmax": 950.21,
+      "text": "y"
+    },
+    {
+      "xmin": 957.25,
+      "xmax": 957.6,
+      "text": "yeah"
+    },
+    {
+      "xmin": 957.6,
+      "xmax": 957.6,
+      "text": "."
+    },
+    {
+      "xmin": 970.68,
+      "xmax": 971.12,
+      "text": "no"
+    },
+    {
+      "xmin": 971.12,
+      "xmax": 971.46,
+      "text": "uh"
+    },
+    {
+      "xmin": 971.46,
+      "xmax": 971.68,
+      "text": "uh"
+    },
+    {
+      "xmin": 985.49,
+      "xmax": 988.8,
+      "text": "yeah"
+    },
+    {
+      "xmin": 988.8,
+      "xmax": 988.8,
+      "text": "."
+    },
+    {
+      "xmin": 988.8,
+      "xmax": 989.74,
+      "text": "just"
+    },
+    {
+      "xmin": 989.74,
+      "xmax": 990.08,
+      "text": "just"
+    },
+    {
+      "xmin": 990.08,
+      "xmax": 990.46,
+      "text": "a"
+    },
+    {
+      "xmin": 990.46,
+      "xmax": 990.76,
+      "text": "quick"
+    },
+    {
+      "xmin": 990.76,
+      "xmax": 990.97,
+      "text": "thing"
+    },
+    {
+      "xmin": 990.97,
+      "xmax": 991.27,
+      "text": "about"
+    },
+    {
+      "xmin": 991.27,
+      "xmax": 991.65,
+      "text": "the"
+    },
+    {
+      "xmin": 991.65,
+      "xmax": 992.96,
+      "text": "um"
+    },
+    {
+      "xmin": 992.96,
+      "xmax": 993.2,
+      "text": "about"
+    },
+    {
+      "xmin": 993.2,
+      "xmax": 993.36,
+      "text": "what"
+    },
+    {
+      "xmin": 993.36,
+      "xmax": 993.56,
+      "text": "you're"
+    },
+    {
+      "xmin": 993.56,
+      "xmax": 993.84,
+      "text": "saying"
+    },
+    {
+      "xmin": 993.84,
+      "xmax": 994.13,
+      "text": "about"
+    },
+    {
+      "xmin": 994.13,
+      "xmax": 994.61,
+      "text": "the"
+    },
+    {
+      "xmin": 994.61,
+      "xmax": 994.99,
+      "text": "uh"
+    },
+    {
+      "xmin": 994.99,
+      "xmax": 995.31,
+      "text": "does"
+    },
+    {
+      "xmin": 995.31,
+      "xmax": 995.54,
+      "text": "does"
+    },
+    {
+      "xmin": 995.54,
+      "xmax": 995.62,
+      "text": "it"
+    },
+    {
+      "xmin": 995.62,
+      "xmax": 995.81,
+      "text": "need"
+    },
+    {
+      "xmin": 995.81,
+      "xmax": 995.9,
+      "text": "to"
+    },
+    {
+      "xmin": 995.9,
+      "xmax": 996.08,
+      "text": "be"
+    },
+    {
+      "xmin": 996.08,
+      "xmax": 996.66,
+      "text": "fashionable"
+    },
+    {
+      "xmin": 996.66,
+      "xmax": 996.66,
+      "text": "?"
+    },
+    {
+      "xmin": 996.66,
+      "xmax": 997.27,
+      "text": "the"
+    },
+    {
+      "xmin": 997.27,
+      "xmax": 997.55,
+      "text": "sort"
+    },
+    {
+      "xmin": 997.55,
+      "xmax": 997.63,
+      "text": "of"
+    },
+    {
+      "xmin": 997.63,
+      "xmax": 997.86,
+      "text": "i"
+    },
+    {
+      "xmin": 997.86,
+      "xmax": 997.95,
+      "text": "i"
+    },
+    {
+      "xmin": 997.95,
+      "xmax": 998.18,
+      "text": "had"
+    },
+    {
+      "xmin": 998.18,
+      "xmax": 998.24,
+      "text": "a"
+    },
+    {
+      "xmin": 998.24,
+      "xmax": 998.55,
+      "text": "quick"
+    },
+    {
+      "xmin": 998.55,
+      "xmax": 998.71,
+      "text": "look"
+    },
+    {
+      "xmin": 998.71,
+      "xmax": 998.87,
+      "text": "at"
+    },
+    {
+      "xmin": 998.87,
+      "xmax": 999.15,
+      "text": "the"
+    },
+    {
+      "xmin": 999.15,
+      "xmax": 999.6,
+      "text": "company"
+    },
+    {
+      "xmin": 999.6,
+      "xmax": 1000.17,
+      "text": "website"
+    },
+    {
+      "xmin": 1000.17,
+      "xmax": 1000.41,
+      "text": "and"
+    },
+    {
+      "xmin": 1000.41,
+      "xmax": 1000.68,
+      "text": "it's"
+    },
+    {
+      "xmin": 1000.68,
+      "xmax": 1001.02,
+      "text": "like"
+    },
+    {
+      "xmin": 1001.02,
+      "xmax": 1002.07,
+      "text": "the"
+    },
+    {
+      "xmin": 1002.07,
+      "xmax": 1002.41,
+      "text": "the"
+    },
+    {
+      "xmin": 1002.41,
+      "xmax": 1002.78,
+      "text": "uh"
+    },
+    {
+      "xmin": 1002.78,
+      "xmax": 1002.95,
+      "text": "we"
+    },
+    {
+      "xmin": 1002.95,
+      "xmax": 1003.16,
+      "text": "put"
+    },
+    {
+      "xmin": 1003.16,
+      "xmax": 1003.28,
+      "text": "the"
+    },
+    {
+      "xmin": 1003.28,
+      "xmax": 1003.8,
+      "text": "fashion"
+    },
+    {
+      "xmin": 1003.8,
+      "xmax": 1004.27,
+      "text": "into"
+    },
+    {
+      "xmin": 1004.27,
+      "xmax": 1005.24,
+      "text": "electronics"
+    },
+    {
+      "xmin": 1005.24,
+      "xmax": 1005.24,
+      "text": ","
+    },
+    {
+      "xmin": 1005.24,
+      "xmax": 1005.47,
+      "text": "so"
+    },
+    {
+      "xmin": 1005.47,
+      "xmax": 1005.72,
+      "text": "i"
+    },
+    {
+      "xmin": 1005.72,
+      "xmax": 1006.5,
+      "text": "think"
+    },
+    {
+      "xmin": 1006.5,
+      "xmax": 1006.87,
+      "text": "think"
+    },
+    {
+      "xmin": 1006.87,
+      "xmax": 1007.31,
+      "text": "the"
+    },
+    {
+      "xmin": 1007.31,
+      "xmax": 1007.51,
+      "text": "whole"
+    },
+    {
+      "xmin": 1007.51,
+      "xmax": 1007.97,
+      "text": "design"
+    },
+    {
+      "xmin": 1007.97,
+      "xmax": 1008.31,
+      "text": "thing"
+    },
+    {
+      "xmin": 1008.31,
+      "xmax": 1008.52,
+      "text": "might"
+    },
+    {
+      "xmin": 1008.52,
+      "xmax": 1008.83,
+      "text": "be"
+    },
+    {
+      "xmin": 1008.83,
+      "xmax": 1009.49,
+      "text": "qui"
+    },
+    {
+      "xmin": 1009.49,
+      "xmax": 1009.68,
+      "text": "i"
+    },
+    {
+      "xmin": 1009.68,
+      "xmax": 1009.93,
+      "text": "mean"
+    },
+    {
+      "xmin": 1009.93,
+      "xmax": 1010.05,
+      "text": "you"
+    },
+    {
+      "xmin": 1010.05,
+      "xmax": 1010.36,
+      "text": "don't"
+    },
+    {
+      "xmin": 1010.36,
+      "xmax": 1011.1,
+      "text": "you"
+    },
+    {
+      "xmin": 1011.1,
+      "xmax": 1011.27,
+      "text": "you"
+    },
+    {
+      "xmin": 1011.27,
+      "xmax": 1011.41,
+      "text": "can"
+    },
+    {
+      "xmin": 1011.41,
+      "xmax": 1011.67,
+      "text": "still"
+    },
+    {
+      "xmin": 1011.67,
+      "xmax": 1011.86,
+      "text": "have"
+    },
+    {
+      "xmin": 1011.86,
+      "xmax": 1012.35,
+      "text": "plastic"
+    },
+    {
+      "xmin": 1012.35,
+      "xmax": 1012.47,
+      "text": "and"
+    },
+    {
+      "xmin": 1012.47,
+      "xmax": 1012.61,
+      "text": "it'd"
+    },
+    {
+      "xmin": 1012.61,
+      "xmax": 1013.58,
+      "text": "look"
+    },
+    {
+      "xmin": 1013.58,
+      "xmax": 1013.89,
+      "text": "quite"
+    },
+    {
+      "xmin": 1013.89,
+      "xmax": 1014.38,
+      "text": "good"
+    },
+    {
+      "xmin": 1014.38,
+      "xmax": 1014.64,
+      "text": "but"
+    },
+    {
+      "xmin": 1018.54,
+      "xmax": 1018.91,
+      "text": "yeah"
+    },
+    {
+      "xmin": 1018.91,
+      "xmax": 1018.91,
+      "text": "."
+    },
+    {
+      "xmin": 1022.0,
+      "xmax": 1022.74,
+      "text": "yeah"
+    },
+    {
+      "xmin": 1022.74,
+      "xmax": 1022.74,
+      "text": "."
+    },
+    {
+      "xmin": 1022.74,
+      "xmax": 1022.96,
+      "text": "yeah"
+    },
+    {
+      "xmin": 1022.96,
+      "xmax": 1022.96,
+      "text": "."
+    },
+    {
+      "xmin": 1042.58,
+      "xmax": 1043.43,
+      "text": "okay"
+    },
+    {
+      "xmin": 1043.43,
+      "xmax": 1043.43,
+      "text": "."
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_index": 0,
+      "text": "",
+      "tse_latency_ms": 2086.8835519067943,
+      "duration_seconds": 8.0,
+      "start_seconds": 0.0,
+      "end_seconds": 8.0
+    },
+    {
+      "chunk_index": 1,
+      "text": "",
+      "tse_latency_ms": 2006.1128712259233,
+      "duration_seconds": 7.488,
+      "start_seconds": 8.0,
+      "end_seconds": 15.488
+    },
+    {
+      "chunk_index": 2,
+      "text": "I mean, we're not",
+      "tse_latency_ms": 1545.2917921356857,
+      "duration_seconds": 5.28,
+      "start_seconds": 15.488,
+      "end_seconds": 20.768
+    },
+    {
+      "chunk_index": 3,
+      "text": "",
+      "tse_latency_ms": 1344.7701232507825,
+      "duration_seconds": 4.384,
+      "start_seconds": 20.768,
+      "end_seconds": 25.152
+    },
+    {
+      "chunk_index": 4,
+      "text": "",
+      "tse_latency_ms": 1413.776780012995,
+      "duration_seconds": 4.608,
+      "start_seconds": 25.152,
+      "end_seconds": 29.76
+    },
+    {
+      "chunk_index": 5,
+      "text": "",
+      "tse_latency_ms": 830.6945678777993,
+      "duration_seconds": 1.12,
+      "start_seconds": 29.76,
+      "end_seconds": 30.880000000000003
+    },
+    {
+      "chunk_index": 6,
+      "text": "in a",
+      "tse_latency_ms": 818.35474120453,
+      "duration_seconds": 1.024,
+      "start_seconds": 30.880000000000003,
+      "end_seconds": 31.904000000000003
+    },
+    {
+      "chunk_index": 7,
+      "text": "single city, and we're not in a single world. Yeah,",
+      "tse_latency_ms": 2090.729147195816,
+      "duration_seconds": 8.0,
+      "start_seconds": 31.904000000000003,
+      "end_seconds": 39.904
+    },
+    {
+      "chunk_index": 8,
+      "text": "okay, so thank you.",
+      "tse_latency_ms": 822.6245902478695,
+      "duration_seconds": 0.96,
+      "start_seconds": 39.904,
+      "end_seconds": 40.864000000000004
+    },
+    {
+      "chunk_index": 9,
+      "text": "",
+      "tse_latency_ms": 2091.7431758716702,
+      "duration_seconds": 8.0,
+      "start_seconds": 40.864000000000004,
+      "end_seconds": 48.864000000000004
+    },
+    {
+      "chunk_index": 10,
+      "text": "",
+      "tse_latency_ms": 2080.672384239733,
+      "duration_seconds": 8.0,
+      "start_seconds": 48.864000000000004,
+      "end_seconds": 56.864000000000004
+    },
+    {
+      "chunk_index": 11,
+      "text": "",
+      "tse_latency_ms": 2091.915600001812,
+      "duration_seconds": 8.0,
+      "start_seconds": 56.864000000000004,
+      "end_seconds": 64.864
+    },
+    {
+      "chunk_index": 12,
+      "text": "",
+      "tse_latency_ms": 2080.330423079431,
+      "duration_seconds": 8.0,
+      "start_seconds": 64.864,
+      "end_seconds": 72.864
+    },
+    {
+      "chunk_index": 13,
+      "text": "you.",
+      "tse_latency_ms": 2092.9712848737836,
+      "duration_seconds": 8.0,
+      "start_seconds": 72.864,
+      "end_seconds": 80.864
+    },
+    {
+      "chunk_index": 14,
+      "text": "",
+      "tse_latency_ms": 998.2684762217104,
+      "duration_seconds": 2.88,
+      "start_seconds": 80.864,
+      "end_seconds": 83.744
+    },
+    {
+      "chunk_index": 15,
+      "text": "",
+      "tse_latency_ms": 826.54446689412,
+      "duration_seconds": 2.016,
+      "start_seconds": 83.744,
+      "end_seconds": 85.76
+    },
+    {
+      "chunk_index": 16,
+      "text": "I'm",
+      "tse_latency_ms": 823.1146740727127,
+      "duration_seconds": 1.568,
+      "start_seconds": 85.76,
+      "end_seconds": 87.328
+    },
+    {
+      "chunk_index": 17,
+      "text": "",
+      "tse_latency_ms": 1791.018156800419,
+      "duration_seconds": 6.304,
+      "start_seconds": 87.328,
+      "end_seconds": 93.632
+    },
+    {
+      "chunk_index": 18,
+      "text": "You just changed the slide.",
+      "tse_latency_ms": 1198.1122195720673,
+      "duration_seconds": 3.744,
+      "start_seconds": 93.632,
+      "end_seconds": 97.376
+    },
+    {
+      "chunk_index": 19,
+      "text": "",
+      "tse_latency_ms": 1425.0965039245784,
+      "duration_seconds": 4.608,
+      "start_seconds": 97.376,
+      "end_seconds": 101.98400000000001
+    },
+    {
+      "chunk_index": 20,
+      "text": "world. Okay. Sorry about that. How far are we going? This way. We will do some stuff, get to know each other a bit better.",
+      "tse_latency_ms": 824.8465117067099,
+      "duration_seconds": 1.952,
+      "start_seconds": 101.98400000000001,
+      "end_seconds": 103.936
+    },
+    {
+      "chunk_index": 21,
+      "text": "",
+      "tse_latency_ms": 818.9256740733981,
+      "duration_seconds": 1.824,
+      "start_seconds": 103.936,
+      "end_seconds": 105.76
+    },
+    {
+      "chunk_index": 22,
+      "text": "feel more comfortable with each other.",
+      "tse_latency_ms": 891.4312608540058,
+      "duration_seconds": 2.144,
+      "start_seconds": 105.76,
+      "end_seconds": 107.90400000000001
+    },
+    {
+      "chunk_index": 23,
+      "text": "",
+      "tse_latency_ms": 919.2868587560952,
+      "duration_seconds": 2.368,
+      "start_seconds": 107.90400000000001,
+      "end_seconds": 110.272
+    },
+    {
+      "chunk_index": 24,
+      "text": "",
+      "tse_latency_ms": 1673.7956684082747,
+      "duration_seconds": 6.016,
+      "start_seconds": 110.272,
+      "end_seconds": 116.28800000000001
+    },
+    {
+      "chunk_index": 25,
+      "text": "",
+      "tse_latency_ms": 1540.2930588461459,
+      "duration_seconds": 5.216,
+      "start_seconds": 116.28800000000001,
+      "end_seconds": 121.504
+    },
+    {
+      "chunk_index": 26,
+      "text": "",
+      "tse_latency_ms": 1093.8123436644673,
+      "duration_seconds": 3.2,
+      "start_seconds": 121.504,
+      "end_seconds": 124.70400000000001
+    },
+    {
+      "chunk_index": 27,
+      "text": "",
+      "tse_latency_ms": 1213.8326629064977,
+      "duration_seconds": 3.84,
+      "start_seconds": 124.70400000000001,
+      "end_seconds": 128.544
+    },
+    {
+      "chunk_index": 28,
+      "text": "",
+      "tse_latency_ms": 1324.949171859771,
+      "duration_seconds": 4.192,
+      "start_seconds": 128.544,
+      "end_seconds": 132.73600000000002
+    },
+    {
+      "chunk_index": 29,
+      "text": "",
+      "tse_latency_ms": 961.7855940014124,
+      "duration_seconds": 2.592,
+      "start_seconds": 132.73600000000002,
+      "end_seconds": 135.32800000000003
+    },
+    {
+      "chunk_index": 30,
+      "text": "",
+      "tse_latency_ms": 1100.2236702479422,
+      "duration_seconds": 3.392,
+      "start_seconds": 135.32800000000003,
+      "end_seconds": 138.72000000000003
+    },
+    {
+      "chunk_index": 31,
+      "text": "",
+      "tse_latency_ms": 982.4089049361646,
+      "duration_seconds": 2.752,
+      "start_seconds": 138.72000000000003,
+      "end_seconds": 141.47200000000004
+    },
+    {
+      "chunk_index": 32,
+      "text": "",
+      "tse_latency_ms": 903.4380102530122,
+      "duration_seconds": 2.208,
+      "start_seconds": 141.47200000000004,
+      "end_seconds": 143.68000000000004
+    },
+    {
+      "chunk_index": 33,
+      "text": "",
+      "tse_latency_ms": 1642.699704039842,
+      "duration_seconds": 5.824,
+      "start_seconds": 143.68000000000004,
+      "end_seconds": 149.50400000000005
+    },
+    {
+      "chunk_index": 34,
+      "text": "a",
+      "tse_latency_ms": 1355.524003971368,
+      "duration_seconds": 4.352,
+      "start_seconds": 149.50400000000005,
+      "end_seconds": 153.85600000000005
+    },
+    {
+      "chunk_index": 35,
+      "text": "",
+      "tse_latency_ms": 1548.8597508519888,
+      "duration_seconds": 5.184,
+      "start_seconds": 153.85600000000005,
+      "end_seconds": 159.04000000000005
+    },
+    {
+      "chunk_index": 36,
+      "text": "",
+      "tse_latency_ms": 929.2700602672994,
+      "duration_seconds": 2.4,
+      "start_seconds": 159.04000000000005,
+      "end_seconds": 161.44000000000005
+    },
+    {
+      "chunk_index": 37,
+      "text": "",
+      "tse_latency_ms": 1923.0921063572168,
+      "duration_seconds": 6.816,
+      "start_seconds": 161.44000000000005,
+      "end_seconds": 168.25600000000006
+    },
+    {
+      "chunk_index": 38,
+      "text": "",
+      "tse_latency_ms": 1081.3382780179381,
+      "duration_seconds": 3.072,
+      "start_seconds": 168.25600000000006,
+      "end_seconds": 171.32800000000006
+    },
+    {
+      "chunk_index": 39,
+      "text": "get",
+      "tse_latency_ms": 1020.4379647038877,
+      "duration_seconds": 3.04,
+      "start_seconds": 171.32800000000006,
+      "end_seconds": 174.36800000000005
+    },
+    {
+      "chunk_index": 40,
+      "text": "",
+      "tse_latency_ms": 1017.5361996516585,
+      "duration_seconds": 2.976,
+      "start_seconds": 174.36800000000005,
+      "end_seconds": 177.34400000000005
+    },
+    {
+      "chunk_index": 41,
+      "text": "",
+      "tse_latency_ms": 893.6670399270952,
+      "duration_seconds": 2.08,
+      "start_seconds": 177.34400000000005,
+      "end_seconds": 179.42400000000006
+    },
+    {
+      "chunk_index": 42,
+      "text": "",
+      "tse_latency_ms": 1384.9320742301643,
+      "duration_seconds": 4.544,
+      "start_seconds": 179.42400000000006,
+      "end_seconds": 183.96800000000007
+    },
+    {
+      "chunk_index": 43,
+      "text": "",
+      "tse_latency_ms": 829.4829479418695,
+      "duration_seconds": 1.056,
+      "start_seconds": 183.96800000000007,
+      "end_seconds": 185.0240000000001
+    },
+    {
+      "chunk_index": 44,
+      "text": "",
+      "tse_latency_ms": 2090.1675331406295,
+      "duration_seconds": 8.0,
+      "start_seconds": 185.0240000000001,
+      "end_seconds": 193.0240000000001
+    },
+    {
+      "chunk_index": 45,
+      "text": "",
+      "tse_latency_ms": 2092.128458432853,
+      "duration_seconds": 8.0,
+      "start_seconds": 193.0240000000001,
+      "end_seconds": 201.0240000000001
+    },
+    {
+      "chunk_index": 46,
+      "text": "",
+      "tse_latency_ms": 2097.506772726774,
+      "duration_seconds": 8.0,
+      "start_seconds": 201.0240000000001,
+      "end_seconds": 209.0240000000001
+    },
+    {
+      "chunk_index": 47,
+      "text": "",
+      "tse_latency_ms": 2097.740968223661,
+      "duration_seconds": 8.0,
+      "start_seconds": 209.0240000000001,
+      "end_seconds": 217.0240000000001
+    },
+    {
+      "chunk_index": 48,
+      "text": "",
+      "tse_latency_ms": 2094.295070040971,
+      "duration_seconds": 8.0,
+      "start_seconds": 217.0240000000001,
+      "end_seconds": 225.0240000000001
+    },
+    {
+      "chunk_index": 49,
+      "text": "other a bit more familiar with each other a bit more familiar with each bit more familiar with each other a bit more familiar with each other a bit more familiar what we're thinking, how it's gonna go, and then the detailed design, how we're actually gonna put it in the practice room, and where it's gonna go. What are we doing? We're going to make and we're going to draw our favorite label on the whiteboard. I'll go first. So, how are we going to do this? Thank you. Wonderful. Thank you. You're welcome.",
+      "tse_latency_ms": 2100.5150410346687,
+      "duration_seconds": 8.0,
+      "start_seconds": 225.0240000000001,
+      "end_seconds": 233.0240000000001
+    },
+    {
+      "chunk_index": 50,
+      "text": "",
+      "tse_latency_ms": 2096.5714030899107,
+      "duration_seconds": 8.0,
+      "start_seconds": 233.0240000000001,
+      "end_seconds": 241.0240000000001
+    },
+    {
+      "chunk_index": 51,
+      "text": "welcome. Thank you.",
+      "tse_latency_ms": 2093.16021297127,
+      "duration_seconds": 8.0,
+      "start_seconds": 241.0240000000001,
+      "end_seconds": 249.0240000000001
+    },
+    {
+      "chunk_index": 52,
+      "text": "",
+      "tse_latency_ms": 893.7193248420954,
+      "duration_seconds": 2.112,
+      "start_seconds": 249.0240000000001,
+      "end_seconds": 251.13600000000008
+    },
+    {
+      "chunk_index": 53,
+      "text": "you.",
+      "tse_latency_ms": 1826.5807759016752,
+      "duration_seconds": 6.464,
+      "start_seconds": 251.13600000000008,
+      "end_seconds": 257.6000000000001
+    },
+    {
+      "chunk_index": 54,
+      "text": "",
+      "tse_latency_ms": 2091.987306717783,
+      "duration_seconds": 8.0,
+      "start_seconds": 257.6000000000001,
+      "end_seconds": 265.6000000000001
+    },
+    {
+      "chunk_index": 55,
+      "text": "",
+      "tse_latency_ms": 2098.9344557747245,
+      "duration_seconds": 8.0,
+      "start_seconds": 265.6000000000001,
+      "end_seconds": 273.6000000000001
+    },
+    {
+      "chunk_index": 56,
+      "text": "",
+      "tse_latency_ms": 2092.2676771879196,
+      "duration_seconds": 8.0,
+      "start_seconds": 273.6000000000001,
+      "end_seconds": 281.6000000000001
+    },
+    {
+      "chunk_index": 57,
+      "text": "",
+      "tse_latency_ms": 2097.703332081437,
+      "duration_seconds": 8.0,
+      "start_seconds": 281.6000000000001,
+      "end_seconds": 289.6000000000001
+    },
+    {
+      "chunk_index": 58,
+      "text": "",
+      "tse_latency_ms": 1889.7905051708221,
+      "duration_seconds": 6.688,
+      "start_seconds": 289.6000000000001,
+      "end_seconds": 296.28800000000007
+    },
+    {
+      "chunk_index": 59,
+      "text": "",
+      "tse_latency_ms": 2093.783704098314,
+      "duration_seconds": 8.0,
+      "start_seconds": 296.28800000000007,
+      "end_seconds": 304.28800000000007
+    },
+    {
+      "chunk_index": 60,
+      "text": "",
+      "tse_latency_ms": 2095.6544103100896,
+      "duration_seconds": 8.0,
+      "start_seconds": 304.28800000000007,
+      "end_seconds": 312.28800000000007
+    },
+    {
+      "chunk_index": 61,
+      "text": "",
+      "tse_latency_ms": 961.8520997464657,
+      "duration_seconds": 2.56,
+      "start_seconds": 312.28800000000007,
+      "end_seconds": 314.84800000000007
+    },
+    {
+      "chunk_index": 62,
+      "text": "",
+      "tse_latency_ms": 1240.8129181712866,
+      "duration_seconds": 4.0,
+      "start_seconds": 314.84800000000007,
+      "end_seconds": 318.84800000000007
+    },
+    {
+      "chunk_index": 63,
+      "text": "",
+      "tse_latency_ms": 1132.0348721928895,
+      "duration_seconds": 3.424,
+      "start_seconds": 318.84800000000007,
+      "end_seconds": 322.27200000000005
+    },
+    {
+      "chunk_index": 64,
+      "text": "Okay. I'm fairly sure we can totally work this free title. Okay. Thank you. Bye.",
+      "tse_latency_ms": 1194.7415522299707,
+      "duration_seconds": 3.712,
+      "start_seconds": 322.27200000000005,
+      "end_seconds": 325.98400000000004
+    },
+    {
+      "chunk_index": 65,
+      "text": "",
+      "tse_latency_ms": 1182.4570810422301,
+      "duration_seconds": 3.616,
+      "start_seconds": 325.98400000000004,
+      "end_seconds": 329.6
+    },
+    {
+      "chunk_index": 66,
+      "text": "Thank you.",
+      "tse_latency_ms": 836.3240510225296,
+      "duration_seconds": 1.472,
+      "start_seconds": 329.6,
+      "end_seconds": 331.072
+    },
+    {
+      "chunk_index": 67,
+      "text": "",
+      "tse_latency_ms": 824.0984072908759,
+      "duration_seconds": 1.312,
+      "start_seconds": 331.072,
+      "end_seconds": 332.384
+    },
+    {
+      "chunk_index": 68,
+      "text": "you. Thank",
+      "tse_latency_ms": 825.2778607420623,
+      "duration_seconds": 1.92,
+      "start_seconds": 332.384,
+      "end_seconds": 334.30400000000003
+    },
+    {
+      "chunk_index": 69,
+      "text": "",
+      "tse_latency_ms": 1336.5050060674548,
+      "duration_seconds": 4.192,
+      "start_seconds": 334.30400000000003,
+      "end_seconds": 338.49600000000004
+    },
+    {
+      "chunk_index": 70,
+      "text": "",
+      "tse_latency_ms": 1640.5473938211799,
+      "duration_seconds": 5.792,
+      "start_seconds": 338.49600000000004,
+      "end_seconds": 344.288
+    },
+    {
+      "chunk_index": 71,
+      "text": "",
+      "tse_latency_ms": 1335.5923919007182,
+      "duration_seconds": 4.256,
+      "start_seconds": 344.288,
+      "end_seconds": 348.544
+    },
+    {
+      "chunk_index": 72,
+      "text": "",
+      "tse_latency_ms": 831.3076863996685,
+      "duration_seconds": 1.152,
+      "start_seconds": 348.544,
+      "end_seconds": 349.69599999999997
+    },
+    {
+      "chunk_index": 73,
+      "text": "",
+      "tse_latency_ms": 820.2343811281025,
+      "duration_seconds": 1.696,
+      "start_seconds": 349.69599999999997,
+      "end_seconds": 351.392
+    },
+    {
+      "chunk_index": 74,
+      "text": "",
+      "tse_latency_ms": 2094.5286098867655,
+      "duration_seconds": 8.0,
+      "start_seconds": 351.392,
+      "end_seconds": 359.392
+    },
+    {
+      "chunk_index": 75,
+      "text": "",
+      "tse_latency_ms": 832.5646319426596,
+      "duration_seconds": 0.416,
+      "start_seconds": 359.392,
+      "end_seconds": 359.808
+    },
+    {
+      "chunk_index": 76,
+      "text": "That's",
+      "tse_latency_ms": 1690.6927656382322,
+      "duration_seconds": 6.112,
+      "start_seconds": 359.808,
+      "end_seconds": 365.92
+    },
+    {
+      "chunk_index": 77,
+      "text": "",
+      "tse_latency_ms": 830.3517689928412,
+      "duration_seconds": 1.632,
+      "start_seconds": 365.92,
+      "end_seconds": 367.552
+    },
+    {
+      "chunk_index": 78,
+      "text": "you. You",
+      "tse_latency_ms": 2094.968216959387,
+      "duration_seconds": 8.0,
+      "start_seconds": 367.552,
+      "end_seconds": 375.552
+    },
+    {
+      "chunk_index": 79,
+      "text": "",
+      "tse_latency_ms": 826.9257051870227,
+      "duration_seconds": 1.792,
+      "start_seconds": 375.552,
+      "end_seconds": 377.344
+    },
+    {
+      "chunk_index": 80,
+      "text": "",
+      "tse_latency_ms": 883.4466878324747,
+      "duration_seconds": 2.048,
+      "start_seconds": 377.344,
+      "end_seconds": 379.392
+    },
+    {
+      "chunk_index": 81,
+      "text": "",
+      "tse_latency_ms": 1450.224778149277,
+      "duration_seconds": 4.768,
+      "start_seconds": 379.392,
+      "end_seconds": 384.15999999999997
+    },
+    {
+      "chunk_index": 82,
+      "text": "Thank you.",
+      "tse_latency_ms": 2098.1348110362887,
+      "duration_seconds": 8.0,
+      "start_seconds": 384.15999999999997,
+      "end_seconds": 392.15999999999997
+    },
+    {
+      "chunk_index": 83,
+      "text": "",
+      "tse_latency_ms": 1094.2091159522533,
+      "duration_seconds": 3.2,
+      "start_seconds": 392.15999999999997,
+      "end_seconds": 395.35999999999996
+    },
+    {
+      "chunk_index": 84,
+      "text": "you. Thank you.",
+      "tse_latency_ms": 2090.410713106394,
+      "duration_seconds": 8.0,
+      "start_seconds": 395.35999999999996,
+      "end_seconds": 403.35999999999996
+    },
+    {
+      "chunk_index": 85,
+      "text": "",
+      "tse_latency_ms": 1242.675859015435,
+      "duration_seconds": 4.0,
+      "start_seconds": 403.35999999999996,
+      "end_seconds": 407.35999999999996
+    },
+    {
+      "chunk_index": 86,
+      "text": "",
+      "tse_latency_ms": 2090.5266157351434,
+      "duration_seconds": 8.0,
+      "start_seconds": 407.35999999999996,
+      "end_seconds": 415.35999999999996
+    },
+    {
+      "chunk_index": 87,
+      "text": "",
+      "tse_latency_ms": 2079.663046170026,
+      "duration_seconds": 7.168,
+      "start_seconds": 415.35999999999996,
+      "end_seconds": 422.52799999999996
+    },
+    {
+      "chunk_index": 88,
+      "text": "",
+      "tse_latency_ms": 827.0428217947483,
+      "duration_seconds": 1.792,
+      "start_seconds": 422.52799999999996,
+      "end_seconds": 424.31999999999994
+    },
+    {
+      "chunk_index": 89,
+      "text": "",
+      "tse_latency_ms": 1789.0095789916813,
+      "duration_seconds": 6.08,
+      "start_seconds": 424.31999999999994,
+      "end_seconds": 430.3999999999999
+    },
+    {
+      "chunk_index": 90,
+      "text": "",
+      "tse_latency_ms": 2092.5535238347948,
+      "duration_seconds": 8.0,
+      "start_seconds": 430.3999999999999,
+      "end_seconds": 438.3999999999999
+    },
+    {
+      "chunk_index": 91,
+      "text": "",
+      "tse_latency_ms": 965.0012906640768,
+      "duration_seconds": 2.592,
+      "start_seconds": 438.3999999999999,
+      "end_seconds": 440.9919999999999
+    },
+    {
+      "chunk_index": 92,
+      "text": "",
+      "tse_latency_ms": 828.6759317852557,
+      "duration_seconds": 1.216,
+      "start_seconds": 440.9919999999999,
+      "end_seconds": 442.2079999999999
+    },
+    {
+      "chunk_index": 93,
+      "text": "",
+      "tse_latency_ms": 823.3760469593108,
+      "duration_seconds": 1.792,
+      "start_seconds": 442.2079999999999,
+      "end_seconds": 443.9999999999999
+    },
+    {
+      "chunk_index": 94,
+      "text": "",
+      "tse_latency_ms": 823.9071746356785,
+      "duration_seconds": 1.6,
+      "start_seconds": 443.9999999999999,
+      "end_seconds": 445.5999999999999
+    },
+    {
+      "chunk_index": 95,
+      "text": "",
+      "tse_latency_ms": 2092.7613200619817,
+      "duration_seconds": 8.0,
+      "start_seconds": 445.5999999999999,
+      "end_seconds": 453.5999999999999
+    },
+    {
+      "chunk_index": 96,
+      "text": "",
+      "tse_latency_ms": 2096.9954659231007,
+      "duration_seconds": 8.0,
+      "start_seconds": 453.5999999999999,
+      "end_seconds": 461.5999999999999
+    },
+    {
+      "chunk_index": 97,
+      "text": "",
+      "tse_latency_ms": 1654.0720132179558,
+      "duration_seconds": 5.856,
+      "start_seconds": 461.5999999999999,
+      "end_seconds": 467.4559999999999
+    },
+    {
+      "chunk_index": 98,
+      "text": "",
+      "tse_latency_ms": 2102.312250994146,
+      "duration_seconds": 8.0,
+      "start_seconds": 467.4559999999999,
+      "end_seconds": 475.4559999999999
+    },
+    {
+      "chunk_index": 99,
+      "text": "",
+      "tse_latency_ms": 920.4563396051526,
+      "duration_seconds": 2.304,
+      "start_seconds": 475.4559999999999,
+      "end_seconds": 477.7599999999999
+    },
+    {
+      "chunk_index": 100,
+      "text": "",
+      "tse_latency_ms": 2096.503449138254,
+      "duration_seconds": 8.0,
+      "start_seconds": 477.7599999999999,
+      "end_seconds": 485.7599999999999
+    },
+    {
+      "chunk_index": 101,
+      "text": "",
+      "tse_latency_ms": 1575.9627036750317,
+      "duration_seconds": 5.536,
+      "start_seconds": 485.7599999999999,
+      "end_seconds": 491.2959999999999
+    },
+    {
+      "chunk_index": 102,
+      "text": "",
+      "tse_latency_ms": 2016.2751958705485,
+      "duration_seconds": 7.552,
+      "start_seconds": 491.2959999999999,
+      "end_seconds": 498.8479999999999
+    },
+    {
+      "chunk_index": 103,
+      "text": "Thank you.",
+      "tse_latency_ms": 1897.2088200971484,
+      "duration_seconds": 6.688,
+      "start_seconds": 498.8479999999999,
+      "end_seconds": 505.5359999999999
+    },
+    {
+      "chunk_index": 104,
+      "text": "",
+      "tse_latency_ms": 900.5507114343345,
+      "duration_seconds": 2.176,
+      "start_seconds": 505.5359999999999,
+      "end_seconds": 507.7119999999999
+    },
+    {
+      "chunk_index": 105,
+      "text": "",
+      "tse_latency_ms": 827.6592283509672,
+      "duration_seconds": 1.76,
+      "start_seconds": 507.7119999999999,
+      "end_seconds": 509.47199999999987
+    },
+    {
+      "chunk_index": 106,
+      "text": "",
+      "tse_latency_ms": 1120.154374744743,
+      "duration_seconds": 3.392,
+      "start_seconds": 509.47199999999987,
+      "end_seconds": 512.8639999999999
+    },
+    {
+      "chunk_index": 107,
+      "text": "",
+      "tse_latency_ms": 2093.5559612698853,
+      "duration_seconds": 8.0,
+      "start_seconds": 512.8639999999999,
+      "end_seconds": 520.8639999999999
+    },
+    {
+      "chunk_index": 108,
+      "text": "",
+      "tse_latency_ms": 1076.927243731916,
+      "duration_seconds": 3.072,
+      "start_seconds": 520.8639999999999,
+      "end_seconds": 523.9359999999999
+    },
+    {
+      "chunk_index": 109,
+      "text": "",
+      "tse_latency_ms": 924.7543192468584,
+      "duration_seconds": 2.4,
+      "start_seconds": 523.9359999999999,
+      "end_seconds": 526.3359999999999
+    },
+    {
+      "chunk_index": 110,
+      "text": "",
+      "tse_latency_ms": 827.2062400355935,
+      "duration_seconds": 1.376,
+      "start_seconds": 526.3359999999999,
+      "end_seconds": 527.7119999999999
+    },
+    {
+      "chunk_index": 111,
+      "text": "",
+      "tse_latency_ms": 823.0244312435389,
+      "duration_seconds": 1.504,
+      "start_seconds": 527.7119999999999,
+      "end_seconds": 529.2159999999999
+    },
+    {
+      "chunk_index": 112,
+      "text": "",
+      "tse_latency_ms": 827.8270540758967,
+      "duration_seconds": 2.016,
+      "start_seconds": 529.2159999999999,
+      "end_seconds": 531.2319999999999
+    },
+    {
+      "chunk_index": 113,
+      "text": "",
+      "tse_latency_ms": 2088.0832970142365,
+      "duration_seconds": 8.0,
+      "start_seconds": 531.2319999999999,
+      "end_seconds": 539.2319999999999
+    },
+    {
+      "chunk_index": 114,
+      "text": "",
+      "tse_latency_ms": 2097.2263091243804,
+      "duration_seconds": 8.0,
+      "start_seconds": 539.2319999999999,
+      "end_seconds": 547.2319999999999
+    },
+    {
+      "chunk_index": 115,
+      "text": "",
+      "tse_latency_ms": 831.8195091560483,
+      "duration_seconds": 1.12,
+      "start_seconds": 547.2319999999999,
+      "end_seconds": 548.3519999999999
+    },
+    {
+      "chunk_index": 116,
+      "text": "",
+      "tse_latency_ms": 2099.7876720502973,
+      "duration_seconds": 8.0,
+      "start_seconds": 548.3519999999999,
+      "end_seconds": 556.3519999999999
+    },
+    {
+      "chunk_index": 117,
+      "text": "",
+      "tse_latency_ms": 2096.9143761321902,
+      "duration_seconds": 8.0,
+      "start_seconds": 556.3519999999999,
+      "end_seconds": 564.3519999999999
+    },
+    {
+      "chunk_index": 118,
+      "text": "",
+      "tse_latency_ms": 1669.5489869453013,
+      "duration_seconds": 5.984,
+      "start_seconds": 564.3519999999999,
+      "end_seconds": 570.3359999999999
+    },
+    {
+      "chunk_index": 119,
+      "text": "",
+      "tse_latency_ms": 828.0320456251502,
+      "duration_seconds": 1.888,
+      "start_seconds": 570.3359999999999,
+      "end_seconds": 572.2239999999999
+    },
+    {
+      "chunk_index": 120,
+      "text": "",
+      "tse_latency_ms": 1215.968030039221,
+      "duration_seconds": 3.808,
+      "start_seconds": 572.2239999999999,
+      "end_seconds": 576.0319999999999
+    },
+    {
+      "chunk_index": 121,
+      "text": "",
+      "tse_latency_ms": 1322.1668149344623,
+      "duration_seconds": 4.128,
+      "start_seconds": 576.0319999999999,
+      "end_seconds": 580.16
+    },
+    {
+      "chunk_index": 122,
+      "text": "",
+      "tse_latency_ms": 888.4571101516485,
+      "duration_seconds": 2.112,
+      "start_seconds": 580.16,
+      "end_seconds": 582.2719999999999
+    },
+    {
+      "chunk_index": 123,
+      "text": "",
+      "tse_latency_ms": 826.2745006941259,
+      "duration_seconds": 0.928,
+      "start_seconds": 582.2719999999999,
+      "end_seconds": 583.1999999999999
+    },
+    {
+      "chunk_index": 124,
+      "text": "",
+      "tse_latency_ms": 1325.1707600429654,
+      "duration_seconds": 4.096,
+      "start_seconds": 583.1999999999999,
+      "end_seconds": 587.2959999999999
+    },
+    {
+      "chunk_index": 125,
+      "text": "",
+      "tse_latency_ms": 1022.0170998945832,
+      "duration_seconds": 3.008,
+      "start_seconds": 587.2959999999999,
+      "end_seconds": 590.304
+    },
+    {
+      "chunk_index": 126,
+      "text": "Thank you. Thank you.",
+      "tse_latency_ms": 2067.9513332434,
+      "duration_seconds": 7.744,
+      "start_seconds": 590.304,
+      "end_seconds": 598.048
+    },
+    {
+      "chunk_index": 127,
+      "text": "Thank you.",
+      "tse_latency_ms": 1361.59254796803,
+      "duration_seconds": 4.416,
+      "start_seconds": 598.048,
+      "end_seconds": 602.464
+    },
+    {
+      "chunk_index": 128,
+      "text": "",
+      "tse_latency_ms": 1331.583183258772,
+      "duration_seconds": 4.128,
+      "start_seconds": 602.464,
+      "end_seconds": 606.5920000000001
+    },
+    {
+      "chunk_index": 129,
+      "text": "",
+      "tse_latency_ms": 2087.7214707434177,
+      "duration_seconds": 8.0,
+      "start_seconds": 606.5920000000001,
+      "end_seconds": 614.5920000000001
+    },
+    {
+      "chunk_index": 130,
+      "text": "you. Thank you. Thank you.",
+      "tse_latency_ms": 970.6367552280426,
+      "duration_seconds": 2.624,
+      "start_seconds": 614.5920000000001,
+      "end_seconds": 617.2160000000001
+    },
+    {
+      "chunk_index": 131,
+      "text": "",
+      "tse_latency_ms": 827.7763649821281,
+      "duration_seconds": 0.992,
+      "start_seconds": 617.2160000000001,
+      "end_seconds": 618.2080000000001
+    },
+    {
+      "chunk_index": 132,
+      "text": "",
+      "tse_latency_ms": 825.7131017744541,
+      "duration_seconds": 1.824,
+      "start_seconds": 618.2080000000001,
+      "end_seconds": 620.032
+    },
+    {
+      "chunk_index": 133,
+      "text": "Thank",
+      "tse_latency_ms": 1219.1077759489417,
+      "duration_seconds": 3.84,
+      "start_seconds": 620.032,
+      "end_seconds": 623.8720000000001
+    },
+    {
+      "chunk_index": 134,
+      "text": "",
+      "tse_latency_ms": 1429.327151272446,
+      "duration_seconds": 4.672,
+      "start_seconds": 623.8720000000001,
+      "end_seconds": 628.5440000000001
+    },
+    {
+      "chunk_index": 135,
+      "text": "",
+      "tse_latency_ms": 835.316947195679,
+      "duration_seconds": 1.312,
+      "start_seconds": 628.5440000000001,
+      "end_seconds": 629.8560000000001
+    },
+    {
+      "chunk_index": 136,
+      "text": "",
+      "tse_latency_ms": 968.6099151149392,
+      "duration_seconds": 2.624,
+      "start_seconds": 629.8560000000001,
+      "end_seconds": 632.4800000000001
+    },
+    {
+      "chunk_index": 137,
+      "text": "",
+      "tse_latency_ms": 835.6626979075372,
+      "duration_seconds": 1.536,
+      "start_seconds": 632.4800000000001,
+      "end_seconds": 634.0160000000001
+    },
+    {
+      "chunk_index": 138,
+      "text": "you.",
+      "tse_latency_ms": 822.6922592148185,
+      "duration_seconds": 1.92,
+      "start_seconds": 634.0160000000001,
+      "end_seconds": 635.936
+    },
+    {
+      "chunk_index": 139,
+      "text": "",
+      "tse_latency_ms": 2091.1486470140517,
+      "duration_seconds": 8.0,
+      "start_seconds": 635.936,
+      "end_seconds": 643.936
+    },
+    {
+      "chunk_index": 140,
+      "text": "you. Thank you. Thank you.",
+      "tse_latency_ms": 831.4267969690263,
+      "duration_seconds": 2.016,
+      "start_seconds": 643.936,
+      "end_seconds": 645.952
+    },
+    {
+      "chunk_index": 141,
+      "text": "",
+      "tse_latency_ms": 825.4436459392309,
+      "duration_seconds": 1.696,
+      "start_seconds": 645.952,
+      "end_seconds": 647.648
+    },
+    {
+      "chunk_index": 142,
+      "text": "Yeah. Yeah. Hello. Hello.",
+      "tse_latency_ms": 824.4552840478718,
+      "duration_seconds": 0.736,
+      "start_seconds": 647.648,
+      "end_seconds": 648.384
+    },
+    {
+      "chunk_index": 143,
+      "text": "",
+      "tse_latency_ms": 905.5166277103126,
+      "duration_seconds": 2.24,
+      "start_seconds": 648.384,
+      "end_seconds": 650.624
+    },
+    {
+      "chunk_index": 144,
+      "text": "I'm.",
+      "tse_latency_ms": 2101.9190843217075,
+      "duration_seconds": 8.0,
+      "start_seconds": 650.624,
+      "end_seconds": 658.624
+    },
+    {
+      "chunk_index": 145,
+      "text": "",
+      "tse_latency_ms": 829.6473268419504,
+      "duration_seconds": 0.992,
+      "start_seconds": 658.624,
+      "end_seconds": 659.616
+    },
+    {
+      "chunk_index": 146,
+      "text": "Okay. Thank you. Okay. We're gonna go. Thank you. Oh, no. Thank you. Thank you. Thank you. Thank you. Thank you. Yeah. Thank you. Having said that, they actually want to get one of those. Yeah. Yeah. Yes. Yes. Yes. I don't think it's a case of worrying about.",
+      "tse_latency_ms": 908.284183125943,
+      "duration_seconds": 2.272,
+      "start_seconds": 659.616,
+      "end_seconds": 661.888
+    },
+    {
+      "chunk_index": 147,
+      "text": "",
+      "tse_latency_ms": 927.4280369281769,
+      "duration_seconds": 2.4,
+      "start_seconds": 661.888,
+      "end_seconds": 664.288
+    },
+    {
+      "chunk_index": 148,
+      "text": "",
+      "tse_latency_ms": 1451.8426093272865,
+      "duration_seconds": 4.864,
+      "start_seconds": 664.288,
+      "end_seconds": 669.152
+    },
+    {
+      "chunk_index": 149,
+      "text": "",
+      "tse_latency_ms": 827.7769428677857,
+      "duration_seconds": 1.376,
+      "start_seconds": 669.152,
+      "end_seconds": 670.528
+    },
+    {
+      "chunk_index": 150,
+      "text": "Okay.",
+      "tse_latency_ms": 1913.2359102368355,
+      "duration_seconds": 6.816,
+      "start_seconds": 670.528,
+      "end_seconds": 677.344
+    },
+    {
+      "chunk_index": 151,
+      "text": "",
+      "tse_latency_ms": 1315.30838040635,
+      "duration_seconds": 4.096,
+      "start_seconds": 677.344,
+      "end_seconds": 681.44
+    },
+    {
+      "chunk_index": 152,
+      "text": "",
+      "tse_latency_ms": 1238.4147187694907,
+      "duration_seconds": 3.968,
+      "start_seconds": 681.44,
+      "end_seconds": 685.408
+    },
+    {
+      "chunk_index": 153,
+      "text": "",
+      "tse_latency_ms": 1632.055938243866,
+      "duration_seconds": 5.856,
+      "start_seconds": 685.408,
+      "end_seconds": 691.264
+    },
+    {
+      "chunk_index": 154,
+      "text": "",
+      "tse_latency_ms": 1129.2168470099568,
+      "duration_seconds": 3.424,
+      "start_seconds": 691.264,
+      "end_seconds": 694.688
+    },
+    {
+      "chunk_index": 155,
+      "text": "",
+      "tse_latency_ms": 828.1212328001857,
+      "duration_seconds": 0.736,
+      "start_seconds": 694.688,
+      "end_seconds": 695.424
+    },
+    {
+      "chunk_index": 156,
+      "text": "",
+      "tse_latency_ms": 2090.0140842422843,
+      "duration_seconds": 8.0,
+      "start_seconds": 695.424,
+      "end_seconds": 703.424
+    },
+    {
+      "chunk_index": 157,
+      "text": "Yeah. Yeah.",
+      "tse_latency_ms": 829.4354067184031,
+      "duration_seconds": 1.6,
+      "start_seconds": 703.424,
+      "end_seconds": 705.024
+    },
+    {
+      "chunk_index": 158,
+      "text": "",
+      "tse_latency_ms": 1949.5532838627696,
+      "duration_seconds": 7.008,
+      "start_seconds": 705.024,
+      "end_seconds": 712.032
+    },
+    {
+      "chunk_index": 159,
+      "text": "",
+      "tse_latency_ms": 2093.3950538747013,
+      "duration_seconds": 8.0,
+      "start_seconds": 712.032,
+      "end_seconds": 720.032
+    },
+    {
+      "chunk_index": 160,
+      "text": "",
+      "tse_latency_ms": 917.8680279292166,
+      "duration_seconds": 2.336,
+      "start_seconds": 720.032,
+      "end_seconds": 722.368
+    },
+    {
+      "chunk_index": 161,
+      "text": "What",
+      "tse_latency_ms": 1997.68509529531,
+      "duration_seconds": 7.328,
+      "start_seconds": 722.368,
+      "end_seconds": 729.696
+    },
+    {
+      "chunk_index": 162,
+      "text": "",
+      "tse_latency_ms": 2101.7338717356324,
+      "duration_seconds": 8.0,
+      "start_seconds": 729.696,
+      "end_seconds": 737.696
+    },
+    {
+      "chunk_index": 163,
+      "text": "",
+      "tse_latency_ms": 1013.7601429596543,
+      "duration_seconds": 2.944,
+      "start_seconds": 737.696,
+      "end_seconds": 740.64
+    },
+    {
+      "chunk_index": 164,
+      "text": "",
+      "tse_latency_ms": 2067.820107098669,
+      "duration_seconds": 7.808,
+      "start_seconds": 740.64,
+      "end_seconds": 748.448
+    },
+    {
+      "chunk_index": 165,
+      "text": "",
+      "tse_latency_ms": 1905.8392592705786,
+      "duration_seconds": 6.688,
+      "start_seconds": 748.448,
+      "end_seconds": 755.136
+    },
+    {
+      "chunk_index": 166,
+      "text": "",
+      "tse_latency_ms": 1107.7577341347933,
+      "duration_seconds": 3.264,
+      "start_seconds": 755.136,
+      "end_seconds": 758.4
+    },
+    {
+      "chunk_index": 167,
+      "text": "",
+      "tse_latency_ms": 1780.7824397459626,
+      "duration_seconds": 6.176,
+      "start_seconds": 758.4,
+      "end_seconds": 764.576
+    },
+    {
+      "chunk_index": 168,
+      "text": "",
+      "tse_latency_ms": 1521.2826561182737,
+      "duration_seconds": 5.12,
+      "start_seconds": 764.576,
+      "end_seconds": 769.696
+    },
+    {
+      "chunk_index": 169,
+      "text": "",
+      "tse_latency_ms": 1936.9069910608232,
+      "duration_seconds": 6.912,
+      "start_seconds": 769.696,
+      "end_seconds": 776.6080000000001
+    },
+    {
+      "chunk_index": 170,
+      "text": "",
+      "tse_latency_ms": 930.3774056024849,
+      "duration_seconds": 2.432,
+      "start_seconds": 776.6080000000001,
+      "end_seconds": 779.0400000000001
+    },
+    {
+      "chunk_index": 171,
+      "text": "",
+      "tse_latency_ms": 1334.049308206886,
+      "duration_seconds": 4.224,
+      "start_seconds": 779.0400000000001,
+      "end_seconds": 783.2640000000001
+    },
+    {
+      "chunk_index": 172,
+      "text": "",
+      "tse_latency_ms": 836.1042211763561,
+      "duration_seconds": 1.824,
+      "start_seconds": 783.2640000000001,
+      "end_seconds": 785.0880000000001
+    },
+    {
+      "chunk_index": 173,
+      "text": "",
+      "tse_latency_ms": 2090.8381859771907,
+      "duration_seconds": 8.0,
+      "start_seconds": 785.0880000000001,
+      "end_seconds": 793.0880000000001
+    },
+    {
+      "chunk_index": 174,
+      "text": "",
+      "tse_latency_ms": 828.8540351204574,
+      "duration_seconds": 1.696,
+      "start_seconds": 793.0880000000001,
+      "end_seconds": 794.7840000000001
+    },
+    {
+      "chunk_index": 175,
+      "text": "",
+      "tse_latency_ms": 1651.3095670379698,
+      "duration_seconds": 5.824,
+      "start_seconds": 794.7840000000001,
+      "end_seconds": 800.6080000000001
+    },
+    {
+      "chunk_index": 176,
+      "text": "",
+      "tse_latency_ms": 1541.8293080292642,
+      "duration_seconds": 5.248,
+      "start_seconds": 800.6080000000001,
+      "end_seconds": 805.8560000000001
+    },
+    {
+      "chunk_index": 177,
+      "text": "",
+      "tse_latency_ms": 1671.6848788782954,
+      "duration_seconds": 5.92,
+      "start_seconds": 805.8560000000001,
+      "end_seconds": 811.7760000000001
+    },
+    {
+      "chunk_index": 178,
+      "text": "we can do something about that.",
+      "tse_latency_ms": 1135.9709617681801,
+      "duration_seconds": 3.456,
+      "start_seconds": 811.7760000000001,
+      "end_seconds": 815.2320000000001
+    },
+    {
+      "chunk_index": 179,
+      "text": "",
+      "tse_latency_ms": 2091.917439363897,
+      "duration_seconds": 8.0,
+      "start_seconds": 815.2320000000001,
+      "end_seconds": 823.2320000000001
+    },
+    {
+      "chunk_index": 180,
+      "text": "is, if you know what you are, you had a few years ago, 50 million credits of sort of AMP, so you all set up. So we got one of the cleverest films I've ever felt. Yeah. We kept losing the signals, so we had to program it every now and again. I think it was quite cheap as well, so that might have had some. But that was quite good, the fact that you Wow. And you don't want to. I hate. Sitting there surfing for the tally takes part. Symbols. Yeah. When you've got the main things on the front of it and a section opens up or something. I don't know. Hi. Mm hmm. Right. You want to. Spin this. Spin this. What do you want to know about this? Oh, I'm impressed. The initial menu. Man, that was nice. Good sign. Oh, yeah, LCD display. I was thinking of the same lines you. It's sort of how we make it accurate for the user. With menu. I think it's super to me. Yeah. A little bit",
+      "tse_latency_ms": 1352.038242854178,
+      "duration_seconds": 4.352,
+      "start_seconds": 823.2320000000001,
+      "end_seconds": 827.5840000000001
+    },
+    {
+      "chunk_index": 181,
+      "text": "generation would",
+      "tse_latency_ms": 836.7006639018655,
+      "duration_seconds": 1.536,
+      "start_seconds": 827.5840000000001,
+      "end_seconds": 829.12
+    },
+    {
+      "chunk_index": 182,
+      "text": "be a",
+      "tse_latency_ms": 1542.0175776816905,
+      "duration_seconds": 5.312,
+      "start_seconds": 829.12,
+      "end_seconds": 834.432
+    },
+    {
+      "chunk_index": 183,
+      "text": "",
+      "tse_latency_ms": 2094.6603710763156,
+      "duration_seconds": 7.904,
+      "start_seconds": 834.432,
+      "end_seconds": 842.336
+    },
+    {
+      "chunk_index": 184,
+      "text": "I think. I think the same. Lesser than you think. So you have a ick. You have a ick. You have a ick. You might. What do you think makes sense? I don't think they take ick things. Probably the ick things. The ick and the ick things. Right. That's the problem with ick lists of the ick. What do you think makes sense? Yeah. Probably the ick.",
+      "tse_latency_ms": 828.127461951226,
+      "duration_seconds": 1.12,
+      "start_seconds": 842.336,
+      "end_seconds": 843.456
+    },
+    {
+      "chunk_index": 185,
+      "text": "",
+      "tse_latency_ms": 825.1775838434696,
+      "duration_seconds": 0.864,
+      "start_seconds": 843.456,
+      "end_seconds": 844.32
+    },
+    {
+      "chunk_index": 186,
+      "text": "ick",
+      "tse_latency_ms": 1364.2693147994578,
+      "duration_seconds": 4.416,
+      "start_seconds": 844.32,
+      "end_seconds": 848.7360000000001
+    },
+    {
+      "chunk_index": 187,
+      "text": "",
+      "tse_latency_ms": 831.0211738571525,
+      "duration_seconds": 1.344,
+      "start_seconds": 848.7360000000001,
+      "end_seconds": 850.0800000000002
+    },
+    {
+      "chunk_index": 188,
+      "text": "",
+      "tse_latency_ms": 1190.156287048012,
+      "duration_seconds": 3.648,
+      "start_seconds": 850.0800000000002,
+      "end_seconds": 853.7280000000002
+    },
+    {
+      "chunk_index": 189,
+      "text": "",
+      "tse_latency_ms": 829.2410061694682,
+      "duration_seconds": 1.312,
+      "start_seconds": 853.7280000000002,
+      "end_seconds": 855.0400000000002
+    },
+    {
+      "chunk_index": 190,
+      "text": "",
+      "tse_latency_ms": 824.5760081335902,
+      "duration_seconds": 1.184,
+      "start_seconds": 855.0400000000002,
+      "end_seconds": 856.2240000000002
+    },
+    {
+      "chunk_index": 191,
+      "text": "",
+      "tse_latency_ms": 1903.1608570367098,
+      "duration_seconds": 6.688,
+      "start_seconds": 856.2240000000002,
+      "end_seconds": 862.9120000000001
+    },
+    {
+      "chunk_index": 192,
+      "text": "",
+      "tse_latency_ms": 1082.4094898998737,
+      "duration_seconds": 3.072,
+      "start_seconds": 862.9120000000001,
+      "end_seconds": 865.9840000000002
+    },
+    {
+      "chunk_index": 193,
+      "text": "",
+      "tse_latency_ms": 1797.438485082239,
+      "duration_seconds": 6.272,
+      "start_seconds": 865.9840000000002,
+      "end_seconds": 872.2560000000002
+    },
+    {
+      "chunk_index": 194,
+      "text": "I don't know how. I don't like, you know, the new phones that kind of got a Windows-based",
+      "tse_latency_ms": 1250.9118057787418,
+      "duration_seconds": 4.032,
+      "start_seconds": 872.2560000000002,
+      "end_seconds": 876.2880000000002
+    },
+    {
+      "chunk_index": 195,
+      "text": "",
+      "tse_latency_ms": 2002.772767096758,
+      "duration_seconds": 7.392,
+      "start_seconds": 876.2880000000002,
+      "end_seconds": 883.6800000000003
+    },
+    {
+      "chunk_index": 196,
+      "text": "running system. I have not got a new one, but my friend got a new",
+      "tse_latency_ms": 1228.2672333531082,
+      "duration_seconds": 3.936,
+      "start_seconds": 883.6800000000003,
+      "end_seconds": 887.6160000000003
+    },
+    {
+      "chunk_index": 197,
+      "text": "one. Let's try to do things with it. And I just kept getting lost, but let's just see.",
+      "tse_latency_ms": 828.1261008232832,
+      "duration_seconds": 0.8,
+      "start_seconds": 887.6160000000003,
+      "end_seconds": 888.4160000000003
+    },
+    {
+      "chunk_index": 198,
+      "text": "",
+      "tse_latency_ms": 1193.2182693853974,
+      "duration_seconds": 3.712,
+      "start_seconds": 888.4160000000003,
+      "end_seconds": 892.1280000000003
+    },
+    {
+      "chunk_index": 199,
+      "text": "",
+      "tse_latency_ms": 1433.1720871850848,
+      "duration_seconds": 4.672,
+      "start_seconds": 892.1280000000003,
+      "end_seconds": 896.8000000000003
+    },
+    {
+      "chunk_index": 200,
+      "text": "",
+      "tse_latency_ms": 829.9303441308439,
+      "duration_seconds": 0.544,
+      "start_seconds": 896.8000000000003,
+      "end_seconds": 897.3440000000003
+    },
+    {
+      "chunk_index": 201,
+      "text": "",
+      "tse_latency_ms": 2071.1702150292695,
+      "duration_seconds": 7.84,
+      "start_seconds": 897.3440000000003,
+      "end_seconds": 905.1840000000003
+    },
+    {
+      "chunk_index": 202,
+      "text": "",
+      "tse_latency_ms": 997.2753426991403,
+      "duration_seconds": 2.784,
+      "start_seconds": 905.1840000000003,
+      "end_seconds": 907.9680000000003
+    },
+    {
+      "chunk_index": 203,
+      "text": "",
+      "tse_latency_ms": 1447.0431730151176,
+      "duration_seconds": 4.768,
+      "start_seconds": 907.9680000000003,
+      "end_seconds": 912.7360000000003
+    },
+    {
+      "chunk_index": 204,
+      "text": "get on with it. Let's",
+      "tse_latency_ms": 928.7762739695609,
+      "duration_seconds": 2.4,
+      "start_seconds": 912.7360000000003,
+      "end_seconds": 915.1360000000003
+    },
+    {
+      "chunk_index": 205,
+      "text": "",
+      "tse_latency_ms": 827.99963792786,
+      "duration_seconds": 1.6,
+      "start_seconds": 915.1360000000003,
+      "end_seconds": 916.7360000000003
+    },
+    {
+      "chunk_index": 206,
+      "text": "Okay,",
+      "tse_latency_ms": 824.1813350468874,
+      "duration_seconds": 1.664,
+      "start_seconds": 916.7360000000003,
+      "end_seconds": 918.4000000000003
+    },
+    {
+      "chunk_index": 207,
+      "text": "let's start",
+      "tse_latency_ms": 1378.2806820236146,
+      "duration_seconds": 4.512,
+      "start_seconds": 918.4000000000003,
+      "end_seconds": 922.9120000000003
+    },
+    {
+      "chunk_index": 208,
+      "text": "the action as well. It says",
+      "tse_latency_ms": 1439.825003966689,
+      "duration_seconds": 4.8,
+      "start_seconds": 922.9120000000003,
+      "end_seconds": 927.7120000000002
+    },
+    {
+      "chunk_index": 209,
+      "text": "",
+      "tse_latency_ms": 2089.8090130649507,
+      "duration_seconds": 8.0,
+      "start_seconds": 927.7120000000002,
+      "end_seconds": 935.7120000000002
+    },
+    {
+      "chunk_index": 210,
+      "text": "it's on the screen, but as long as they can be there, that's fine. It's kind of a dual function. You've got the basic buttons just for your playing the program. With obvious pictures, obvious symbols, and that's where you control recording and things like that.",
+      "tse_latency_ms": 1363.2333823479712,
+      "duration_seconds": 4.48,
+      "start_seconds": 935.7120000000002,
+      "end_seconds": 940.1920000000002
+    },
+    {
+      "chunk_index": 211,
+      "text": "",
+      "tse_latency_ms": 1983.8798292912543,
+      "duration_seconds": 7.296,
+      "start_seconds": 940.1920000000002,
+      "end_seconds": 947.4880000000003
+    },
+    {
+      "chunk_index": 212,
+      "text": "the other thing.",
+      "tse_latency_ms": 1093.4046041220427,
+      "duration_seconds": 3.232,
+      "start_seconds": 947.4880000000003,
+      "end_seconds": 950.7200000000003
+    },
+    {
+      "chunk_index": 213,
+      "text": "",
+      "tse_latency_ms": 827.3917199112475,
+      "duration_seconds": 0.8,
+      "start_seconds": 950.7200000000003,
+      "end_seconds": 951.5200000000002
+    },
+    {
+      "chunk_index": 214,
+      "text": "",
+      "tse_latency_ms": 2092.867100145668,
+      "duration_seconds": 8.0,
+      "start_seconds": 951.5200000000002,
+      "end_seconds": 959.5200000000002
+    },
+    {
+      "chunk_index": 215,
+      "text": "",
+      "tse_latency_ms": 2097.1794351935387,
+      "duration_seconds": 8.0,
+      "start_seconds": 959.5200000000002,
+      "end_seconds": 967.5200000000002
+    },
+    {
+      "chunk_index": 216,
+      "text": "that you don't",
+      "tse_latency_ms": 1449.2166871204972,
+      "duration_seconds": 4.8,
+      "start_seconds": 967.5200000000002,
+      "end_seconds": 972.3200000000002
+    },
+    {
+      "chunk_index": 217,
+      "text": "need to be able to share something with the teacher. You're still sitting with the scene for a long time. The line. The view. It's fine. The lines. You are working. It looks fine for a long time. What else? The",
+      "tse_latency_ms": 1843.6748296953738,
+      "duration_seconds": 6.624,
+      "start_seconds": 972.3200000000002,
+      "end_seconds": 978.9440000000002
+    },
+    {
+      "chunk_index": 218,
+      "text": "",
+      "tse_latency_ms": 828.0975790694356,
+      "duration_seconds": 1.44,
+      "start_seconds": 978.9440000000002,
+      "end_seconds": 980.3840000000002
+    },
+    {
+      "chunk_index": 219,
+      "text": "",
+      "tse_latency_ms": 1013.5045610368252,
+      "duration_seconds": 2.976,
+      "start_seconds": 980.3840000000002,
+      "end_seconds": 983.3600000000002
+    },
+    {
+      "chunk_index": 220,
+      "text": "",
+      "tse_latency_ms": 827.0758329890668,
+      "duration_seconds": 1.696,
+      "start_seconds": 983.3600000000002,
+      "end_seconds": 985.0560000000003
+    },
+    {
+      "chunk_index": 221,
+      "text": "",
+      "tse_latency_ms": 1428.8167683407664,
+      "duration_seconds": 4.704,
+      "start_seconds": 985.0560000000003,
+      "end_seconds": 989.7600000000002
+    },
+    {
+      "chunk_index": 222,
+      "text": "",
+      "tse_latency_ms": 968.0822482332587,
+      "duration_seconds": 2.592,
+      "start_seconds": 989.7600000000002,
+      "end_seconds": 992.3520000000002
+    },
+    {
+      "chunk_index": 223,
+      "text": "",
+      "tse_latency_ms": 972.8554841130972,
+      "duration_seconds": 2.656,
+      "start_seconds": 992.3520000000002,
+      "end_seconds": 995.0080000000002
+    },
+    {
+      "chunk_index": 224,
+      "text": "I",
+      "tse_latency_ms": 2033.6491609923542,
+      "duration_seconds": 6.848,
+      "start_seconds": 995.0080000000002,
+      "end_seconds": 1001.8560000000001
+    },
+    {
+      "chunk_index": 225,
+      "text": "",
+      "tse_latency_ms": 2094.3752941675484,
+      "duration_seconds": 8.0,
+      "start_seconds": 1001.8560000000001,
+      "end_seconds": 1009.8560000000001
+    },
+    {
+      "chunk_index": 226,
+      "text": "The line. I think that's probably about it. Yeah, I think that's about it. Just think about it for a moment. I'll give it a second thought. It doesn't need to be fashionable. I have a quick company website and it's like the... Yeah, one of the most fashionable websites. Ah, really? Yeah. Okay. Sure.",
+      "tse_latency_ms": 829.9721321091056,
+      "duration_seconds": 0.832,
+      "start_seconds": 1009.8560000000001,
+      "end_seconds": 1010.6880000000001
+    },
+    {
+      "chunk_index": 227,
+      "text": "",
+      "tse_latency_ms": 968.8480026088655,
+      "duration_seconds": 2.624,
+      "start_seconds": 1010.6880000000001,
+      "end_seconds": 1013.3120000000001
+    },
+    {
+      "chunk_index": 228,
+      "text": "You can still have plastic",
+      "tse_latency_ms": 2089.3349978141487,
+      "duration_seconds": 8.0,
+      "start_seconds": 1013.3120000000001,
+      "end_seconds": 1021.3120000000001
+    },
+    {
+      "chunk_index": 229,
+      "text": "and it'd look quite good, but... Yeah. He's",
+      "tse_latency_ms": 827.6512827724218,
+      "duration_seconds": 1.664,
+      "start_seconds": 1021.3120000000001,
+      "end_seconds": 1022.9760000000001
+    },
+    {
+      "chunk_index": 230,
+      "text": "in plastic. Yeah.",
+      "tse_latency_ms": 2097.2147891297936,
+      "duration_seconds": 8.0,
+      "start_seconds": 1022.9760000000001,
+      "end_seconds": 1030.976
+    },
+    {
+      "chunk_index": 231,
+      "text": "",
+      "tse_latency_ms": 937.8022169694304,
+      "duration_seconds": 2.496,
+      "start_seconds": 1030.976,
+      "end_seconds": 1033.4720000000002
+    },
+    {
+      "chunk_index": 232,
+      "text": "Yeah.",
+      "tse_latency_ms": 828.7023361772299,
+      "duration_seconds": 1.632,
+      "start_seconds": 1033.4720000000002,
+      "end_seconds": 1035.1040000000003
+    },
+    {
+      "chunk_index": 233,
+      "text": "",
+      "tse_latency_ms": 1367.1614211052656,
+      "duration_seconds": 4.448,
+      "start_seconds": 1035.1040000000003,
+      "end_seconds": 1039.5520000000004
+    },
+    {
+      "chunk_index": 234,
+      "text": "",
+      "tse_latency_ms": 831.4043921418488,
+      "duration_seconds": 0.992,
+      "start_seconds": 1039.5520000000004,
+      "end_seconds": 1040.5440000000003
+    },
+    {
+      "chunk_index": 235,
+      "text": "",
+      "tse_latency_ms": 1249.6758312918246,
+      "duration_seconds": 4.064,
+      "start_seconds": 1040.5440000000003,
+      "end_seconds": 1044.6080000000004
+    },
+    {
+      "chunk_index": 236,
+      "text": "",
+      "tse_latency_ms": 1429.792928043753,
+      "duration_seconds": 4.672,
+      "start_seconds": 1044.6080000000004,
+      "end_seconds": 1049.2800000000004
+    },
+    {
+      "chunk_index": 237,
+      "text": "",
+      "tse_latency_ms": 831.9673147052526,
+      "duration_seconds": 0.064,
+      "start_seconds": 1049.2800000000004,
+      "end_seconds": 1049.3440000000005
+    },
+    {
+      "chunk_index": 238,
+      "text": "So, in reality that's stuff that you'd be buying. I don't know. So... Right. Yeah. Okay, that's a good point. Okay.",
+      "tse_latency_ms": 0.0,
+      "duration_seconds": 0.0,
+      "start_seconds": 1049.3440000000005,
+      "end_seconds": 1049.3440000000005
+    }
+  ],
+  "final_text": "I mean, we're not in a single city, and we're not in a single world. Yeah, okay, so thank you. you. I'm You just changed the slide. world. Okay. Sorry about that. How far are we going? This way. We will do some stuff, get to know each other a bit better. feel more comfortable with each other. a get other a bit more familiar with each other a bit more familiar with each bit more familiar with each other a bit more familiar with each other a bit more familiar what we're thinking, how it's gonna go, and then the detailed design, how we're actually gonna put it in the practice room, and where it's gonna go. What are we doing? We're going to make and we're going to draw our favorite label on the whiteboard. I'll go first. So, how are we going to do this? Thank you. Wonderful. Thank you. You're welcome. welcome. Thank you. you. Okay. I'm fairly sure we can totally work this free title. Okay. Thank you. Bye. Thank you. you. Thank That's you. You Thank you. you. Thank you. Thank you. Thank you. Thank you. Thank you. you. Thank you. Thank you. Thank you. you. Thank you. Thank you. Yeah. Yeah. Hello. Hello. I'm. Okay. Thank you. Okay. We're gonna go. Thank you. Oh, no. Thank you. Thank you. Thank you. Thank you. Thank you. Yeah. Thank you. Having said that, they actually want to get one of those. Yeah. Yeah. Yes. Yes. Yes. I don't think it's a case of worrying about. Okay. Yeah. Yeah. What we can do something about that. is, if you know what you are, you had a few years ago, 50 million credits of sort of AMP, so you all set up. So we got one of the cleverest films I've ever felt. Yeah. We kept losing the signals, so we had to program it every now and again. I think it was quite cheap as well, so that might have had some. But that was quite good, the fact that you Wow. And you don't want to. I hate. Sitting there surfing for the tally takes part. Symbols. Yeah. When you've got the main things on the front of it and a section opens up or something. I don't know. Hi. Mm hmm. Right. You want to. Spin this. Spin this. What do you want to know about this? Oh, I'm impressed. The initial menu. Man, that was nice. Good sign. Oh, yeah, LCD display. I was thinking of the same lines you. It's sort of how we make it accurate for the user. With menu. I think it's super to me. Yeah. A little bit generation would be a I think. I think the same. Lesser than you think. So you have a ick. You have a ick. You have a ick. You might. What do you think makes sense? I don't think they take ick things. Probably the ick things. The ick and the ick things. Right. That's the problem with ick lists of the ick. What do you think makes sense? Yeah. Probably the ick. ick I don't know how. I don't like, you know, the new phones that kind of got a Windows-based running system. I have not got a new one, but my friend got a new one. Let's try to do things with it. And I just kept getting lost, but let's just see. get on with it. Let's Okay, let's start the action as well. It says it's on the screen, but as long as they can be there, that's fine. It's kind of a dual function. You've got the basic buttons just for your playing the program. With obvious pictures, obvious symbols, and that's where you control recording and things like that. the other thing. that you don't need to be able to share something with the teacher. You're still sitting with the scene for a long time. The line. The view. It's fine. The lines. You are working. It looks fine for a long time. What else? The I The line. I think that's probably about it. Yeah, I think that's about it. Just think about it for a moment. I'll give it a second thought. It doesn't need to be fashionable. I have a quick company website and it's like the... Yeah, one of the most fashionable websites. Ah, really? Yeah. Okay. Sure. You can still have plastic and it'd look quite good, but... Yeah. He's in plastic. Yeah. Yeah. So, in reality that's stuff that you'd be buying. I don't know. So... Right. Yeah. Okay, that's a good point. Okay.",
+  "normalized": {
+    "reference_word": "it's sitting down yeah i'll have a go thanks alright okay well since you guys have chosen the ones i wanted to do i'll have to have to go for something a bit random and also my drawing skill isn't that great so yeah okay now i'm gonna have to change what is was originally gonna be because that looks like a beak now so yeah it can be a crocodile it can be a crocodile well it was it was an at first firstly it was an attempt at a t rex and then it sort of changed into a pelican but it can be a crocodile now actually yeah and uh i'll have to think on the spot of uh things that it is um uh scary uh strong yeah that's about it i think uh uh wo hmm okay uh s uh okay some sort of bird ah eagle right okay they're good at golf yeah no yeah an eagle it's about mm mm yeah yeah yeah something like that so that yeah about seventeen seventeen pounds something like that but havi having said that though if you wanna get one of those the the ones on the market at the moment they're s they're about twenty pounds anyway so it'd still be yeah we had to buy one hmm yeah yeah yeah yeah uh use all the ones at the same time yeah 'cause you yeah mm yeah yeah yeah my grandad's actually better than me at using teletext so yeah yeah what it just needs to be as long as it's sort of self intuitive and you can can work out what everything's doing 'cause i mean menus on sort of new phones now they've sort of got all these pictures and stuff which makes it fairly obvious what you're trying to do but i don't know how oh yeah yeah i don't i don't know how for twenty fi or twelve euros fifty how much of a excellent screen you could get you'd you'd have to sort of keep it down to a black and white l c d thing anyway i'd assume y yeah no uh uh yeah just just a quick thing about the um about what you're saying about the uh does does it need to be fashionable the sort of i i had a quick look at the company website and it's like the the uh we put the fashion into electronics so i think think the whole design thing might be qui i mean you don't you you can still have plastic and it'd look quite good but yeah yeah yeah okay",
+    "reference_char": "it'ssittingdownyeahi'llhaveagothanksalrightokaywellsinceyouguyshavechosentheonesiwantedtodoi'llhavetohavetogoforsomethingabitrandomandalsomydrawingskillisn'tthatgreatsoyeahokaynowi'mgonnahavetochangewhatiswasoriginallygonnabebecausethatlookslikeabeaknowsoyeahitcanbeacrocodileitcanbeacrocodilewellitwasitwasanatfirstfirstlyitwasanattemptatatrexandthenitsortofchangedintoapelicanbutitcanbeacrocodilenowactuallyyeahanduhi'llhavetothinkonthespotofuhthingsthatitisumuhscaryuhstrongyeahthat'saboutitithinkuhuhwohmmokayuhsuhokaysomesortofbirdaheaglerightokaythey'regoodatgolfyeahnoyeahaneagleit'saboutmmmmyeahyeahyeahsomethinglikethatsothatyeahaboutseventeenseventeenpoundssomethinglikethatbuthavihavingsaidthatthoughifyouwannagetoneofthosethetheonesonthemarketatthemomentthey'resthey'reabouttwentypoundsanywaysoit'dstillbeyeahwehadtobuyonehmmyeahyeahyeahyeahuhusealltheonesatthesametimeyeah'causeyouyeahmmyeahyeahyeahmygrandad'sactuallybetterthanmeatusingteletextsoyeahyeahwhatitjustneedstobeaslongasit'ssortofselfintuitiveandyoucancanworkoutwhateverything'sdoing'causeimeanmenusonsortofnewphonesnowthey'vesortofgotallthesepicturesandstuffwhichmakesitfairlyobviouswhatyou'retryingtodobutidon'tknowhowohyeahyeahidon'tidon'tknowhowfortwentyfiortwelveeurosfiftyhowmuchofaexcellentscreenyoucouldgetyou'dyou'dhavetosortofkeepitdowntoablackandwhitelcdthinganywayi'dassumeyyeahnouhuhyeahjustjustaquickthingabouttheumaboutwhatyou'resayingabouttheuhdoesdoesitneedtobefashionablethesortofiihadaquicklookatthecompanywebsiteandit'slikethetheuhweputthefashionintoelectronicssoithinkthinkthewholedesignthingmightbequiimeanyoudon'tyouyoucanstillhaveplasticandit'dlookquitegoodbutyeahyeahyeahokay",
+    "hypothesis_word": "i mean we're not in a single city and we're not in a single world yeah okay so thank you you i'm you just changed the slide world okay sorry about that how far are we going this way we will do some stuff get to know each other a bit better feel more comfortable with each other a get other a bit more familiar with each other a bit more familiar with each bit more familiar with each other a bit more familiar with each other a bit more familiar what we're thinking how it's gonna go and then the detailed design how we're actually gonna put it in the practice room and where it's gonna go what are we doing we're going to make and we're going to draw our favorite label on the whiteboard i'll go first so how are we going to do this thank you wonderful thank you you're welcome welcome thank you you okay i'm fairly sure we can totally work this free title okay thank you bye thank you you thank that's you you thank you you thank you thank you thank you thank you thank you you thank you thank you thank you you thank you thank you yeah yeah hello hello i'm okay thank you okay we're gonna go thank you oh no thank you thank you thank you thank you thank you yeah thank you having said that they actually want to get one of those yeah yeah yes yes yes i don't think it's a case of worrying about okay yeah yeah what we can do something about that is if you know what you are you had a few years ago 50 million credits of sort of amp so you all set up so we got one of the cleverest films i've ever felt yeah we kept losing the signals so we had to program it every now and again i think it was quite cheap as well so that might have had some but that was quite good the fact that you wow and you don't want to i hate sitting there surfing for the tally takes part symbols yeah when you've got the main things on the front of it and a section opens up or something i don't know hi mm hmm right you want to spin this spin this what do you want to know about this oh i'm impressed the initial menu man that was nice good sign oh yeah lcd display i was thinking of the same lines you it's sort of how we make it accurate for the user with menu i think it's super to me yeah a little bit generation would be a i think i think the same lesser than you think so you have a ick you have a ick you have a ick you might what do you think makes sense i don't think they take ick things probably the ick things the ick and the ick things right that's the problem with ick lists of the ick what do you think makes sense yeah probably the ick ick i don't know how i don't like you know the new phones that kind of got a windows based running system i have not got a new one but my friend got a new one let's try to do things with it and i just kept getting lost but let's just see get on with it let's okay let's start the action as well it says it's on the screen but as long as they can be there that's fine it's kind of a dual function you've got the basic buttons just for your playing the program with obvious pictures obvious symbols and that's where you control recording and things like that the other thing that you don't need to be able to share something with the teacher you're still sitting with the scene for a long time the line the view it's fine the lines you are working it looks fine for a long time what else the i the line i think that's probably about it yeah i think that's about it just think about it for a moment i'll give it a second thought it doesn't need to be fashionable i have a quick company website and it's like the yeah one of the most fashionable websites ah really yeah okay sure you can still have plastic and it'd look quite good but yeah he's in plastic yeah yeah so in reality that's stuff that you'd be buying i don't know so right yeah okay that's a good point okay",
+    "hypothesis_char": "imeanwe'renotinasinglecityandwe'renotinasingleworldyeahokaysothankyouyoui'myoujustchangedtheslideworldokaysorryaboutthathowfararewegoingthiswaywewilldosomestuffgettoknoweachotherabitbetterfeelmorecomfortablewitheachotheragetotherabitmorefamiliarwitheachotherabitmorefamiliarwitheachbitmorefamiliarwitheachotherabitmorefamiliarwitheachotherabitmorefamiliarwhatwe'rethinkinghowit'sgonnagoandthenthedetaileddesignhowwe'reactuallygonnaputitinthepracticeroomandwhereit'sgonnagowhatarewedoingwe'regoingtomakeandwe'regoingtodrawourfavoritelabelonthewhiteboardi'llgofirstsohowarewegoingtodothisthankyouwonderfulthankyouyou'rewelcomewelcomethankyouyouokayi'mfairlysurewecantotallyworkthisfreetitleokaythankyoubyethankyouyouthankthat'syouyouthankyouyouthankyouthankyouthankyouthankyouthankyouyouthankyouthankyouthankyouyouthankyouthankyouyeahyeahhellohelloi'mokaythankyouokaywe'regonnagothankyouohnothankyouthankyouthankyouthankyouthankyouyeahthankyouhavingsaidthattheyactuallywanttogetoneofthoseyeahyeahyesyesyesidon'tthinkit'sacaseofworryingaboutokayyeahyeahwhatwecandosomethingaboutthatisifyouknowwhatyouareyouhadafewyearsago50millioncreditsofsortofampsoyouallsetupsowegotoneofthecleverestfilmsi'veeverfeltyeahwekeptlosingthesignalssowehadtoprogramiteverynowandagainithinkitwasquitecheapaswellsothatmighthavehadsomebutthatwasquitegoodthefactthatyouwowandyoudon'twanttoihatesittingtheresurfingforthetallytakespartsymbolsyeahwhenyou'vegotthemainthingsonthefrontofitandasectionopensuporsomethingidon'tknowhimmhmmrightyouwanttospinthisspinthiswhatdoyouwanttoknowaboutthisohi'mimpressedtheinitialmenumanthatwasnicegoodsignohyeahlcddisplayiwasthinkingofthesamelinesyouit'ssortofhowwemakeitaccuratefortheuserwithmenuithinkit'ssupertomeyeahalittlebitgenerationwouldbeaithinkithinkthesamelesserthanyouthinksoyouhaveaickyouhaveaickyouhaveaickyoumightwhatdoyouthinkmakessenseidon'tthinktheytakeickthingsprobablytheickthingstheickandtheickthingsrightthat'stheproblemwithicklistsoftheickwhatdoyouthinkmakessenseyeahprobablytheickickidon'tknowhowidon'tlikeyouknowthenewphonesthatkindofgotawindowsbasedrunningsystemihavenotgotanewonebutmyfriendgotanewonelet'strytodothingswithitandijustkeptgettinglostbutlet'sjustseegetonwithitlet'sokaylet'sstarttheactionaswellitsaysit'sonthescreenbutaslongastheycanbetherethat'sfineit'skindofadualfunctionyou'vegotthebasicbuttonsjustforyourplayingtheprogramwithobviouspicturesobvioussymbolsandthat'swhereyoucontrolrecordingandthingslikethattheotherthingthatyoudon'tneedtobeabletosharesomethingwiththeteacheryou'restillsittingwiththesceneforalongtimethelinetheviewit'sfinethelinesyouareworkingitlooksfineforalongtimewhatelsetheithelineithinkthat'sprobablyaboutityeahithinkthat'saboutitjustthinkaboutitforamomenti'llgiveitasecondthoughtitdoesn'tneedtobefashionableihaveaquickcompanywebsiteandit'sliketheyeahoneofthemostfashionablewebsitesahreallyyeahokaysureyoucanstillhaveplasticandit'dlookquitegoodbutyeahhe'sinplasticyeahyeahsoinrealitythat'sstuffthatyou'dbebuyingidon'tknowsorightyeahokaythat'sagoodpointokay"
+  },
+  "metrics": {
+    "wer": 1.5711060948081264,
+    "cer": 1.306865671641791,
+    "speech_seconds": 162.85000000000053
+  }
+}

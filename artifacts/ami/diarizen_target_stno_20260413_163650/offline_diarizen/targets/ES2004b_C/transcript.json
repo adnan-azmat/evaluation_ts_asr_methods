@@ -1,0 +1,471 @@
+{
+  "segments": [
+    {
+      "start_time": 26.42,
+      "end_time": 28.08,
+      "text": "no not really sure"
+    },
+    {
+      "start_time": 176.5,
+      "end_time": 179.32,
+      "text": "ok yeah i will go first nice crowd thing"
+    },
+    {
+      "start_time": 191.58,
+      "end_time": 193.04,
+      "text": "ok just press alt f n"
+    },
+    {
+      "start_time": 196.8,
+      "end_time": 197.34,
+      "text": "oh yeah"
+    },
+    {
+      "start_time": 200.98,
+      "end_time": 201.36,
+      "text": "that right"
+    },
+    {
+      "start_time": 203.68,
+      "end_time": 204.06,
+      "text": "failure"
+    },
+    {
+      "start_time": 209.36,
+      "end_time": 209.62,
+      "text": "yep"
+    },
+    {
+      "start_time": 210.0,
+      "end_time": 210.62,
+      "text": "yep there we go"
+    },
+    {
+      "start_time": 212.54,
+      "end_time": 219.04,
+      "text": "kay this is the working design presented by me the industrial design extra i am there"
+    },
+    {
+      "start_time": 219.98,
+      "end_time": 223.2,
+      "text": "kay this is where i went a bit mad with powerpoint so"
+    },
+    {
+      "start_time": 225.02,
+      "end_time": 247.0,
+      "text": "what the first thing question i asked was what are we trying to design well a device which basically just sends the signal to the t v to change the state whether that be the power or the channel or the volume everything is just some sort of signal to change the state of the t v or other appliances sending the signal to"
+    },
+    {
+      "start_time": 248.96,
+      "end_time": 255.5,
+      "text": "so i decided i would have a look at what other people have designed and try and take some inspiration from that"
+    },
+    {
+      "start_time": 257.36,
+      "end_time": 260.22,
+      "text": "but although we will want to be taking"
+    },
+    {
+      "start_time": 261.42,
+      "end_time": 290.22,
+      "text": "the ideas from other people we want to make sure that our design stands out and i thought that was something that well it was not really my area because i am dealing with the inside really so yeah i ran out of time so i could not do this one as fun as the last one and i found out that most controls use some form of infrared to send signals to the t v presumably because of the"
+    },
+    {
+      "start_time": 290.22,
+      "end_time": 320.22,
+      "text": "cost issue of something like the same thing that computers use wireless and you do not need to send very much information most of them are powered by some form of battery now r one i am i am not sure whether we want to look at the size issue because most of them are powered by triple a batteries but those can be quite bulky so i d i did not know if you wanted to look at something else so we could shrink down the size of the computer"
+    },
+    {
+      "start_time": 320.22,
+      "end_time": 320.52,
+      "text": "trile"
+    },
+    {
+      "start_time": 321.52,
+      "end_time": 322.26,
+      "text": "yeah sure"
+    },
+    {
+      "start_time": 325.6,
+      "end_time": 352.26,
+      "text": "no no if you if you look at if you look at most remote controls they are quite they are quite chunky and that is because of the size of the batteries they have to be obviously this certain size to fit those batteries in yeah the the well you can you can get the sort of circular round ones but i am just wondering about power consumption and how much you need to send the data across and which leads sort of on to the next point about them being small and"
+    },
+    {
+      "start_time": 352.26,
+      "end_time": 360.52,
+      "text": "and easy to carry around now the ones at the moment are small but i was just wondering if we could look at something a bit smaller"
+    },
+    {
+      "start_time": 361.64,
+      "end_time": 387.3,
+      "text": "now the main components i came up with were obviously the power source for the batteries cause otherwise it is not going to work as i said about the which batteries we were going to choose we can discuss that later and then you obviously need something to decode the information that you are putting in from from the controller and to turn it into an i o infra red signal"
+    },
+    {
+      "start_time": 388.68,
+      "end_time": 417.3,
+      "text": "which we are going to use to send the information now these have a wireless range of up to about five meters which is sort of suitable for anyone who is watching their t v unless they are in a cinema which not most people do so as we are applying to the most audience that should be fine and then i was just had a quick look at the external design but i i left that mostly to the interface design"
+    },
+    {
+      "start_time": 419.18,
+      "end_time": 441.78,
+      "text": "and so this is what i had as the basic idea of what we want to do it is not a proper circuit i am not sure if it will work or not i am not even confident that those are the real the real way you would wire it up but anyway we have just got the the power going to the infrared bulb the chip and the u i interface"
+    },
+    {
+      "start_time": 443.32,
+      "end_time": 470.78,
+      "text": "which would basically when you when you have pressed anything it would the chip would convert it into some form of i r data which could be decoded by the t v receiver which obviously means that we are going to have to conform to whatever whatever form of communication that the t v s are already using and since that that is another usin reason to use infrared because that is what all t v s use at the moment"
+    },
+    {
+      "start_time": 472.4,
+      "end_time": 501.78,
+      "text": "and then finally we want the it to be available to a wide audience at a low cost so all the components that i have put forward are low in cost so that that should be good it should should be different enough from the alternative products to get a good consumer basis we were talking about it before and also just something that i was thinking about because they are small they are also easy"
+    },
+    {
+      "start_time": 501.78,
+      "end_time": 504.58,
+      "text": "to lose so if we could look into some way of"
+    },
+    {
+      "start_time": 505.76,
+      "end_time": 515.78,
+      "text": "i dunno some anti going down the side of the sofa thing that you could have i th that was just sort of a general point there"
+    },
+    {
+      "start_time": 516.34,
+      "end_time": 519.06,
+      "text": "and that is yeah"
+    },
+    {
+      "start_time": 521.68,
+      "end_time": 528.88,
+      "text": "alright ok and yeah that is that is what i came up with there so"
+    },
+    {
+      "start_time": 531.36,
+      "end_time": 531.5,
+      "text": "y"
+    },
+    {
+      "start_time": 534.46,
+      "end_time": 534.7,
+      "text": "yeah"
+    },
+    {
+      "start_time": 595.5,
+      "end_time": 597.78,
+      "text": "function event yeah"
+    },
+    {
+      "start_time": 607.46,
+      "end_time": 608.76,
+      "text": "no it has just"
+    },
+    {
+      "start_time": 618.78,
+      "end_time": 619.08,
+      "text": "yeah"
+    },
+    {
+      "start_time": 736.04,
+      "end_time": 736.36,
+      "text": "yeah"
+    },
+    {
+      "start_time": 826.54,
+      "end_time": 828.78,
+      "text": "ok got a bit more"
+    },
+    {
+      "start_time": 830.72,
+      "end_time": 831.02,
+      "text": "right"
+    },
+    {
+      "start_time": 839.6,
+      "end_time": 843.3,
+      "text": "so we should be able to have to have to have to have to have to have to have to have to have to have to have to have to have to have to have"
+    },
+    {
+      "start_time": 1100.24,
+      "end_time": 1101.0,
+      "text": "yeah yeah"
+    },
+    {
+      "start_time": 1103.66,
+      "end_time": 1106.0,
+      "text": "i do well i do not know cause the the w if you got"
+    },
+    {
+      "start_time": 1108.36,
+      "end_time": 1108.66,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1109.02,
+      "end_time": 1122.32,
+      "text": "if yeah and if you have got if you have got a sky box one of those sky plus boxes now you can record straight and off the t v anyway say onto onto like the t v hard drive or something"
+    },
+    {
+      "start_time": 1127.26,
+      "end_time": 1127.6,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1155.8,
+      "end_time": 1166.34,
+      "text": "j just as an idea on the speech recognition thing that pr it would probably be quite expensive to incorporate an entire speech recognition thing and they are not then great anyway"
+    },
+    {
+      "start_time": 1167.74,
+      "end_time": 1168.04,
+      "text": "right"
+    },
+    {
+      "start_time": 1177.08,
+      "end_time": 1177.38,
+      "text": "ok"
+    },
+    {
+      "start_time": 1182.76,
+      "end_time": 1183.08,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1189.3,
+      "end_time": 1200.68,
+      "text": "yeah but on on that again i just thought cause you can get those key chains now and you whistle and then it will let off a loud noise to let you know where it is so i thought that could be cool"
+    },
+    {
+      "start_time": 1236.78,
+      "end_time": 1237.16,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1294.12,
+      "end_time": 1294.46,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1306.28,
+      "end_time": 1313.72,
+      "text": "well i think y yeah you could you could have a number of different designs i mean inside they would be essentially exactly the same like just"
+    },
+    {
+      "start_time": 1315.92,
+      "end_time": 1318.7,
+      "text": "yeah yeah so"
+    },
+    {
+      "start_time": 1340.8,
+      "end_time": 1344.32,
+      "text": "yeah yeah that is what i was just yeah"
+    },
+    {
+      "start_time": 1352.94,
+      "end_time": 1357.82,
+      "text": "no well no cause you would not have to you do not actually have to press on it just yeah"
+    },
+    {
+      "start_time": 1369.76,
+      "end_time": 1370.06,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1385.62,
+      "end_time": 1414.62,
+      "text": "but also er ergonomics as we are saying of the different designs ergonomics there is sort of physically different things cause if you have ever seen the xbox they had to make two different sized controllers because people in japan would not buy it because the control was physically too big because they are cut just generally japanese people have smaller hands so they can go around the controller which is"
+    },
+    {
+      "start_time": 1414.62,
+      "end_time": 1416.04,
+      "text": "so if you"
+    },
+    {
+      "start_time": 1417.12,
+      "end_time": 1423.8,
+      "text": "i do not know what cause you obviously you could have bigger buttons for some countries or something and smaller ones for others"
+    },
+    {
+      "start_time": 1433.98,
+      "end_time": 1434.3,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1435.3,
+      "end_time": 1435.6,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1449.12,
+      "end_time": 1449.5,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1456.04,
+      "end_time": 1456.36,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1461.72,
+      "end_time": 1462.08,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1471.36,
+      "end_time": 1471.7,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1491.38,
+      "end_time": 1491.74,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1498.28,
+      "end_time": 1498.7,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1501.88,
+      "end_time": 1513.98,
+      "text": "i yeah i was just thinking about how you could combat that cause without without doing something where you have to move your arm around to change the channel it becomes yeah"
+    },
+    {
+      "start_time": 1514.2,
+      "end_time": 1515.74,
+      "text": "yeah speech recognition"
+    },
+    {
+      "start_time": 1516.92,
+      "end_time": 1517.28,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1540.24,
+      "end_time": 1540.8,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1622.42,
+      "end_time": 1623.16,
+      "text": "video plus"
+    },
+    {
+      "start_time": 1656.88,
+      "end_time": 1665.24,
+      "text": "and you would yeah and you would not you would not need a a whole host of extra buttons for that you would just need well cause you have already got the numbers there do you not"
+    },
+    {
+      "start_time": 1693.48,
+      "end_time": 1699.08,
+      "text": "it has been been around for a long time it is just it is not very well advertised and it is fine to use it but"
+    },
+    {
+      "start_time": 1702.1,
+      "end_time": 1702.36,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1703.3,
+      "end_time": 1714.68,
+      "text": "though if you if you have got something like sky anywhere you can just click on it you can just press the button on the program once and it will record that program when it is on and you press it on it twice and it will record the whole series"
+    },
+    {
+      "start_time": 1716.06,
+      "end_time": 1722.06,
+      "text": "so that yeah but just to have that s function would be would be really good"
+    },
+    {
+      "start_time": 1769.24,
+      "end_time": 1794.4,
+      "text": "but the only problem is that with a mobile phone you sign for a contract so they the companies who who you deal with have actually they have they have got an obligation to to help you out and also i mean it is it is fair enough to have some sort of help service but i i am not sure how much the cost would be of having"
+    },
+    {
+      "start_time": 1813.44,
+      "end_time": 1814.2,
+      "text": "yeah i mean"
+    },
+    {
+      "start_time": 1816.08,
+      "end_time": 1819.9,
+      "text": "i mean instru instruction books i feel like should be a record"
+    },
+    {
+      "start_time": 1823.18,
+      "end_time": 1823.58,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1825.6,
+      "end_time": 1826.18,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1879.58,
+      "end_time": 1889.24,
+      "text": "they are they are specially made for the for the mobile phones but they come with a charger i mean you could you could bundle a charger"
+    },
+    {
+      "start_time": 1897.28,
+      "end_time": 1897.58,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1900.48,
+      "end_time": 1901.1,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1905.02,
+      "end_time": 1905.28,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1909.1,
+      "end_time": 1917.34,
+      "text": "yeah and if yeah if you if you had if you had one of those just coming back to your other point about pressing the button and setting off the blooper in the room that could"
+    },
+    {
+      "start_time": 1919.28,
+      "end_time": 1920.72,
+      "text": "yeah on that as well so"
+    },
+    {
+      "start_time": 1922.58,
+      "end_time": 1922.98,
+      "text": "s"
+    },
+    {
+      "start_time": 1925.56,
+      "end_time": 1927.7,
+      "text": "yeah some sort of docking station or"
+    },
+    {
+      "start_time": 1929.38,
+      "end_time": 1929.66,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1933.4,
+      "end_time": 1939.86,
+      "text": "yeah yeah that yeah that that would be fine and also that would mean they would not have to go out buying batteries all the time"
+    },
+    {
+      "start_time": 1941.38,
+      "end_time": 1941.7,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1991.52,
+      "end_time": 1991.82,
+      "text": "yeah"
+    },
+    {
+      "start_time": 2019.84,
+      "end_time": 2020.14,
+      "text": "yeah"
+    }
+  ],
+  "text": "no not really sure ok yeah i will go first nice crowd thing ok just press alt f n oh yeah that right failure yep yep there we go kay this is the working design presented by me the industrial design extra i am there kay this is where i went a bit mad with powerpoint so what the first thing question i asked was what are we trying to design well a device which basically just sends the signal to the t v to change the state whether that be the power or the channel or the volume everything is just some sort of signal to change the state of the t v or other appliances sending the signal to so i decided i would have a look at what other people have designed and try and take some inspiration from that but although we will want to be taking the ideas from other people we want to make sure that our design stands out and i thought that was something that well it was not really my area because i am dealing with the inside really so yeah i ran out of time so i could not do this one as fun as the last one and i found out that most controls use some form of infrared to send signals to the t v presumably because of the cost issue of something like the same thing that computers use wireless and you do not need to send very much information most of them are powered by some form of battery now r one i am i am not sure whether we want to look at the size issue because most of them are powered by triple a batteries but those can be quite bulky so i d i did not know if you wanted to look at something else so we could shrink down the size of the computer trile yeah sure no no if you if you look at if you look at most remote controls they are quite they are quite chunky and that is because of the size of the batteries they have to be obviously this certain size to fit those batteries in yeah the the well you can you can get the sort of circular round ones but i am just wondering about power consumption and how much you need to send the data across and which leads sort of on to the next point about them being small and and easy to carry around now the ones at the moment are small but i was just wondering if we could look at something a bit smaller now the main components i came up with were obviously the power source for the batteries cause otherwise it is not going to work as i said about the which batteries we were going to choose we can discuss that later and then you obviously need something to decode the information that you are putting in from from the controller and to turn it into an i o infra red signal which we are going to use to send the information now these have a wireless range of up to about five meters which is sort of suitable for anyone who is watching their t v unless they are in a cinema which not most people do so as we are applying to the most audience that should be fine and then i was just had a quick look at the external design but i i left that mostly to the interface design and so this is what i had as the basic idea of what we want to do it is not a proper circuit i am not sure if it will work or not i am not even confident that those are the real the real way you would wire it up but anyway we have just got the the power going to the infrared bulb the chip and the u i interface which would basically when you when you have pressed anything it would the chip would convert it into some form of i r data which could be decoded by the t v receiver which obviously means that we are going to have to conform to whatever whatever form of communication that the t v s are already using and since that that is another usin reason to use infrared because that is what all t v s use at the moment and then finally we want the it to be available to a wide audience at a low cost so all the components that i have put forward are low in cost so that that should be good it should should be different enough from the alternative products to get a good consumer basis we were talking about it before and also just something that i was thinking about because they are small they are also easy to lose so if we could look into some way of i dunno some anti going down the side of the sofa thing that you could have i th that was just sort of a general point there and that is yeah alright ok and yeah that is that is what i came up with there so y yeah function event yeah no it has just yeah yeah ok got a bit more right so we should be able to have to have to have to have to have to have to have to have to have to have to have to have to have to have to have yeah yeah i do well i do not know cause the the w if you got yeah if yeah and if you have got if you have got a sky box one of those sky plus boxes now you can record straight and off the t v anyway say onto onto like the t v hard drive or something yeah j just as an idea on the speech recognition thing that pr it would probably be quite expensive to incorporate an entire speech recognition thing and they are not then great anyway right ok yeah yeah but on on that again i just thought cause you can get those key chains now and you whistle and then it will let off a loud noise to let you know where it is so i thought that could be cool yeah yeah well i think y yeah you could you could have a number of different designs i mean inside they would be essentially exactly the same like just yeah yeah so yeah yeah that is what i was just yeah no well no cause you would not have to you do not actually have to press on it just yeah yeah but also er ergonomics as we are saying of the different designs ergonomics there is sort of physically different things cause if you have ever seen the xbox they had to make two different sized controllers because people in japan would not buy it because the control was physically too big because they are cut just generally japanese people have smaller hands so they can go around the controller which is so if you i do not know what cause you obviously you could have bigger buttons for some countries or something and smaller ones for others yeah yeah yeah yeah yeah yeah yeah yeah i yeah i was just thinking about how you could combat that cause without without doing something where you have to move your arm around to change the channel it becomes yeah yeah speech recognition yeah yeah video plus and you would yeah and you would not you would not need a a whole host of extra buttons for that you would just need well cause you have already got the numbers there do you not it has been been around for a long time it is just it is not very well advertised and it is fine to use it but yeah though if you if you have got something like sky anywhere you can just click on it you can just press the button on the program once and it will record that program when it is on and you press it on it twice and it will record the whole series so that yeah but just to have that s function would be would be really good but the only problem is that with a mobile phone you sign for a contract so they the companies who who you deal with have actually they have they have got an obligation to to help you out and also i mean it is it is fair enough to have some sort of help service but i i am not sure how much the cost would be of having yeah i mean i mean instru instruction books i feel like should be a record yeah yeah they are they are specially made for the for the mobile phones but they come with a charger i mean you could you could bundle a charger yeah yeah yeah yeah and if yeah if you if you had if you had one of those just coming back to your other point about pressing the button and setting off the blooper in the room that could yeah on that as well so s yeah some sort of docking station or yeah yeah yeah that yeah that that would be fine and also that would mean they would not have to go out buying batteries all the time yeah yeah yeah",
+  "error": null
+}

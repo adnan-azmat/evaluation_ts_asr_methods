@@ -1,0 +1,25 @@
+{
+  "mode": "online",
+  "num_mix_files": 3000,
+  "num_target_trials": 6000,
+  "chosen_threshold": 0.1643322184607338,
+  "calibrated_threshold": true,
+  "online": {
+    "wer": 0.685961740692165,
+    "errors": 58055.0,
+    "ref_words": 84633.0,
+    "num_trials": 6000
+  },
+  "offline": null,
+  "total_online_chunks": 9868,
+  "total_accepted_chunks": 7294,
+  "total_skipped_chunks": 2574,
+  "failures": [],
+  "runtime_seconds": 14692.965028762817,
+  "artifacts": {
+    "online_predictions": "output/libri2mix_dicow_l2m_3000_max/online/online_predictions.csv",
+    "offline_predictions": "output/libri2mix_dicow_l2m_3000_max/online/offline_predictions.csv",
+    "threshold_sweep": "output/libri2mix_dicow_l2m_3000_max/online/threshold_sweep.json",
+    "chunk_debug": "output/libri2mix_dicow_l2m_3000_max/online/chunk_debug.jsonl"
+  }
+}

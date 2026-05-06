@@ -1,0 +1,566 @@
+{
+  "segments": [
+    {
+      "start_time": 410.84,
+      "end_time": 420.42,
+      "text": "kay this is all about the design of the actual components and the availability of the components we have in stock at the moment"
+    },
+    {
+      "start_time": 422.52,
+      "end_time": 450.42,
+      "text": "kay first the into the method the the main idea of the whole thing is just so you sh you just press buttons and it should activate things on the t v and we discussed last meeting it should be easy to find also in this study i have looked into the availability of some of the materials cause some of the things that we looked at last time are not unfortunately unavailable"
+    },
+    {
+      "start_time": 450.42,
+      "end_time": 480.42,
+      "text": "findings i have got my nice little picture there this is the chip called the t a double one eight three five which is what is used in pretty much every remote control cause it sends out standard signals based on your input and it is pretty much used for all all t v remotes at the moment and then we we are lu looking into battery options there is"
+    },
+    {
+      "start_time": 480.42,
+      "end_time": 501.66,
+      "text": "actually no rechargeable option available so we i saw the the standard double a and triple a which we thought were a bit bit too bulky at the moment dynamo charging i thought that that might be a bit silly to be to be honest people wi it is it is basically like wind up radio"
+    },
+    {
+      "start_time": 502.16,
+      "end_time": 504.76,
+      "text": "so you wind up your remote control before you use it"
+    },
+    {
+      "start_time": 506.3,
+      "end_time": 506.6,
+      "text": "but what"
+    },
+    {
+      "start_time": 512.24,
+      "end_time": 533.2,
+      "text": "yeah yeah oh yeah i presume you would not have to wind it for very long but i do not i do not think it is really sort of necessary when you th you think of the next two options like the the solar charging cause most people have the light on in the room anyway so they could get when when you have got t v"
+    },
+    {
+      "start_time": 535.16,
+      "end_time": 535.54,
+      "text": "no"
+    },
+    {
+      "start_time": 536.6,
+      "end_time": 538.2,
+      "text": "is it oh right it is"
+    },
+    {
+      "start_time": 551.1,
+      "end_time": 556.58,
+      "text": "yeah it would the the yeah the dynamo would take more space cause you would actually need a physical sort of handle to wind up"
+    },
+    {
+      "start_time": 559.8,
+      "end_time": 560.0,
+      "text": "yeah"
+    },
+    {
+      "start_time": 575.08,
+      "end_time": 580.4,
+      "text": "yeah and most people most people also watch t v in the in the night anyway"
+    },
+    {
+      "start_time": 587.22,
+      "end_time": 608.06,
+      "text": "but i i think i think the the next one is the best anyway the the kinetic charging which is like you get it in ri you get it in wristwatches and you d you do not even notice it i mean the amount the amount of probably moving around you would be doing all the time would would charge it up i do not think you would ever need to actually physically start shaping up to make it work"
+    },
+    {
+      "start_time": 613.2,
+      "end_time": 639.8,
+      "text": "yeah it is it charges into some form of it is a smaller cell which it charges into and the si the size sort of a watch a watch battery cause they use them quite frequently in watches and that will that would l would last for well i do not i d i am not entirely sure how long it would last but i have never seen one run out"
+    },
+    {
+      "start_time": 640.04,
+      "end_time": 640.46,
+      "text": "yeah"
+    },
+    {
+      "start_time": 645.1,
+      "end_time": 645.48,
+      "text": "yeah"
+    },
+    {
+      "start_time": 649.8,
+      "end_time": 650.62,
+      "text": "yeah and"
+    },
+    {
+      "start_time": 655.36,
+      "end_time": 656.6,
+      "text": "yeah but then again"
+    },
+    {
+      "start_time": 657.16,
+      "end_time": 664.8,
+      "text": "i i think it is because if you think about it the watch although it is only a tiny amount it is it is"
+    },
+    {
+      "start_time": 666.6,
+      "end_time": 681.6,
+      "text": "it is always moving for the whole day and they do not run out overnight when you leave them on the side and th for the same the same reason you are only using it for a incredibly short amount of time just to send the signal and then you are finished with it"
+    },
+    {
+      "start_time": 682.04,
+      "end_time": 686.1,
+      "text": "and you put it no no i do not i do not think the jar it would be"
+    },
+    {
+      "start_time": 695.64,
+      "end_time": 696.0,
+      "text": "y"
+    },
+    {
+      "start_time": 697.8,
+      "end_time": 715.0,
+      "text": "yeah i would think i would i c y you could have a dual power thing but the the thing with the solar cells is you would need to put them on the case and they because if you like on a calculator they they are quite they are quite big and they are all they all look identical"
+    },
+    {
+      "start_time": 716.6,
+      "end_time": 718.98,
+      "text": "yeah they are they are expensive they do not"
+    },
+    {
+      "start_time": 722.98,
+      "end_time": 731.58,
+      "text": "yeah the normal batteries would be the cheapest i presume then it would actually be the the solar charging ones but the"
+    },
+    {
+      "start_time": 732.44,
+      "end_time": 748.68,
+      "text": "it is i think they are not very resistant to dropping cause if you drop stuff yeah if you if you have the size you would need to charge a remote would not be that big but i mean if remotes always get thrown around and stuff so"
+    },
+    {
+      "start_time": 749.8,
+      "end_time": 751.9,
+      "text": "i think yeah practically"
+    },
+    {
+      "start_time": 753.2,
+      "end_time": 759.8,
+      "text": "i mean calculators you do not really throw around a lot whereas remotes you do they can not"
+    },
+    {
+      "start_time": 762.36,
+      "end_time": 767.04,
+      "text": "yeah they do they yeah they have got dual things but the the battery is a small lot i think"
+    },
+    {
+      "start_time": 777.46,
+      "end_time": 778.2,
+      "text": "yeah say the"
+    },
+    {
+      "start_time": 779.64,
+      "end_time": 785.0,
+      "text": "yeah the this if you if you had something du using the standard"
+    },
+    {
+      "start_time": 785.96,
+      "end_time": 788.24,
+      "text": "batteries and the solar charging"
+    },
+    {
+      "start_time": 788.84,
+      "end_time": 796.58,
+      "text": "i do not think you would i think the it would d well you know how long the standard double a s would last in or triple a s would last"
+    },
+    {
+      "start_time": 868.02,
+      "end_time": 868.5,
+      "text": "ok"
+    },
+    {
+      "start_time": 872.2,
+      "end_time": 873.36,
+      "text": "ok well i will move on"
+    },
+    {
+      "start_time": 874.8,
+      "end_time": 903.36,
+      "text": "my second part of my findings the mo most current remotes use this silicon p c b board which print printed circuit board which basically has these contacts that are really close together and then when you press down on the rubber button it will connect the circuit and each each switch is connected to two different legs on the chip and so"
+    },
+    {
+      "start_time": 903.36,
+      "end_time": 904.8,
+      "text": "sends a different message"
+    },
+    {
+      "start_time": 905.36,
+      "end_time": 908.2,
+      "text": "and that then"
+    },
+    {
+      "start_time": 909.2,
+      "end_time": 917.72,
+      "text": "gets translated by the chip into a code and then it is fired out of this l e d and a sequence of on and off bursts"
+    },
+    {
+      "start_time": 925.24,
+      "end_time": 925.56,
+      "text": "well"
+    },
+    {
+      "start_time": 927.1,
+      "end_time": 930.16,
+      "text": "well the th the thi the thing about it is"
+    },
+    {
+      "start_time": 931.54,
+      "end_time": 960.16,
+      "text": "they they can be as big or as small as you want them to be because you can you can print circuit board like that that it is it is simply spaced like that so you can have fit the n the size of the nine buttons in if you if you see how thin the tracks are you could you could s you could put them virtually right next to each other and have a much smaller switch on each one if you if you wanted to but the there is an option to do to do it like that or you could"
+    },
+    {
+      "start_time": 960.16,
+      "end_time": 962.18,
+      "text": "have some sort of"
+    },
+    {
+      "start_time": 963.2,
+      "end_time": 967.46,
+      "text": "array of switches which i will speak about in the next bit so that"
+    },
+    {
+      "start_time": 969.06,
+      "end_time": 970.06,
+      "text": "and then to"
+    },
+    {
+      "start_time": 970.9,
+      "end_time": 1000.06,
+      "text": "yeah so to conserve battery lights the remote should be in a stand by mode not while not being used now what i was thinking about that was cause sometimes when y when you have these things they have got little lights on behind the buttons so you could see what all the buttons are like on a mobile phone you do it more often than i than on a t v remote but you could you could have lights behind the buttons and after like five or ten seconds of not being used i would have that turned off"
+    },
+    {
+      "start_time": 1000.06,
+      "end_time": 1003.0,
+      "text": "if we decided to go for buttons that could light up"
+    },
+    {
+      "start_time": 1004.8,
+      "end_time": 1013.2,
+      "text": "the case material i have been sent what the factory can actually give us"
+    },
+    {
+      "start_time": 1014.18,
+      "end_time": 1023.36,
+      "text": "the there is the plastic which i think we were going to go for anyway as the main case case housing and"
+    },
+    {
+      "start_time": 1024.58,
+      "end_time": 1053.36,
+      "text": "the the main problems with the well you could go for wood but i think it would be a bit impractical titanium very expensive just the process which to make it is expensive and rubber well you are saying that people like this spongy feel this year so perhaps some something made of rubber but i was thinking more of the"
+    },
+    {
+      "start_time": 1053.36,
+      "end_time": 1056.74,
+      "text": "buttons because the buttons which they have they have said"
+    },
+    {
+      "start_time": 1057.52,
+      "end_time": 1083.2,
+      "text": "that they have they have put across are what is used in some stress ball manufacture and it is meant to be anti r s i i am not i am not sure how that would work because surely your fingers would still be moving over the short distances but that is what they said the problem with the casing is that"
+    },
+    {
+      "start_time": 1083.92,
+      "end_time": 1085.0,
+      "text": "there is"
+    },
+    {
+      "start_time": 1086.06,
+      "end_time": 1109.24,
+      "text": "quite there is quite a few design restrictions that they have got on the shape of the case if you go for titanium they can only do a standard box shape whereas if you come to plastic they can they can be a little more they can they can do sort of curved shapes but whether whether or not because we would have it in two separate units"
+    },
+    {
+      "start_time": 1111.26,
+      "end_time": 1111.6,
+      "text": "so for the flip phone"
+    },
+    {
+      "start_time": 1116.0,
+      "end_time": 1116.44,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1123.2,
+      "end_time": 1123.64,
+      "text": "yeah i"
+    },
+    {
+      "start_time": 1126.72,
+      "end_time": 1151.1,
+      "text": "yeah in in titanium i do not i do not think it would be available at all really the ju just it w well you could make it available in the titanium it was just it would be so expensive to buy a new case for it because of the expensive how much titanium is it is it is light and strong but i think it should be left for aircraft design rather than for a"
+    },
+    {
+      "start_time": 1152.46,
+      "end_time": 1153.2,
+      "text": "for a remote"
+    },
+    {
+      "start_time": 1156.72,
+      "end_time": 1158.44,
+      "text": "yeah yeah"
+    },
+    {
+      "start_time": 1163.84,
+      "end_time": 1164.86,
+      "text": "rubber yeah"
+    },
+    {
+      "start_time": 1178.3,
+      "end_time": 1178.92,
+      "text": "yeah right"
+    },
+    {
+      "start_time": 1180.0,
+      "end_time": 1181.6,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1187.74,
+      "end_time": 1188.16,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1193.72,
+      "end_time": 1219.8,
+      "text": "also the just just going back to the interface designs with the buttons the i know we were planning to do some sort of touch screen now what i was saying before about instead of having you could have just a bare p c b circuit board and i am sure you could probably get it in different colors and so just by touching it with your finger it would make the connection"
+    },
+    {
+      "start_time": 1220.0,
+      "end_time": 1249.8,
+      "text": "over if you had them close enough that would be one option the second option they offer rubber buttons but i thought that an l c d type of screen cause one they are incredibly thin and do not take up much space two they you can have them in a sort of array and you could arrange the buttons on the screen in a sort of set thing and you could have them like a touch"
+    },
+    {
+      "start_time": 1250.9,
+      "end_time": 1251.4,
+      "text": "display"
+    },
+    {
+      "start_time": 1254.3,
+      "end_time": 1255.48,
+      "text": "oh what what"
+    },
+    {
+      "start_time": 1259.16,
+      "end_time": 1269.86,
+      "text": "oh on the on the l c d screen you could pick it you could fit it the problem with it basically is that it is flat and so you can not do lots of curved curved things with it"
+    },
+    {
+      "start_time": 1270.0,
+      "end_time": 1283.76,
+      "text": "but you can you would not have with the l c d you would have the wires coming off you would not have that with the with the l c d you would only have that with the printed circuit board with"
+    },
+    {
+      "start_time": 1285.0,
+      "end_time": 1286.04,
+      "text": "also with the"
+    },
+    {
+      "start_time": 1290.8,
+      "end_time": 1291.1,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1291.6,
+      "end_time": 1311.62,
+      "text": "you could have a flat screen inside yeah but i am just wondering whether we want an l c d screen inside it would not be like full color it would just be black and white but there would be touch touch buttons so you would not be pressing down on them w or we could have rubber buttons which are made of this material which is anti r s i"
+    },
+    {
+      "start_time": 1316.2,
+      "end_time": 1316.76,
+      "text": "rubber"
+    },
+    {
+      "start_time": 1328.38,
+      "end_time": 1331.24,
+      "text": "yeah i had not i had not really thought of that to be honest"
+    },
+    {
+      "start_time": 1341.28,
+      "end_time": 1344.76,
+      "text": "yeah you could you could have some sort of stylus that you could pull out but"
+    },
+    {
+      "start_time": 1346.22,
+      "end_time": 1350.86,
+      "text": "i i think they could get a bit easily lost cause i have"
+    },
+    {
+      "start_time": 1357.42,
+      "end_time": 1357.76,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1360.1,
+      "end_time": 1360.72,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1364.5,
+      "end_time": 1364.96,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1367.68,
+      "end_time": 1368.48,
+      "text": "yeah ok"
+    },
+    {
+      "start_time": 1377.36,
+      "end_time": 1378.2,
+      "text": "yeah that is"
+    },
+    {
+      "start_time": 1379.84,
+      "end_time": 1380.72,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1384.94,
+      "end_time": 1385.36,
+      "text": "f yeah"
+    },
+    {
+      "start_time": 1389.84,
+      "end_time": 1390.5,
+      "text": "oh yeah"
+    },
+    {
+      "start_time": 1393.62,
+      "end_time": 1406.6,
+      "text": "yeah yeah that that would be fairly simple i mean you would a you would actually have two separate you would have two separate circuit boards but they would be joined by wires or like some cabling between them"
+    },
+    {
+      "start_time": 1407.38,
+      "end_time": 1411.06,
+      "text": "cause in the in the actual flip bit you would have some linking"
+    },
+    {
+      "start_time": 1466.12,
+      "end_time": 1466.6,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1469.36,
+      "end_time": 1481.48,
+      "text": "i mean you can you could do it you could have a cause if you if you just put the full charge through an l c d display or completely blank it out but i do not know if you could get any mirror effect on that"
+    },
+    {
+      "start_time": 1555.92,
+      "end_time": 1556.26,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1562.28,
+      "end_time": 1562.62,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1564.14,
+      "end_time": 1568.2,
+      "text": "if y if yeah if you have like buttons that appear on the screen and this l c d screen"
+    },
+    {
+      "start_time": 1811.6,
+      "end_time": 1811.92,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1822.94,
+      "end_time": 1824.66,
+      "text": "yeah i think i mean it is"
+    },
+    {
+      "start_time": 1827.06,
+      "end_time": 1847.96,
+      "text": "yeah it is it is quite it is quite a cool feature to have and also if they have got it if they have got these parts already in stock then it will not be cheap to remanufacturing it will it will be cheap so to remanufacturing so do you reckon that is a good idea that where is the remote i am here thing i think that would be quite fun"
+    },
+    {
+      "start_time": 1855.18,
+      "end_time": 1855.54,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1863.14,
+      "end_time": 1863.5,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1864.8,
+      "end_time": 1868.24,
+      "text": "yeah well it is it is"
+    },
+    {
+      "start_time": 1868.72,
+      "end_time": 1877.66,
+      "text": "not as expensive as it would be if it was full color cause if we have just got a black and white one i mean they use them in calculators so"
+    },
+    {
+      "start_time": 1880.0,
+      "end_time": 1880.82,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1884.98,
+      "end_time": 1885.18,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1889.8,
+      "end_time": 1891.92,
+      "text": "what you"
+    },
+    {
+      "start_time": 1899.36,
+      "end_time": 1904.8,
+      "text": "no the kinetic ones come come with a sort of watch a battery that goes in the watch"
+    },
+    {
+      "start_time": 1906.16,
+      "end_time": 1908.2,
+      "text": "so it is a lot smaller by that so we"
+    },
+    {
+      "start_time": 1936.36,
+      "end_time": 1945.18,
+      "text": "yeah the i think we were we are going for the l c d on that one on the buttons on the on the on the on on the top one right"
+    },
+    {
+      "start_time": 1946.6,
+      "end_time": 1947.12,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1949.8,
+      "end_time": 1955.2,
+      "text": "on the bottom we were going to have the rubber the rubber ones the anti r s r ones"
+    },
+    {
+      "start_time": 1961.64,
+      "end_time": 1969.8,
+      "text": "ok on you have got the flip the flip screen the top one is going to be the l c d and the bottom one is going to be the rubberized button"
+    },
+    {
+      "start_time": 2128.72,
+      "end_time": 2129.14,
+      "text": "yeah"
+    },
+    {
+      "start_time": 2141.32,
+      "end_time": 2146.6,
+      "text": "yeah yeah with these rubber these rubberized k not the actual"
+    },
+    {
+      "start_time": 2147.0,
+      "end_time": 2150.0,
+      "text": "plastic outside case just the rubber"
+    },
+    {
+      "start_time": 2269.8,
+      "end_time": 2271.6,
+      "text": "yeah depending on the expense of it"
+    }
+  ],
+  "text": "kay this is all about the design of the actual components and the availability of the components we have in stock at the moment kay first the into the method the the main idea of the whole thing is just so you sh you just press buttons and it should activate things on the t v and we discussed last meeting it should be easy to find also in this study i have looked into the availability of some of the materials cause some of the things that we looked at last time are not unfortunately unavailable findings i have got my nice little picture there this is the chip called the t a double one eight three five which is what is used in pretty much every remote control cause it sends out standard signals based on your input and it is pretty much used for all all t v remotes at the moment and then we we are lu looking into battery options there is actually no rechargeable option available so we i saw the the standard double a and triple a which we thought were a bit bit too bulky at the moment dynamo charging i thought that that might be a bit silly to be to be honest people wi it is it is basically like wind up radio so you wind up your remote control before you use it but what yeah yeah oh yeah i presume you would not have to wind it for very long but i do not i do not think it is really sort of necessary when you th you think of the next two options like the the solar charging cause most people have the light on in the room anyway so they could get when when you have got t v no is it oh right it is yeah it would the the yeah the dynamo would take more space cause you would actually need a physical sort of handle to wind up yeah yeah and most people most people also watch t v in the in the night anyway but i i think i think the the next one is the best anyway the the kinetic charging which is like you get it in ri you get it in wristwatches and you d you do not even notice it i mean the amount the amount of probably moving around you would be doing all the time would would charge it up i do not think you would ever need to actually physically start shaping up to make it work yeah it is it charges into some form of it is a smaller cell which it charges into and the si the size sort of a watch a watch battery cause they use them quite frequently in watches and that will that would l would last for well i do not i d i am not entirely sure how long it would last but i have never seen one run out yeah yeah yeah and yeah but then again i i think it is because if you think about it the watch although it is only a tiny amount it is it is it is always moving for the whole day and they do not run out overnight when you leave them on the side and th for the same the same reason you are only using it for a incredibly short amount of time just to send the signal and then you are finished with it and you put it no no i do not i do not think the jar it would be y yeah i would think i would i c y you could have a dual power thing but the the thing with the solar cells is you would need to put them on the case and they because if you like on a calculator they they are quite they are quite big and they are all they all look identical yeah they are they are expensive they do not yeah the normal batteries would be the cheapest i presume then it would actually be the the solar charging ones but the it is i think they are not very resistant to dropping cause if you drop stuff yeah if you if you have the size you would need to charge a remote would not be that big but i mean if remotes always get thrown around and stuff so i think yeah practically i mean calculators you do not really throw around a lot whereas remotes you do they can not yeah they do they yeah they have got dual things but the the battery is a small lot i think yeah say the yeah the this if you if you had something du using the standard batteries and the solar charging i do not think you would i think the it would d well you know how long the standard double a s would last in or triple a s would last ok ok well i will move on my second part of my findings the mo most current remotes use this silicon p c b board which print printed circuit board which basically has these contacts that are really close together and then when you press down on the rubber button it will connect the circuit and each each switch is connected to two different legs on the chip and so sends a different message and that then gets translated by the chip into a code and then it is fired out of this l e d and a sequence of on and off bursts well well the th the thi the thing about it is they they can be as big or as small as you want them to be because you can you can print circuit board like that that it is it is simply spaced like that so you can have fit the n the size of the nine buttons in if you if you see how thin the tracks are you could you could s you could put them virtually right next to each other and have a much smaller switch on each one if you if you wanted to but the there is an option to do to do it like that or you could have some sort of array of switches which i will speak about in the next bit so that and then to yeah so to conserve battery lights the remote should be in a stand by mode not while not being used now what i was thinking about that was cause sometimes when y when you have these things they have got little lights on behind the buttons so you could see what all the buttons are like on a mobile phone you do it more often than i than on a t v remote but you could you could have lights behind the buttons and after like five or ten seconds of not being used i would have that turned off if we decided to go for buttons that could light up the case material i have been sent what the factory can actually give us the there is the plastic which i think we were going to go for anyway as the main case case housing and the the main problems with the well you could go for wood but i think it would be a bit impractical titanium very expensive just the process which to make it is expensive and rubber well you are saying that people like this spongy feel this year so perhaps some something made of rubber but i was thinking more of the buttons because the buttons which they have they have said that they have they have put across are what is used in some stress ball manufacture and it is meant to be anti r s i i am not i am not sure how that would work because surely your fingers would still be moving over the short distances but that is what they said the problem with the casing is that there is quite there is quite a few design restrictions that they have got on the shape of the case if you go for titanium they can only do a standard box shape whereas if you come to plastic they can they can be a little more they can they can do sort of curved shapes but whether whether or not because we would have it in two separate units so for the flip phone yeah yeah i yeah in in titanium i do not i do not think it would be available at all really the ju just it w well you could make it available in the titanium it was just it would be so expensive to buy a new case for it because of the expensive how much titanium is it is it is light and strong but i think it should be left for aircraft design rather than for a for a remote yeah yeah rubber yeah yeah right yeah yeah also the just just going back to the interface designs with the buttons the i know we were planning to do some sort of touch screen now what i was saying before about instead of having you could have just a bare p c b circuit board and i am sure you could probably get it in different colors and so just by touching it with your finger it would make the connection over if you had them close enough that would be one option the second option they offer rubber buttons but i thought that an l c d type of screen cause one they are incredibly thin and do not take up much space two they you can have them in a sort of array and you could arrange the buttons on the screen in a sort of set thing and you could have them like a touch display oh what what oh on the on the l c d screen you could pick it you could fit it the problem with it basically is that it is flat and so you can not do lots of curved curved things with it but you can you would not have with the l c d you would have the wires coming off you would not have that with the with the l c d you would only have that with the printed circuit board with also with the yeah you could have a flat screen inside yeah but i am just wondering whether we want an l c d screen inside it would not be like full color it would just be black and white but there would be touch touch buttons so you would not be pressing down on them w or we could have rubber buttons which are made of this material which is anti r s i rubber yeah i had not i had not really thought of that to be honest yeah you could you could have some sort of stylus that you could pull out but i i think they could get a bit easily lost cause i have yeah yeah yeah yeah ok yeah that is yeah f yeah oh yeah yeah yeah that that would be fairly simple i mean you would a you would actually have two separate you would have two separate circuit boards but they would be joined by wires or like some cabling between them cause in the in the actual flip bit you would have some linking yeah i mean you can you could do it you could have a cause if you if you just put the full charge through an l c d display or completely blank it out but i do not know if you could get any mirror effect on that yeah yeah if y if yeah if you have like buttons that appear on the screen and this l c d screen yeah yeah i think i mean it is yeah it is it is quite it is quite a cool feature to have and also if they have got it if they have got these parts already in stock then it will not be cheap to remanufacturing it will it will be cheap so to remanufacturing so do you reckon that is a good idea that where is the remote i am here thing i think that would be quite fun yeah yeah yeah well it is it is not as expensive as it would be if it was full color cause if we have just got a black and white one i mean they use them in calculators so yeah yeah what you no the kinetic ones come come with a sort of watch a battery that goes in the watch so it is a lot smaller by that so we yeah the i think we were we are going for the l c d on that one on the buttons on the on the on the on on the top one right yeah on the bottom we were going to have the rubber the rubber ones the anti r s r ones ok on you have got the flip the flip screen the top one is going to be the l c d and the bottom one is going to be the rubberized button yeah yeah yeah with these rubber these rubberized k not the actual plastic outside case just the rubber yeah depending on the expense of it",
+  "error": null
+}

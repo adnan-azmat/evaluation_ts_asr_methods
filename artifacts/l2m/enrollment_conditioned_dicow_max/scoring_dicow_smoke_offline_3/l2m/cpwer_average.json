@@ -1,0 +1,22 @@
+{
+  "error_rate": 0.029850746268656716,
+  "errors": 4,
+  "length": 134,
+  "insertions": 1,
+  "deletions": 0,
+  "substitutions": 3,
+  "reference_self_overlap": {
+    "overlap_rate": 0,
+    "overlap_time": 0,
+    "total_time": 0
+  },
+  "hypothesis_self_overlap": {
+    "overlap_rate": 0,
+    "overlap_time": 0,
+    "total_time": 0
+  },
+  "missed_speaker": 0,
+  "falarm_speaker": 0,
+  "scored_speaker": 6,
+  "assignment": null
+}

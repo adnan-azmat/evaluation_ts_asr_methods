@@ -1,0 +1,1026 @@
+{
+  "segments": [
+    {
+      "start_time": 0.32,
+      "end_time": 0.56,
+      "text": "help"
+    },
+    {
+      "start_time": 14.58,
+      "end_time": 16.9,
+      "text": "i would press function f m"
+    },
+    {
+      "start_time": 18.74,
+      "end_time": 19.62,
+      "text": "it is"
+    },
+    {
+      "start_time": 20.72,
+      "end_time": 21.02,
+      "text": "right"
+    },
+    {
+      "start_time": 31.56,
+      "end_time": 31.88,
+      "text": "yeah"
+    },
+    {
+      "start_time": 45.0,
+      "end_time": 45.22,
+      "text": "ok"
+    },
+    {
+      "start_time": 58.82,
+      "end_time": 59.02,
+      "text": "right"
+    },
+    {
+      "start_time": 64.98,
+      "end_time": 65.22,
+      "text": "ok"
+    },
+    {
+      "start_time": 176.5,
+      "end_time": 176.86,
+      "text": "ok"
+    },
+    {
+      "start_time": 182.4,
+      "end_time": 182.56,
+      "text": "so"
+    },
+    {
+      "start_time": 192.0,
+      "end_time": 192.86,
+      "text": "press alt f n"
+    },
+    {
+      "start_time": 196.88,
+      "end_time": 197.24,
+      "text": "oh"
+    },
+    {
+      "start_time": 201.04,
+      "end_time": 201.24,
+      "text": "ok"
+    },
+    {
+      "start_time": 203.68,
+      "end_time": 204.1,
+      "text": "finding"
+    },
+    {
+      "start_time": 209.34,
+      "end_time": 209.76,
+      "text": "yep"
+    },
+    {
+      "start_time": 214.96,
+      "end_time": 218.52,
+      "text": "by me the industrial design extra in there"
+    },
+    {
+      "start_time": 219.98,
+      "end_time": 223.14,
+      "text": "kay this is where i went a bit mad with powerpoint so"
+    },
+    {
+      "start_time": 225.0,
+      "end_time": 235.0,
+      "text": "what the first thing question i asked was what are we trying to design well a device which basically just sends the signal to the t v to change the state whether that be the power"
+    },
+    {
+      "start_time": 235.2,
+      "end_time": 240.0,
+      "text": "or the channel or the volume everything is just"
+    },
+    {
+      "start_time": 240.18,
+      "end_time": 246.88,
+      "text": "some sort of signal to change the state of the t v or other appliances sending the signal to"
+    },
+    {
+      "start_time": 248.96,
+      "end_time": 255.44,
+      "text": "so i decided i would have a look at what other people have designed and try and take some inspiration from that"
+    },
+    {
+      "start_time": 257.38,
+      "end_time": 260.3,
+      "text": "but although we will want to be taking"
+    },
+    {
+      "start_time": 261.44,
+      "end_time": 271.18,
+      "text": "the ideas from other people we want to make sure that our design stands out and i thought that was something that well it was not really my area because"
+    },
+    {
+      "start_time": 272.62,
+      "end_time": 275.02,
+      "text": "i am dealing with the inside really so"
+    },
+    {
+      "start_time": 282.42,
+      "end_time": 282.62,
+      "text": "yeah"
+    },
+    {
+      "start_time": 308.28,
+      "end_time": 321.22,
+      "text": "most of them are powered by triple a batteries but those can be quite bulky so i d i did not know if you wanted to look at something else so we could shrink down the size of the control"
+    },
+    {
+      "start_time": 321.78,
+      "end_time": 322.08,
+      "text": "yeah"
+    },
+    {
+      "start_time": 325.6,
+      "end_time": 336.8,
+      "text": "no no if you if you look at if you look at most remote controls they are quite they are quite chunky and that is because of the size of the batteries they have to be obviously this certain size to fit those batteries in"
+    },
+    {
+      "start_time": 338.3,
+      "end_time": 360.52,
+      "text": "well you can you can get the sort of circular round ones but i am just wondering about power consumption and how much you need to send the data across and which leads sort of on to the next point about them being small and easy to carry round now the ones at the moment are small but i was just wondering if we could look at something a bit smaller"
+    },
+    {
+      "start_time": 361.64,
+      "end_time": 387.18,
+      "text": "now the main components i came up with were obviously the power source for the batteries cause otherwise it is not going to work as i said about the which batteries we were going to choose we can discuss that later and then you obviously need something to decode the information that you are putting in from from the controller and to turn it into an i o infra red signal"
+    },
+    {
+      "start_time": 388.72,
+      "end_time": 400.36,
+      "text": "which we are going to use to send the information now these have a wireless range of up to about five meters which is sort of suitable for anyone who is watching their t v unless they are in a cinema"
+    },
+    {
+      "start_time": 401.46,
+      "end_time": 404.98,
+      "text": "which not most people do so as we are applying to the most"
+    },
+    {
+      "start_time": 405.58,
+      "end_time": 409.72,
+      "text": "audience that should be fine and then i was just"
+    },
+    {
+      "start_time": 409.98,
+      "end_time": 415.12,
+      "text": "had a quick look at the external design but i i left that mostly to the"
+    },
+    {
+      "start_time": 416.32,
+      "end_time": 417.68,
+      "text": "interface designer"
+    },
+    {
+      "start_time": 419.2,
+      "end_time": 426.64,
+      "text": "and so this is what i had as the basic idea of what we want to do it is not a proper circuit"
+    },
+    {
+      "start_time": 429.52,
+      "end_time": 429.78,
+      "text": "right"
+    },
+    {
+      "start_time": 434.62,
+      "end_time": 441.8,
+      "text": "power going to the infrared bulb the chip and the u i interface"
+    },
+    {
+      "start_time": 443.34,
+      "end_time": 455.0,
+      "text": "which would basically when you when you have pressed anything it would the chip would convert it into some form of i r data which could be decoded by the t v receiver which obviously means that"
+    },
+    {
+      "start_time": 455.2,
+      "end_time": 456.76,
+      "text": "we are going to have to conform to"
+    },
+    {
+      "start_time": 461.64,
+      "end_time": 471.02,
+      "text": "whatever form of communication that the t v s are already using and since that that is another usin reason to use infrared because that is what all t v s use at the moment"
+    },
+    {
+      "start_time": 472.34,
+      "end_time": 475.06,
+      "text": "and then finally we want"
+    },
+    {
+      "start_time": 475.94,
+      "end_time": 490.1,
+      "text": "the it to be available to a wide audience at a low cost so all the components that i have put forward are low in cost so that that should be good it should should be different enough"
+    },
+    {
+      "start_time": 491.14,
+      "end_time": 504.48,
+      "text": "from the alternative products to get a good consumer basis we were talking about it before and also just something that i was thinking about because they are small they are also easy to lose so if we could look into some way of"
+    },
+    {
+      "start_time": 505.82,
+      "end_time": 515.66,
+      "text": "do not know some anti going down the side of the sofa thing that you could have i th that was just sort of a general point there"
+    },
+    {
+      "start_time": 521.7,
+      "end_time": 523.7,
+      "text": "oh right ok and"
+    },
+    {
+      "start_time": 526.1,
+      "end_time": 527.3,
+      "text": "i came up with there"
+    },
+    {
+      "start_time": 527.82,
+      "end_time": 528.02,
+      "text": "so"
+    },
+    {
+      "start_time": 531.34,
+      "end_time": 531.72,
+      "text": "yep"
+    },
+    {
+      "start_time": 536.38,
+      "end_time": 536.86,
+      "text": "cuffly"
+    },
+    {
+      "start_time": 544.98,
+      "end_time": 545.78,
+      "text": "tip on the"
+    },
+    {
+      "start_time": 550.54,
+      "end_time": 551.1,
+      "text": "ok"
+    },
+    {
+      "start_time": 569.94,
+      "end_time": 570.6,
+      "text": "ok"
+    },
+    {
+      "start_time": 593.26,
+      "end_time": 593.84,
+      "text": "f eight"
+    },
+    {
+      "start_time": 595.54,
+      "end_time": 597.26,
+      "text": "functioning values"
+    },
+    {
+      "start_time": 603.46,
+      "end_time": 604.42,
+      "text": "has it been right"
+    },
+    {
+      "start_time": 606.74,
+      "end_time": 608.48,
+      "text": "yeah it is"
+    },
+    {
+      "start_time": 612.26,
+      "end_time": 612.5,
+      "text": "yeah"
+    },
+    {
+      "start_time": 614.74,
+      "end_time": 615.62,
+      "text": "yeah"
+    },
+    {
+      "start_time": 616.16,
+      "end_time": 620.0,
+      "text": "actually m some of my points might overlap with what valiam is just mentioned"
+    },
+    {
+      "start_time": 620.46,
+      "end_time": 635.58,
+      "text": "but basically my method was like whatever brainstorming we did in the last meeting just took a couple of valuable points and started developing on that and there might be some missing loops in this thing which i think will take a feedback from the marketing because"
+    },
+    {
+      "start_time": 638.38,
+      "end_time": 653.2,
+      "text": "i have not had some marketing data and basically every product is market driven so purpose as william already said i would put it to simplify the interaction with t v to make make it as simple as possible and to summarize i i would say it is it should be user friendly by being easy to use"
+    },
+    {
+      "start_time": 654.04,
+      "end_time": 660.02,
+      "text": "rather than having a lot of complex buttons because you can have an engineering driven maybe having hundred buttons and maybe having"
+    },
+    {
+      "start_time": 660.32,
+      "end_time": 661.94,
+      "text": "a remote control which has the main features"
+    },
+    {
+      "start_time": 663.12,
+      "end_time": 666.24,
+      "text": "like volume control or channel ch changing the channel or whatever"
+    },
+    {
+      "start_time": 667.42,
+      "end_time": 670.0,
+      "text": "but we are to to make it unique"
+    },
+    {
+      "start_time": 670.16,
+      "end_time": 700.0,
+      "text": "so that people want to buy we will punch in these two features together so what the concept is to have a flip top model the main functions such as which are like often used will be on the top and the complex functions which say you you can say like the young generation or trendy generation want to pro say program their favorite channels or whatever can be put in the middle part of the flip top so it is like it could be accessed by a wider range of audience and we can punch in"
+    },
+    {
+      "start_time": 700.0,
+      "end_time": 706.68,
+      "text": "new features such as added features such as shockproof body and maybe a design to appeal to lot of people"
+    },
+    {
+      "start_time": 708.28,
+      "end_time": 727.66,
+      "text": "findings most people prefer us user friendly rather than complex remote controls because there are times like people have used a remote control for say a year or something and they they have not used maybe thirty to forty percent of the buttons so it is not of no use of punching in th trying to put in those things in on the top of the remote control and try to confuse a user"
+    },
+    {
+      "start_time": 728.12,
+      "end_time": 743.82,
+      "text": "as we saw we we have to make a profit also so we we can maybe go for an economies of of a higher production like fifty million we said yeah with that i think we will be able to achieve economies of scale also so we can give in add in more features and make it less costly"
+    },
+    {
+      "start_time": 747.58,
+      "end_time": 752.14,
+      "text": "that is so this is if you ask me personally i would make a"
+    },
+    {
+      "start_time": 754.48,
+      "end_time": 769.74,
+      "text": "flip top with a trendy design and s maybe we we should look at also like the buttons whether they are like soft or a little hard because there are times the buttons tend to be a bit hard after continuous us usage and all that so in overall a simple and a"
+    },
+    {
+      "start_time": 770.8,
+      "end_time": 771.8,
+      "text": "user friendly design"
+    },
+    {
+      "start_time": 778.42,
+      "end_time": 778.88,
+      "text": "ok"
+    },
+    {
+      "start_time": 782.96,
+      "end_time": 783.32,
+      "text": "yeah"
+    },
+    {
+      "start_time": 788.54,
+      "end_time": 788.76,
+      "text": "yeah"
+    },
+    {
+      "start_time": 793.46,
+      "end_time": 793.62,
+      "text": "yeah"
+    },
+    {
+      "start_time": 799.26,
+      "end_time": 800.26,
+      "text": "yeah"
+    },
+    {
+      "start_time": 803.42,
+      "end_time": 804.5,
+      "text": "yeah yeah"
+    },
+    {
+      "start_time": 817.98,
+      "end_time": 818.26,
+      "text": "yep"
+    },
+    {
+      "start_time": 819.3,
+      "end_time": 820.22,
+      "text": "that is more than a"
+    },
+    {
+      "start_time": 827.42,
+      "end_time": 827.94,
+      "text": "yeah"
+    },
+    {
+      "start_time": 828.86,
+      "end_time": 829.22,
+      "text": "yeah"
+    },
+    {
+      "start_time": 830.66,
+      "end_time": 831.06,
+      "text": "same"
+    },
+    {
+      "start_time": 839.98,
+      "end_time": 843.84,
+      "text": "so we should be able to make it a little bit"
+    },
+    {
+      "start_time": 874.28,
+      "end_time": 874.84,
+      "text": "ok"
+    },
+    {
+      "start_time": 922.48,
+      "end_time": 922.76,
+      "text": "right"
+    },
+    {
+      "start_time": 1032.06,
+      "end_time": 1032.34,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1054.2,
+      "end_time": 1055.0,
+      "text": "ok"
+    },
+    {
+      "start_time": 1099.38,
+      "end_time": 1099.74,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1100.24,
+      "end_time": 1100.52,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1100.74,
+      "end_time": 1100.9,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1109.76,
+      "end_time": 1110.96,
+      "text": "s"
+    },
+    {
+      "start_time": 1114.18,
+      "end_time": 1122.38,
+      "text": "plus boxes now you can record straight and off the t v anywhere say onto onto like the t v hard drive or something"
+    },
+    {
+      "start_time": 1127.5,
+      "end_time": 1133.98,
+      "text": "anything about that on the market research or something like regarding whether people want a combined something like that"
+    },
+    {
+      "start_time": 1134.98,
+      "end_time": 1135.34,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1140.94,
+      "end_time": 1141.16,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1146.3,
+      "end_time": 1146.54,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1154.52,
+      "end_time": 1154.72,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1155.84,
+      "end_time": 1166.38,
+      "text": "j just as an idea on the speech recognition thing though it pr it would probably be quite expensive to incorporate an entire speech recognition thing and they are not there great anyway"
+    },
+    {
+      "start_time": 1167.72,
+      "end_time": 1168.0,
+      "text": "right"
+    },
+    {
+      "start_time": 1189.4,
+      "end_time": 1195.08,
+      "text": "but on on that again i just thought cause you can get those key chains now and you whistle"
+    },
+    {
+      "start_time": 1199.94,
+      "end_time": 1200.66,
+      "text": "that could be quite"
+    },
+    {
+      "start_time": 1210.12,
+      "end_time": 1210.38,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1222.98,
+      "end_time": 1223.28,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1232.16,
+      "end_time": 1232.58,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1234.98,
+      "end_time": 1235.22,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1236.8,
+      "end_time": 1237.16,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1267.36,
+      "end_time": 1267.76,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1290.5,
+      "end_time": 1291.46,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1294.1,
+      "end_time": 1294.44,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1300.14,
+      "end_time": 1305.4,
+      "text": "so are we talking of a single model or maybe five six design something"
+    },
+    {
+      "start_time": 1306.3,
+      "end_time": 1315.0,
+      "text": "well i think y yeah you could you could have a number of different designs i mean inside they would be essentially exactly the same like just"
+    },
+    {
+      "start_time": 1315.8,
+      "end_time": 1316.38,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1318.28,
+      "end_time": 1318.6,
+      "text": "so"
+    },
+    {
+      "start_time": 1323.04,
+      "end_time": 1323.32,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1340.74,
+      "end_time": 1341.5,
+      "text": "yeah yeah"
+    },
+    {
+      "start_time": 1353.38,
+      "end_time": 1353.92,
+      "text": "it is"
+    },
+    {
+      "start_time": 1354.96,
+      "end_time": 1355.98,
+      "text": "you do not have to press them"
+    },
+    {
+      "start_time": 1384.96,
+      "end_time": 1404.7,
+      "text": "but also er ergonomics as we are saying of the different designs ergonomics there is sort of physically different things cause if you have ever seen the x box they had to make two different sized controllers because people in japan would not buy it because the controller was physically too big because"
+    },
+    {
+      "start_time": 1406.82,
+      "end_time": 1416.02,
+      "text": "the cut just generally japanese people have smaller hands so they can go around the controller which is so if you"
+    },
+    {
+      "start_time": 1417.1,
+      "end_time": 1424.2,
+      "text": "i do not know what cause you obviously you could have bigger buttons for some countries or something and smaller ones for others"
+    },
+    {
+      "start_time": 1424.3,
+      "end_time": 1434.7,
+      "text": "yeah maybe to as i it was indicated the risk of repeated use the injuries maybe your touch screen could be a better option for that"
+    },
+    {
+      "start_time": 1435.38,
+      "end_time": 1435.6,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1439.98,
+      "end_time": 1449.62,
+      "text": "based on not only segment age groups you are desi dividing it according to the countries also the market maybe for u s and on you can have a slightly bigger remote country"
+    },
+    {
+      "start_time": 1449.98,
+      "end_time": 1452.74,
+      "text": "and maybe in japan and on you m need to have a small yeah"
+    },
+    {
+      "start_time": 1456.02,
+      "end_time": 1456.36,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1468.26,
+      "end_time": 1468.54,
+      "text": "yes"
+    },
+    {
+      "start_time": 1491.3,
+      "end_time": 1491.78,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1498.28,
+      "end_time": 1498.68,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1501.88,
+      "end_time": 1505.02,
+      "text": "i yeah i was just thinking about how you could combat that cause"
+    },
+    {
+      "start_time": 1509.96,
+      "end_time": 1513.14,
+      "text": "your arm around to change the channel and it becomes yeah"
+    },
+    {
+      "start_time": 1516.94,
+      "end_time": 1517.32,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1533.54,
+      "end_time": 1533.7,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1537.5,
+      "end_time": 1539.98,
+      "text": "we could focus on the biggest market"
+    },
+    {
+      "start_time": 1540.2,
+      "end_time": 1543.42,
+      "text": "we could say people between age group of twenty to thirty five are the biggest"
+    },
+    {
+      "start_time": 1547.58,
+      "end_time": 1547.74,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1571.98,
+      "end_time": 1572.4,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1572.76,
+      "end_time": 1572.96,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1589.44,
+      "end_time": 1589.72,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1614.98,
+      "end_time": 1615.26,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1622.4,
+      "end_time": 1623.08,
+      "text": "video plus"
+    },
+    {
+      "start_time": 1632.0,
+      "end_time": 1632.96,
+      "text": "yeah yeah"
+    },
+    {
+      "start_time": 1648.4,
+      "end_time": 1648.94,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1656.88,
+      "end_time": 1657.26,
+      "text": "and you would"
+    },
+    {
+      "start_time": 1662.62,
+      "end_time": 1662.76,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1664.3,
+      "end_time": 1665.18,
+      "text": "i am sorry"
+    },
+    {
+      "start_time": 1669.98,
+      "end_time": 1670.16,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1675.94,
+      "end_time": 1676.32,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1693.72,
+      "end_time": 1695.0,
+      "text": "it has been around for a long time"
+    },
+    {
+      "start_time": 1697.78,
+      "end_time": 1698.42,
+      "text": "oh yeah"
+    },
+    {
+      "start_time": 1700.98,
+      "end_time": 1702.56,
+      "text": "brought to the forefront about that"
+    },
+    {
+      "start_time": 1704.98,
+      "end_time": 1715.14,
+      "text": "like sky anywhere you can just click on it you can just press the button on the program once and it will record that program when it is on and you press it on it twice and it will record the whole series"
+    },
+    {
+      "start_time": 1716.18,
+      "end_time": 1718.38,
+      "text": "so that yeah"
+    },
+    {
+      "start_time": 1718.52,
+      "end_time": 1722.1,
+      "text": "but just to have that s function would be would be really good"
+    },
+    {
+      "start_time": 1722.5,
+      "end_time": 1722.64,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1758.82,
+      "end_time": 1760.02,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1769.98,
+      "end_time": 1785.46,
+      "text": "but the only problem is that with a mobile phone you signed for a contract so they the companies who who you deal with have actually they have they have got an obligation to to help you out and also"
+    },
+    {
+      "start_time": 1785.46,
+      "end_time": 1789.98,
+      "text": "i mean it is it is fair enough to have some sort of help service but i i am not sure how much the cost would be"
+    },
+    {
+      "start_time": 1793.86,
+      "end_time": 1794.36,
+      "text": "i think"
+    },
+    {
+      "start_time": 1813.52,
+      "end_time": 1814.24,
+      "text": "yeah so i mean"
+    },
+    {
+      "start_time": 1818.46,
+      "end_time": 1818.7,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1823.22,
+      "end_time": 1823.58,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1825.64,
+      "end_time": 1826.12,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1833.96,
+      "end_time": 1834.26,
+      "text": "i"
+    },
+    {
+      "start_time": 1835.46,
+      "end_time": 1840.14,
+      "text": "i think it would make too much of an effort for a person to for a phone maybe he might walk down the street"
+    },
+    {
+      "start_time": 1840.34,
+      "end_time": 1845.0,
+      "text": "but for a remote he will just refer to the manual and it will not yeah so it should be yeah"
+    },
+    {
+      "start_time": 1847.62,
+      "end_time": 1847.98,
+      "text": "simple"
+    },
+    {
+      "start_time": 1879.58,
+      "end_time": 1889.3,
+      "text": "they are they are specially made for the for the mobile phones but they come with a charger i mean you could you could bundle a charger"
+    },
+    {
+      "start_time": 1897.26,
+      "end_time": 1897.6,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1900.66,
+      "end_time": 1901.1,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1909.12,
+      "end_time": 1917.44,
+      "text": "yeah and if yeah if you if you had if you had one of those just coming back to your other point about pressing the button and setting off the blooper in the room that could"
+    },
+    {
+      "start_time": 1919.28,
+      "end_time": 1920.8,
+      "text": "yeah on that as well so"
+    },
+    {
+      "start_time": 1922.56,
+      "end_time": 1922.92,
+      "text": "so"
+    },
+    {
+      "start_time": 1925.56,
+      "end_time": 1927.54,
+      "text": "yeah some sort of docking station or"
+    },
+    {
+      "start_time": 1934.7,
+      "end_time": 1935.02,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1966.26,
+      "end_time": 1966.66,
+      "text": "yeah"
+    },
+    {
+      "start_time": 1982.82,
+      "end_time": 1988.08,
+      "text": "what i was thinking of a design which nokia h came up with almost six or seven years back"
+    },
+    {
+      "start_time": 1988.42,
+      "end_time": 2005.7,
+      "text": "basically we have a flat one it it looks like a box like a chocolate that is very strenuous because your thumb is slightly up so they come up with something like this curved up so here and you do not have to you do not bend your thumb too much so it is like a you can say a banana shape kind of thing curved up like a boat"
+    },
+    {
+      "start_time": 2008.62,
+      "end_time": 2009.86,
+      "text": "so what happens is you do not have to"
+    },
+    {
+      "start_time": 2010.38,
+      "end_time": 2011.92,
+      "text": "press your thumb too down like"
+    },
+    {
+      "start_time": 2012.5,
+      "end_time": 2015.8,
+      "text": "so it is already curved up so your thumb does not yeah"
+    },
+    {
+      "start_time": 2019.82,
+      "end_time": 2020.16,
+      "text": "yeah"
+    },
+    {
+      "start_time": 2024.84,
+      "end_time": 2027.3,
+      "text": "i will not say exactly semi circular but yeah"
+    },
+    {
+      "start_time": 2040.44,
+      "end_time": 2040.74,
+      "text": "prod"
+    },
+    {
+      "start_time": 2067.8,
+      "end_time": 2068.1,
+      "text": "right"
+    },
+    {
+      "start_time": 2069.84,
+      "end_time": 2072.78,
+      "text": "what we were talking is to make it more"
+    },
+    {
+      "start_time": 2074.08,
+      "end_time": 2074.96,
+      "text": "rather than like"
+    },
+    {
+      "start_time": 2078.7,
+      "end_time": 2079.16,
+      "text": "the model"
+    },
+    {
+      "start_time": 2082.8,
+      "end_time": 2083.22,
+      "text": "yeah"
+    },
+    {
+      "start_time": 2090.26,
+      "end_time": 2090.88,
+      "text": "a sea shape"
+    },
+    {
+      "start_time": 2095.6,
+      "end_time": 2096.34,
+      "text": "yeah"
+    },
+    {
+      "start_time": 2110.54,
+      "end_time": 2111.68,
+      "text": "yeah we could look on it like"
+    },
+    {
+      "start_time": 2154.52,
+      "end_time": 2161.6,
+      "text": "yeah maybe we could come with some say five six six designs and then choose which are whichever appeals the most like that could be the most common design"
+    },
+    {
+      "start_time": 2216.72,
+      "end_time": 2217.08,
+      "text": "yeah"
+    },
+    {
+      "start_time": 2232.92,
+      "end_time": 2233.14,
+      "text": "yeah"
+    },
+    {
+      "start_time": 2252.76,
+      "end_time": 2253.14,
+      "text": "yeah"
+    },
+    {
+      "start_time": 2259.48,
+      "end_time": 2259.82,
+      "text": "yeah"
+    },
+    {
+      "start_time": 2265.46,
+      "end_time": 2266.04,
+      "text": "for years"
+    },
+    {
+      "start_time": 2267.4,
+      "end_time": 2267.66,
+      "text": "right"
+    },
+    {
+      "start_time": 2290.28,
+      "end_time": 2290.54,
+      "text": "yep"
+    },
+    {
+      "start_time": 2295.36,
+      "end_time": 2295.74,
+      "text": "yeah"
+    },
+    {
+      "start_time": 2322.98,
+      "end_time": 2325.48,
+      "text": "oops that should be right"
+    },
+    {
+      "start_time": 2326.48,
+      "end_time": 2326.84,
+      "text": "think"
+    }
+  ],
+  "text": "help i would press function f m it is right yeah ok right ok ok so press alt f n oh ok finding yep by me the industrial design extra in there kay this is where i went a bit mad with powerpoint so what the first thing question i asked was what are we trying to design well a device which basically just sends the signal to the t v to change the state whether that be the power or the channel or the volume everything is just some sort of signal to change the state of the t v or other appliances sending the signal to so i decided i would have a look at what other people have designed and try and take some inspiration from that but although we will want to be taking the ideas from other people we want to make sure that our design stands out and i thought that was something that well it was not really my area because i am dealing with the inside really so yeah most of them are powered by triple a batteries but those can be quite bulky so i d i did not know if you wanted to look at something else so we could shrink down the size of the control yeah no no if you if you look at if you look at most remote controls they are quite they are quite chunky and that is because of the size of the batteries they have to be obviously this certain size to fit those batteries in well you can you can get the sort of circular round ones but i am just wondering about power consumption and how much you need to send the data across and which leads sort of on to the next point about them being small and easy to carry round now the ones at the moment are small but i was just wondering if we could look at something a bit smaller now the main components i came up with were obviously the power source for the batteries cause otherwise it is not going to work as i said about the which batteries we were going to choose we can discuss that later and then you obviously need something to decode the information that you are putting in from from the controller and to turn it into an i o infra red signal which we are going to use to send the information now these have a wireless range of up to about five meters which is sort of suitable for anyone who is watching their t v unless they are in a cinema which not most people do so as we are applying to the most audience that should be fine and then i was just had a quick look at the external design but i i left that mostly to the interface designer and so this is what i had as the basic idea of what we want to do it is not a proper circuit right power going to the infrared bulb the chip and the u i interface which would basically when you when you have pressed anything it would the chip would convert it into some form of i r data which could be decoded by the t v receiver which obviously means that we are going to have to conform to whatever form of communication that the t v s are already using and since that that is another usin reason to use infrared because that is what all t v s use at the moment and then finally we want the it to be available to a wide audience at a low cost so all the components that i have put forward are low in cost so that that should be good it should should be different enough from the alternative products to get a good consumer basis we were talking about it before and also just something that i was thinking about because they are small they are also easy to lose so if we could look into some way of do not know some anti going down the side of the sofa thing that you could have i th that was just sort of a general point there oh right ok and i came up with there so yep cuffly tip on the ok ok f eight functioning values has it been right yeah it is yeah yeah actually m some of my points might overlap with what valiam is just mentioned but basically my method was like whatever brainstorming we did in the last meeting just took a couple of valuable points and started developing on that and there might be some missing loops in this thing which i think will take a feedback from the marketing because i have not had some marketing data and basically every product is market driven so purpose as william already said i would put it to simplify the interaction with t v to make make it as simple as possible and to summarize i i would say it is it should be user friendly by being easy to use rather than having a lot of complex buttons because you can have an engineering driven maybe having hundred buttons and maybe having a remote control which has the main features like volume control or channel ch changing the channel or whatever but we are to to make it unique so that people want to buy we will punch in these two features together so what the concept is to have a flip top model the main functions such as which are like often used will be on the top and the complex functions which say you you can say like the young generation or trendy generation want to pro say program their favorite channels or whatever can be put in the middle part of the flip top so it is like it could be accessed by a wider range of audience and we can punch in new features such as added features such as shockproof body and maybe a design to appeal to lot of people findings most people prefer us user friendly rather than complex remote controls because there are times like people have used a remote control for say a year or something and they they have not used maybe thirty to forty percent of the buttons so it is not of no use of punching in th trying to put in those things in on the top of the remote control and try to confuse a user as we saw we we have to make a profit also so we we can maybe go for an economies of of a higher production like fifty million we said yeah with that i think we will be able to achieve economies of scale also so we can give in add in more features and make it less costly that is so this is if you ask me personally i would make a flip top with a trendy design and s maybe we we should look at also like the buttons whether they are like soft or a little hard because there are times the buttons tend to be a bit hard after continuous us usage and all that so in overall a simple and a user friendly design ok yeah yeah yeah yeah yeah yeah yep that is more than a yeah yeah same so we should be able to make it a little bit ok right yeah ok yeah yeah yeah s plus boxes now you can record straight and off the t v anywhere say onto onto like the t v hard drive or something anything about that on the market research or something like regarding whether people want a combined something like that yeah yeah yeah yeah j just as an idea on the speech recognition thing though it pr it would probably be quite expensive to incorporate an entire speech recognition thing and they are not there great anyway right but on on that again i just thought cause you can get those key chains now and you whistle that could be quite yeah yeah yeah yeah yeah yeah yeah yeah so are we talking of a single model or maybe five six design something well i think y yeah you could you could have a number of different designs i mean inside they would be essentially exactly the same like just yeah so yeah yeah yeah it is you do not have to press them but also er ergonomics as we are saying of the different designs ergonomics there is sort of physically different things cause if you have ever seen the x box they had to make two different sized controllers because people in japan would not buy it because the controller was physically too big because the cut just generally japanese people have smaller hands so they can go around the controller which is so if you i do not know what cause you obviously you could have bigger buttons for some countries or something and smaller ones for others yeah maybe to as i it was indicated the risk of repeated use the injuries maybe your touch screen could be a better option for that yeah based on not only segment age groups you are desi dividing it according to the countries also the market maybe for u s and on you can have a slightly bigger remote country and maybe in japan and on you m need to have a small yeah yeah yes yeah yeah i yeah i was just thinking about how you could combat that cause your arm around to change the channel and it becomes yeah yeah yeah we could focus on the biggest market we could say people between age group of twenty to thirty five are the biggest yeah yeah yeah yeah yeah video plus yeah yeah yeah and you would yeah i am sorry yeah yeah it has been around for a long time oh yeah brought to the forefront about that like sky anywhere you can just click on it you can just press the button on the program once and it will record that program when it is on and you press it on it twice and it will record the whole series so that yeah but just to have that s function would be would be really good yeah yeah but the only problem is that with a mobile phone you signed for a contract so they the companies who who you deal with have actually they have they have got an obligation to to help you out and also i mean it is it is fair enough to have some sort of help service but i i am not sure how much the cost would be i think yeah so i mean yeah yeah yeah i i think it would make too much of an effort for a person to for a phone maybe he might walk down the street but for a remote he will just refer to the manual and it will not yeah so it should be yeah simple they are they are specially made for the for the mobile phones but they come with a charger i mean you could you could bundle a charger yeah yeah yeah and if yeah if you if you had if you had one of those just coming back to your other point about pressing the button and setting off the blooper in the room that could yeah on that as well so so yeah some sort of docking station or yeah yeah what i was thinking of a design which nokia h came up with almost six or seven years back basically we have a flat one it it looks like a box like a chocolate that is very strenuous because your thumb is slightly up so they come up with something like this curved up so here and you do not have to you do not bend your thumb too much so it is like a you can say a banana shape kind of thing curved up like a boat so what happens is you do not have to press your thumb too down like so it is already curved up so your thumb does not yeah yeah i will not say exactly semi circular but yeah prod right what we were talking is to make it more rather than like the model yeah a sea shape yeah yeah we could look on it like yeah maybe we could come with some say five six six designs and then choose which are whichever appeals the most like that could be the most common design yeah yeah yeah yeah for years right yep yeah oops that should be right think",
+  "error": null
+}

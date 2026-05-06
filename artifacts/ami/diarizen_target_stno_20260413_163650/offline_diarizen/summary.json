@@ -1,0 +1,13 @@
+{
+  "mode": "offline_diarizen",
+  "label": "Offline DiariZen",
+  "num_targets": 9,
+  "elapsed_sec": 1915.833,
+  "macro_wer": 0.3301429434502526,
+  "micro_wer": 0.3148175949557124,
+  "macro_tcpwer": 0.34643317442499433,
+  "micro_tcpwer": 0.3294550367812641,
+  "macro_target_f1": 0.887936704688602,
+  "macro_stno_T_f1": 0.9145852989620633,
+  "failed_targets": []
+}

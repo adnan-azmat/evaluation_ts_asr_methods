@@ -1,0 +1,14 @@
+{
+  "sessions_scored": 3,
+  "total": 51.74,
+  "correct": 0.0,
+  "false_alarm": 0.0,
+  "missed_speech": 51.74,
+  "speaker_confusion": 0.0,
+  "rates": {
+    "DER": 1.0,
+    "FA": 0.0,
+    "MS": 1.0,
+    "SC": 0.0
+  }
+}

@@ -1,0 +1,1 @@
+trial_id,mix_id,target_side,target_speaker_id,mix_wav,enroll_wav,ref_text,hyp_text,wer,errors,ref_words

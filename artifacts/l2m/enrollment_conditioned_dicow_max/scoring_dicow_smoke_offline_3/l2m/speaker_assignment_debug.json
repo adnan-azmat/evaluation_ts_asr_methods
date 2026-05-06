@@ -1,0 +1,80 @@
+{
+  "1089-134686-0000_121-127105-0031": {
+    "session_id": "1089-134686-0000_121-127105-0031",
+    "reference_speakers": [
+      "1089",
+      "121"
+    ],
+    "hypothesis_speakers": [
+      "hyp_s1",
+      "hyp_s2"
+    ],
+    "assignment_rule": "min_cost_distinct_permutation",
+    "mapping_hyp_to_ref": {
+      "hyp_s1": "1089",
+      "hyp_s2": "121"
+    },
+    "pairwise_cost": {
+      "1089": {
+        "hyp_s1": 2,
+        "hyp_s2": 28
+      },
+      "121": {
+        "hyp_s1": 28,
+        "hyp_s2": 1
+      }
+    }
+  },
+  "1089-134686-0000_260-123440-0016": {
+    "session_id": "1089-134686-0000_260-123440-0016",
+    "reference_speakers": [
+      "1089",
+      "260"
+    ],
+    "hypothesis_speakers": [
+      "hyp_s1",
+      "hyp_s2"
+    ],
+    "assignment_rule": "min_cost_distinct_permutation",
+    "mapping_hyp_to_ref": {
+      "hyp_s1": "1089",
+      "hyp_s2": "260"
+    },
+    "pairwise_cost": {
+      "1089": {
+        "hyp_s1": 0,
+        "hyp_s2": 25
+      },
+      "260": {
+        "hyp_s1": 25,
+        "hyp_s2": 0
+      }
+    }
+  },
+  "1089-134686-0000_61-70968-0047": {
+    "session_id": "1089-134686-0000_61-70968-0047",
+    "reference_speakers": [
+      "1089",
+      "61"
+    ],
+    "hypothesis_speakers": [
+      "hyp_s1",
+      "hyp_s2"
+    ],
+    "assignment_rule": "min_cost_distinct_permutation",
+    "mapping_hyp_to_ref": {
+      "hyp_s1": "1089",
+      "hyp_s2": "61"
+    },
+    "pairwise_cost": {
+      "1089": {
+        "hyp_s1": 0,
+        "hyp_s2": 28
+      },
+      "61": {
+        "hyp_s1": 28,
+        "hyp_s2": 1
+      }
+    }
+  }
+}

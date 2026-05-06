@@ -1,0 +1,83 @@
+{
+  "old_max_both_reassigned": {
+    "path": "output/libri2mix_max_both_reassigned_eval/run_summary.json",
+    "dataset": "l2m (max_both old run, reassigned)",
+    "wer": 0.18473988439306357,
+    "cpwer": 0.14778123610493551,
+    "tcpwer": 0.14791462872387728,
+    "der": 0.06707852130569955,
+    "raw": {
+      "dataset": "l2m (max_both old run, reassigned)",
+      "num_sessions_total": 3001,
+      "num_sessions_scored": 3000,
+      "num_sessions_missing_hypothesis": 16,
+      "num_sessions_missing_textgrid": 1,
+      "metrics": {
+        "WER": 0.18473988439306357,
+        "cpWER": 0.14778123610493551,
+        "tcpWER": 0.14791462872387728,
+        "DER": 0.06707852130569955
+      },
+      "artifacts": {
+        "reference_multi": "output/libri2mix_max_both_reassigned_eval/reference_multi.jsonl",
+        "hypothesis_multi_reassigned": "output/libri2mix_max_both_reassigned_eval/hypothesis_multi_reassigned.jsonl",
+        "speaker_assignment_debug": "output/libri2mix_max_both_reassigned_eval/speaker_assignment_debug.json",
+        "wer_average": "output/libri2mix_max_both_reassigned_eval/wer_average.norm.json",
+        "cpwer_average": "output/libri2mix_max_both_reassigned_eval/cpwer_average.norm.json",
+        "tcpwer_average": "output/libri2mix_max_both_reassigned_eval/tcpwer_average.norm.json",
+        "der_summary": "output/libri2mix_max_both_reassigned_eval/der_summary.json"
+      },
+      "scoring": {
+        "normalization": "EnglishTextNormalizer(standardize_numbers=False, standardize_numbers_rev=True, remove_fillers=True)",
+        "tcpwer_collar_seconds": 5,
+        "der_collar_seconds": 0.0,
+        "der_skip_overlap": false
+      }
+    }
+  },
+  "enrollment_conditioned_offline_max": {
+    "path": "output/libri2mix_dicow_l2m_3000_max/scoring_dicow_offline/l2m/run_summary.json",
+    "dataset": "l2m",
+    "wer": 0.4415473543797243,
+    "cpwer": 0.12512227656736327,
+    "tcpwer": 0.6915073365940418,
+    "der": 1.0,
+    "raw": {
+      "dataset": "l2m",
+      "scored_files": 3000,
+      "missing_files": 0,
+      "normalized_metrics": {
+        "wer": 0.4415473543797243,
+        "cpwer": 0.12512227656736327,
+        "tcpwer": 0.6915073365940418,
+        "tcorcwer": 0.6915073365940418,
+        "DER": 1.0
+      }
+    }
+  },
+  "enrollment_conditioned_online_max": {
+    "path": "output/libri2mix_dicow_l2m_3000_max/scoring_dicow_online/l2m/run_summary.json",
+    "dataset": "l2m",
+    "wer": 0.42265895953757227,
+    "cpwer": 0.19216540684748779,
+    "tcpwer": 0.7277367718986216,
+    "der": 1.0,
+    "raw": {
+      "dataset": "l2m",
+      "scored_files": 3000,
+      "missing_files": 0,
+      "normalized_metrics": {
+        "wer": 0.42265895953757227,
+        "cpwer": 0.19216540684748779,
+        "tcpwer": 0.7277367718986216,
+        "tcorcwer": 0.7184971098265895,
+        "DER": 1.0
+      }
+    }
+  },
+  "deltas": {
+    "offline_minus_old_cpwer": -0.022658959537572243,
+    "online_minus_old_cpwer": 0.04438417074255227,
+    "online_minus_offline_cpwer": 0.06704313028012451
+  }
+}

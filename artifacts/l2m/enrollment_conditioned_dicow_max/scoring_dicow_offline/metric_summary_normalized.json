@@ -1,0 +1,14 @@
+{
+  "l2m": {
+    "dataset": "l2m",
+    "scored_files": 3000,
+    "missing_files": 0,
+    "normalized_metrics": {
+      "wer": 0.4415473543797243,
+      "cpwer": 0.12512227656736327,
+      "tcpwer": 0.6915073365940418,
+      "tcorcwer": 0.6915073365940418,
+      "DER": 1.0
+    }
+  }
+}

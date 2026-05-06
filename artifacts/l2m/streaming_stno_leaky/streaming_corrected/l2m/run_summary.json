@@ -1,0 +1,29 @@
+{
+  "mode": "streaming_corrected",
+  "files_total": 3000,
+  "files_completed": 3000,
+  "files_failed": 0,
+  "collar_seconds": 5,
+  "runtime_seconds": 0.0,
+  "normalized_metrics": {
+    "wer": 0.22788795020008892,
+    "cpwer": 0.1947799021787461,
+    "tcpwer": 0.19530457981325033,
+    "tcorcwer": 0.19523343708314805,
+    "DER": 0.05303475734494498
+  },
+  "der_details": {
+    "sessions_scored": 3000,
+    "total": 40318.441572,
+    "correct": 38213.499658596265,
+    "false_alarm": 33.33685189361698,
+    "missed_speech": 2103.821913403745,
+    "speaker_confusion": 1.12,
+    "rates": {
+      "DER": 0.05303475734494498,
+      "FA": 0.0008268388011497068,
+      "MS": 0.05218013969232354,
+      "SC": 2.7778851471724736e-05
+    }
+  }
+}

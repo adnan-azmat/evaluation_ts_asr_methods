@@ -1,0 +1,13 @@
+{
+  "mode": "streaming_leaky_stno",
+  "label": "Streaming Leak",
+  "num_targets": 9,
+  "elapsed_sec": 1444.047,
+  "macro_wer": 0.36171095550859284,
+  "micro_wer": 0.3478456688184957,
+  "macro_tcpwer": 0.37809885739404675,
+  "micro_tcpwer": 0.36240804683981387,
+  "macro_target_f1": 0.8357236650254991,
+  "macro_stno_T_f1": 0.872749494181739,
+  "failed_targets": []
+}

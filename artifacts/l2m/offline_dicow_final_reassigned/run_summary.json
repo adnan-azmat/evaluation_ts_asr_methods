@@ -1,0 +1,28 @@
+{
+  "dataset": "l2m (max_both old run, reassigned)",
+  "num_sessions_total": 3001,
+  "num_sessions_scored": 3000,
+  "num_sessions_missing_hypothesis": 16,
+  "num_sessions_missing_textgrid": 1,
+  "metrics": {
+    "WER": 0.18473988439306357,
+    "cpWER": 0.14778123610493551,
+    "tcpWER": 0.14791462872387728,
+    "DER": 0.06707852130569955
+  },
+  "artifacts": {
+    "reference_multi": "output/libri2mix_max_both_reassigned_eval/reference_multi.jsonl",
+    "hypothesis_multi_reassigned": "output/libri2mix_max_both_reassigned_eval/hypothesis_multi_reassigned.jsonl",
+    "speaker_assignment_debug": "output/libri2mix_max_both_reassigned_eval/speaker_assignment_debug.json",
+    "wer_average": "output/libri2mix_max_both_reassigned_eval/wer_average.norm.json",
+    "cpwer_average": "output/libri2mix_max_both_reassigned_eval/cpwer_average.norm.json",
+    "tcpwer_average": "output/libri2mix_max_both_reassigned_eval/tcpwer_average.norm.json",
+    "der_summary": "output/libri2mix_max_both_reassigned_eval/der_summary.json"
+  },
+  "scoring": {
+    "normalization": "EnglishTextNormalizer(standardize_numbers=False, standardize_numbers_rev=True, remove_fillers=True)",
+    "tcpwer_collar_seconds": 5,
+    "der_collar_seconds": 0.0,
+    "der_skip_overlap": false
+  }
+}

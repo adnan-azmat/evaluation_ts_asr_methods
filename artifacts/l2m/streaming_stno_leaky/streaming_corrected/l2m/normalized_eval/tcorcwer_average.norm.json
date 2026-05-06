@@ -1,0 +1,18 @@
+{
+  "error_rate": 0.19523343708314805,
+  "errors": 21954,
+  "length": 112450,
+  "insertions": 1252,
+  "deletions": 7287,
+  "substitutions": 13415,
+  "reference_self_overlap": {
+    "overlap_rate": 0E+6,
+    "overlap_time": 0,
+    "total_time": 40318.441572
+  },
+  "hypothesis_self_overlap": {
+    "overlap_rate": 0E+16,
+    "overlap_time": 0,
+    "total_time": 38533.0249536296150342
+  }
+}

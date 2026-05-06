@@ -1,0 +1,10 @@
+{
+  "error_rate": 0.4583749089830371,
+  "errors": 50991,
+  "length": 111243,
+  "insertions": 23868,
+  "deletions": 16644,
+  "substitutions": 10479,
+  "reference_self_overlap": null,
+  "hypothesis_self_overlap": null
+}

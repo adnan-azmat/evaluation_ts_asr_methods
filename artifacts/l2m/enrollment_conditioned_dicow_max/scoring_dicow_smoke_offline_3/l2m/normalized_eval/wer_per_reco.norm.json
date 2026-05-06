@@ -1,0 +1,32 @@
+{
+  "1089-134686-0000_121-127105-0031": {
+    "error_rate": 0.06382978723404255,
+    "errors": 3,
+    "length": 47,
+    "insertions": 1,
+    "deletions": 0,
+    "substitutions": 2,
+    "reference_self_overlap": null,
+    "hypothesis_self_overlap": null
+  },
+  "1089-134686-0000_260-123440-0016": {
+    "error_rate": 0.7272727272727273,
+    "errors": 32,
+    "length": 44,
+    "insertions": 16,
+    "deletions": 16,
+    "substitutions": 0,
+    "reference_self_overlap": null,
+    "hypothesis_self_overlap": null
+  },
+  "1089-134686-0000_61-70968-0047": {
+    "error_rate": 0.6976744186046512,
+    "errors": 30,
+    "length": 43,
+    "insertions": 15,
+    "deletions": 15,
+    "substitutions": 0,
+    "reference_self_overlap": null,
+    "hypothesis_self_overlap": null
+  }
+}

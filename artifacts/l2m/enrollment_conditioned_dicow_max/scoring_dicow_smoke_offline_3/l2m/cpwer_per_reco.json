@@ -1,0 +1,95 @@
+{
+  "1089-134686-0000_121-127105-0031": {
+    "error_rate": 0.06382978723404255,
+    "errors": 3,
+    "length": 47,
+    "insertions": 1,
+    "deletions": 0,
+    "substitutions": 2,
+    "reference_self_overlap": {
+      "overlap_rate": 0,
+      "overlap_time": 0,
+      "total_time": 0
+    },
+    "hypothesis_self_overlap": {
+      "overlap_rate": 0,
+      "overlap_time": 0,
+      "total_time": 0
+    },
+    "missed_speaker": 0,
+    "falarm_speaker": 0,
+    "scored_speaker": 2,
+    "assignment": [
+      [
+        "1089",
+        "1089"
+      ],
+      [
+        "121",
+        "121"
+      ]
+    ]
+  },
+  "1089-134686-0000_260-123440-0016": {
+    "error_rate": 0.0,
+    "errors": 0,
+    "length": 44,
+    "insertions": 0,
+    "deletions": 0,
+    "substitutions": 0,
+    "reference_self_overlap": {
+      "overlap_rate": 0,
+      "overlap_time": 0,
+      "total_time": 0
+    },
+    "hypothesis_self_overlap": {
+      "overlap_rate": 0,
+      "overlap_time": 0,
+      "total_time": 0
+    },
+    "missed_speaker": 0,
+    "falarm_speaker": 0,
+    "scored_speaker": 2,
+    "assignment": [
+      [
+        "260",
+        "260"
+      ],
+      [
+        "1089",
+        "1089"
+      ]
+    ]
+  },
+  "1089-134686-0000_61-70968-0047": {
+    "error_rate": 0.023255813953488372,
+    "errors": 1,
+    "length": 43,
+    "insertions": 0,
+    "deletions": 0,
+    "substitutions": 1,
+    "reference_self_overlap": {
+      "overlap_rate": 0,
+      "overlap_time": 0,
+      "total_time": 0
+    },
+    "hypothesis_self_overlap": {
+      "overlap_rate": 0,
+      "overlap_time": 0,
+      "total_time": 0
+    },
+    "missed_speaker": 0,
+    "falarm_speaker": 0,
+    "scored_speaker": 2,
+    "assignment": [
+      [
+        "61",
+        "61"
+      ],
+      [
+        "1089",
+        "1089"
+      ]
+    ]
+  }
+}

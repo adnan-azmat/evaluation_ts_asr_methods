@@ -1,0 +1,131 @@
+{
+  "worker_dirs": [
+    "output/l2m_streaming_3000_20jobs/job_00/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_00/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_01/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_01/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_02/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_02/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_03/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_03/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_04/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_04/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_05/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_05/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_06/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_06/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_07/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_07/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_08/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_08/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_09/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_09/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_10/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_10/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_11/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_11/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_12/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_12/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_13/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_13/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_14/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_14/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_15/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_15/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_16/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_16/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_17/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_17/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_18/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_18/worker_1",
+    "output/l2m_streaming_3000_20jobs/job_19/worker_0",
+    "output/l2m_streaming_3000_20jobs/job_19/worker_1"
+  ],
+  "offline_summary": {
+    "mode": "offline",
+    "files_total": 3000,
+    "files_completed": 3000,
+    "files_failed": 0,
+    "collar_seconds": 5,
+    "runtime_seconds": 0.0,
+    "normalized_metrics": {
+      "wer": 0.4297643397065362,
+      "cpwer": 0.36917741218319255,
+      "tcpwer": 0.3698532681191641,
+      "tcorcwer": 0.3698532681191641,
+      "DER": 0.277635521998296
+    },
+    "der_details": {
+      "sessions_scored": 3000,
+      "total": 40318.441572,
+      "correct": 29198.875000000025,
+      "false_alarm": 74.265,
+      "missed_speech": 11119.56657200002,
+      "speaker_confusion": 0.0,
+      "rates": {
+        "DER": 0.277635521998296,
+        "FA": 0.001841961075488962,
+        "MS": 0.27579356092280705,
+        "SC": 0.0
+      }
+    }
+  },
+  "streaming_raw_summary": {
+    "mode": "streaming_raw",
+    "files_total": 3000,
+    "files_completed": 3000,
+    "files_failed": 0,
+    "collar_seconds": 5,
+    "runtime_seconds": 0.0,
+    "normalized_metrics": {
+      "wer": 0.503201422854602,
+      "cpwer": 0.1947799021787461,
+      "tcpwer": 0.19480658070253445,
+      "tcorcwer": 0.1947354379724322,
+      "DER": 0.1015888111009841
+    },
+    "der_details": {
+      "sessions_scored": 3000,
+      "total": 40318.441572,
+      "correct": 36416.75802229607,
+      "false_alarm": 194.21899504002192,
+      "missed_speech": 3892.110265152862,
+      "speaker_confusion": 9.573284551088596,
+      "rates": {
+        "DER": 0.1015888111009841,
+        "FA": 0.004817125550182511,
+        "MS": 0.09653424372076476,
+        "SC": 0.00023744183003682778
+      }
+    }
+  },
+  "streaming_corrected_summary": {
+    "mode": "streaming_corrected",
+    "files_total": 3000,
+    "files_completed": 3000,
+    "files_failed": 0,
+    "collar_seconds": 5,
+    "runtime_seconds": 0.0,
+    "normalized_metrics": {
+      "wer": 0.22788795020008892,
+      "cpwer": 0.1947799021787461,
+      "tcpwer": 0.19530457981325033,
+      "tcorcwer": 0.19523343708314805,
+      "DER": 0.05303475734494498
+    },
+    "der_details": {
+      "sessions_scored": 3000,
+      "total": 40318.441572,
+      "correct": 38213.499658596265,
+      "false_alarm": 33.33685189361698,
+      "missed_speech": 2103.821913403745,
+      "speaker_confusion": 1.12,
+      "rates": {
+        "DER": 0.05303475734494498,
+        "FA": 0.0008268388011497068,
+        "MS": 0.05218013969232354,
+        "SC": 2.7778851471724736e-05
+      }
+    }
+  }
+}

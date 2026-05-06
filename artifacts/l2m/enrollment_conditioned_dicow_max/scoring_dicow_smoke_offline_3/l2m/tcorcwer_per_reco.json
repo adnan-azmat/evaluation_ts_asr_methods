@@ -1,0 +1,68 @@
+{
+  "1089-134686-0000_121-127105-0031": {
+    "error_rate": 0.9574468085106383,
+    "errors": 45,
+    "length": 47,
+    "insertions": 23,
+    "deletions": 22,
+    "substitutions": 0,
+    "reference_self_overlap": {
+      "overlap_rate": 0E+3,
+      "overlap_time": 0,
+      "total_time": 21.200
+    },
+    "hypothesis_self_overlap": {
+      "overlap_rate": 0,
+      "overlap_time": 0,
+      "total_time": 0
+    },
+    "assignment": [
+      "1089",
+      "121"
+    ]
+  },
+  "1089-134686-0000_260-123440-0016": {
+    "error_rate": 0.6363636363636364,
+    "errors": 28,
+    "length": 44,
+    "insertions": 14,
+    "deletions": 14,
+    "substitutions": 0,
+    "reference_self_overlap": {
+      "overlap_rate": 0E+3,
+      "overlap_time": 0,
+      "total_time": 15.330
+    },
+    "hypothesis_self_overlap": {
+      "overlap_rate": 0,
+      "overlap_time": 0,
+      "total_time": 0
+    },
+    "assignment": [
+      "260",
+      "1089"
+    ]
+  },
+  "1089-134686-0000_61-70968-0047": {
+    "error_rate": 0.6744186046511628,
+    "errors": 29,
+    "length": 43,
+    "insertions": 14,
+    "deletions": 14,
+    "substitutions": 1,
+    "reference_self_overlap": {
+      "overlap_rate": 0E+3,
+      "overlap_time": 0,
+      "total_time": 15.210
+    },
+    "hypothesis_self_overlap": {
+      "overlap_rate": 0,
+      "overlap_time": 0,
+      "total_time": 0
+    },
+    "assignment": [
+      "61",
+      "1089"
+    ]
+  }
+}

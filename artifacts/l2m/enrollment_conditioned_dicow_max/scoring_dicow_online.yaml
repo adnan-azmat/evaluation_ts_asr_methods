@@ -1,0 +1,7 @@
+testset_root: /home3/adnan/DICOW/mt-asr-data-prep/testset_tse
+output_root: /home3/adnan/DICOW/Target_Speaker_DiCoW/output/libri2mix_dicow_l2m_3000_max/scoring_dicow_online
+collar: 5
+datasets:
+  l2m:
+    predictions: /home3/adnan/DICOW/Target_Speaker_DiCoW/output/libri2mix_dicow_l2m_3000_max/scoring_dicow_inputs/online/hypothesis_multi.jsonl
+    mapping: l2m
